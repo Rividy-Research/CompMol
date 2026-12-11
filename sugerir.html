@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Proponha um software ou base de dados de química computacional para o catálogo. A sugestão é enviada ao administrador e só entra no site após a revisão.">
-    <title>Sugerir um software - CompMol</title>
+    <meta name="description" data-i18n-content="sugerir.meta" content="Proponha um software ou base de dados de química computacional para o catálogo. A sugestão é enviada ao administrador e só entra no site após a revisão.">
+    <title data-i18n-text="sugerir.tituloPagina">Sugerir um software - CompMol</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body { font-family: 'Segoe UI', sans-serif; background: #ffffff; color: #1a2a6c; min-height: 100vh; line-height: 1.6; }
@@ -59,156 +59,156 @@
 </head>
 <body>
     <header>
-        <h1><img src="assets/Designer.png" alt="CompMol" style="height: 3rem; width: auto; vertical-align: middle; margin-right: 1rem;">CompMol</h1>
-        <p>Portal de Aplicações Computacionais Moleculares</p>
+        <h1><img src="assets/Designer.png" alt="CompMol" style="height: 3rem; width: auto; vertical-align: middle; margin-right: 1rem;"><span data-i18n="marca.nome">CompMol</span></h1>
+        <p data-i18n="marca.tagline">Portal de Aplicações Computacionais Moleculares</p>
     </header>
 
     <div class="container">
-        <div class="nav-back"><a href="index.html">← Voltar ao catálogo</a></div>
+        <div class="nav-back"><a href="index.html" data-i18n-text="sugerir.voltar">← Voltar ao catálogo</a></div>
 
         <div class="aviso aviso-alerta" id="avisoEmail">
-            <strong>Configuração pendente do destino</strong>
-            <p>Edite a constante <code>EMAIL_ADMIN</code> no início do script desta página para o endereço que recebe as sugestões. Enquanto ela não estiver configurada, use <em>Copiar sugestão</em> ou <em>Baixar .json</em> e anexe o arquivo ao e-mail para o administrador.</p>
+            <strong data-i18n-text="sugerir.avisoEmail.titulo">Configuração pendente do destino</strong>
+            <p data-i18n="sugerir.avisoEmail.texto">Edite a constante <code>EMAIL_ADMIN</code> no início do script desta página para o endereço que recebe as sugestões. Enquanto ela não estiver configurada, use <em>Copiar sugestão</em> ou <em>Baixar .json</em> e anexe o arquivo ao e-mail para o administrador.</p>
         </div>
 
         <div class="aviso aviso-duplicado" id="avisoDuplicado" hidden>
-            <strong>Este software parece já estar no catálogo</strong>
+            <strong data-i18n-text="sugerir.duplicado.titulo">Este software parece já estar no catálogo</strong>
             <p id="duplicadoTexto"></p>
         </div>
 
         <form id="formSugestao" novalidate>
             <div class="card">
-                <h2>1. Identificação</h2>
-                <p class="hint">Nome oficial e site oficial. Links de blog, repositório de terceiros ou página de download agregador não contam como fonte.</p>
+                <h2 data-i18n-text="sugerir.c1.titulo">1. Identificação</h2>
+                <p class="hint" data-i18n="sugerir.c1.hint">Nome oficial e site oficial. Links de blog, repositório de terceiros ou página de download agregador não contam como fonte.</p>
 
-                <label for="name">Nome do software ou portal <span class="obrigatorio">*</span></label>
-                <input type="text" id="name" name="name" placeholder="Ex.: FPIT" autocomplete="off" required>
+                <label for="name" data-i18n="sugerir.name.label">Nome do software ou portal <span class="obrigatorio">*</span></label>
+                <input type="text" id="name" name="name" data-i18n-placeholder="sugerir.name.ph" placeholder="Ex.: FPIT" autocomplete="off" required>
                 <p class="erro" id="erro-name"></p>
 
-                <label for="website">Site oficial <span class="obrigatorio">*</span>
+                <label for="website" data-i18n="sugerir.website.label">Site oficial <span class="obrigatorio">*</span>
                     <span class="rotulo-nota">Endereço completo, com https://</span>
                 </label>
-                <input type="url" id="website" name="website" placeholder="https://exemplo.org/ferramenta" autocomplete="off" required>
+                <input type="url" id="website" name="website" data-i18n-placeholder="sugerir.website.ph" placeholder="https://exemplo.org/ferramenta" autocomplete="off" required>
                 <p class="erro" id="erro-website"></p>
 
-                <label for="description">Descrição em uma frase <span class="obrigatorio">*</span>
+                <label for="description" data-i18n="sugerir.description.label">Descrição em uma frase <span class="obrigatorio">*</span>
                     <span class="rotulo-nota">Aparece no card da lista inicial — seja direto (até ~120 caracteres).</span>
                 </label>
-                <input type="text" id="description" name="description" placeholder="Ex.: Código semiempírico para sistemas orgânicos em GPU." required>
+                <input type="text" id="description" name="description" data-i18n-placeholder="sugerir.description.ph" placeholder="Ex.: Código semiempírico para sistemas orgânicos em GPU." required>
                 <p class="erro" id="erro-description"></p>
 
-                <label for="tags">Tags <span class="rotulo-nota">Separe por vírgula. Ex.: DFT, GPU, Open Source</span></label>
-                <input type="text" id="tags" name="tags" placeholder="DFT, GPU, Open Source">
+                <label for="tags" data-i18n="sugerir.tags.label">Tags <span class="rotulo-nota">Separe por vírgula. Ex.: DFT, GPU, Open Source</span></label>
+                <input type="text" id="tags" name="tags" data-i18n-placeholder="sugerir.tags.ph" placeholder="DFT, GPU, Open Source">
             </div>
 
             <div class="card">
-                <h2>2. Classificação</h2>
-                <p class="hint">Os mesmos rótulos usados pelos filtros do catálogo.</p>
+                <h2 data-i18n-text="sugerir.c2.titulo">2. Classificação</h2>
+                <p class="hint" data-i18n="sugerir.c2.hint">Os mesmos rótulos usados pelos filtros do catálogo.</p>
 
                 <div class="linha">
                     <div>
-                        <label for="area">Área de estudo <span class="obrigatorio">*</span></label>
+                        <label for="area" data-i18n="sugerir.area.label">Área de estudo <span class="obrigatorio">*</span></label>
                         <select id="area" name="area" required>
-                            <option value="">Selecione…</option>
-                            <option value="quimica-quantica">Química Quântica</option>
-                            <option value="dft-solidos">DFT e Sólidos</option>
-                            <option value="dinamica-molecular">Dinâmica Molecular</option>
-                            <option value="quimioinformatica">Quimioinformática</option>
-                            <option value="bioquimica">Bioquímica / Proteínas</option>
-                            <option value="visualizacao">Visualização Molecular</option>
-                            <option value="docking">Docking e Descoberta de Fármacos</option>
-                            <option value="bases-dados">Bases de Dados e Portais</option>
+                            <option value="" data-i18n-text="sugerir.selecione">Selecione…</option>
+                            <option value="quimica-quantica" data-i18n-text="area.quimica-quantica">Química Quântica</option>
+                            <option value="dft-solidos" data-i18n-text="area.dft-solidos">DFT e Sólidos</option>
+                            <option value="dinamica-molecular" data-i18n-text="area.dinamica-molecular">Dinâmica Molecular</option>
+                            <option value="quimioinformatica" data-i18n-text="area.quimioinformatica">Quimioinformática</option>
+                            <option value="bioquimica" data-i18n-text="area.bioquimica">Bioquímica / Proteínas</option>
+                            <option value="visualizacao" data-i18n-text="area.visualizacao">Visualização Molecular</option>
+                            <option value="docking" data-i18n-text="area.docking">Docking e Descoberta de Fármacos</option>
+                            <option value="bases-dados" data-i18n-text="area.bases-dados">Bases de Dados e Portais</option>
                         </select>
                         <p class="erro" id="erro-area"></p>
                     </div>
                     <div>
-                        <label for="price">Preço para uso <span class="obrigatorio">*</span></label>
+                        <label for="price" data-i18n="sugerir.price.label">Preço para uso <span class="obrigatorio">*</span></label>
                         <select id="price" name="price" required>
-                            <option value="">Selecione…</option>
-                            <option value="free">Gratuito / Open Source</option>
-                            <option value="academic">Grátis Acadêmico / Pago Comercial</option>
-                            <option value="paid">Pago / Comercial</option>
-                            <option value="freemium">Freemium</option>
+                            <option value="" data-i18n-text="sugerir.selecione">Selecione…</option>
+                            <option value="free" data-i18n-text="preco.free">Gratuito / Open Source</option>
+                            <option value="academic" data-i18n-text="preco.academic">Grátis Acadêmico / Pago Comercial</option>
+                            <option value="paid" data-i18n-text="preco.paid">Pago / Comercial</option>
+                            <option value="freemium" data-i18n-text="preco.freemium">Freemium</option>
                         </select>
                         <p class="erro" id="erro-price"></p>
                     </div>
                 </div>
 
                 <fieldset>
-                    <legend>Aplicabilidade <span class="obrigatorio">*</span> <span class="rotulo-nota">(marque ao menos uma)</span></legend>
+                    <legend data-i18n="sugerir.app.legend">Aplicabilidade <span class="obrigatorio">*</span> <span class="rotulo-nota">(marque ao menos uma)</span></legend>
                     <div class="checagens">
-                        <span class="checagem"><input type="checkbox" id="app-desktop" value="desktop"><label for="app-desktop" style="margin:0;font-weight:400;color:#555;">Desktop</label></span>
-                        <span class="checagem"><input type="checkbox" id="app-hpc" value="hpc"><label for="app-hpc" style="margin:0;font-weight:400;color:#555;">HPC / Supercomputadores</label></span>
-                        <span class="checagem"><input type="checkbox" id="app-web" value="web"><label for="app-web" style="margin:0;font-weight:400;color:#555;">Web / Nuvem</label></span>
-                        <span class="checagem"><input type="checkbox" id="app-cli" value="cli"><label for="app-cli" style="margin:0;font-weight:400;color:#555;">CLI / Linha de comando</label></span>
-                        <span class="checagem"><input type="checkbox" id="app-python" value="python"><label for="app-python" style="margin:0;font-weight:400;color:#555;">Python / Biblioteca</label></span>
+                        <span class="checagem"><input type="checkbox" id="app-desktop" value="desktop"><label for="app-desktop" style="margin:0;font-weight:400;color:#555;" data-i18n-text="app.desktop">Desktop</label></span>
+                        <span class="checagem"><input type="checkbox" id="app-hpc" value="hpc"><label for="app-hpc" style="margin:0;font-weight:400;color:#555;" data-i18n-text="app.hpc">HPC / Supercomputadores</label></span>
+                        <span class="checagem"><input type="checkbox" id="app-web" value="web"><label for="app-web" style="margin:0;font-weight:400;color:#555;" data-i18n-text="app.web">Web / Nuvem</label></span>
+                        <span class="checagem"><input type="checkbox" id="app-cli" value="cli"><label for="app-cli" style="margin:0;font-weight:400;color:#555;" data-i18n-text="app.cli">CLI / Linha de Comando</label></span>
+                        <span class="checagem"><input type="checkbox" id="app-python" value="python"><label for="app-python" style="margin:0;font-weight:400;color:#555;" data-i18n-text="app.python">Python / Biblioteca</label></span>
                     </div>
                     <p class="erro" id="erro-applicability"></p>
                 </fieldset>
 
-                <label for="license">Licença <span class="obrigatorio">*</span>
+                <label for="license" data-i18n="sugerir.license.label">Licença <span class="obrigatorio">*</span>
                     <span class="rotulo-nota">Copie do site oficial (ex.: LGPL-3.0, MIT, comercial por assinatura).</span>
                 </label>
-                <input type="text" id="license" name="license" placeholder="Ex.: Apache-2.0" required>
+                <input type="text" id="license" name="license" data-i18n-placeholder="sugerir.license.ph" placeholder="Ex.: Apache-2.0" required>
                 <p class="erro" id="erro-license"></p>
             </div>
 
             <div class="card">
-                <h2>3. Conteúdo da página dedicada</h2>
-                <p class="hint">Tudo aqui é opcional, mas acelera a aprovação: o administrador confere nas páginas oficiais antes de publicar.</p>
+                <h2 data-i18n-text="sugerir.c3.titulo">3. Conteúdo da página dedicada</h2>
+                <p class="hint" data-i18n="sugerir.c3.hint">Tudo aqui é opcional, mas acelera a aprovação: o administrador confere nas páginas oficiais antes de publicar.</p>
 
-                <label for="resumo">Visão geral
+                <label for="resumo" data-i18n="sugerir.resumo.label">Visão geral
                     <span class="rotulo-nota">Um parágrafo descrevendo para que serve e quando escolher esta ferramenta.</span>
                 </label>
-                <textarea id="resumo" name="resumo" placeholder="O Exemplo é um pacote de…"></textarea>
+                <textarea id="resumo" name="resumo" data-i18n-placeholder="sugerir.resumo.ph" placeholder="O Exemplo é um pacote de…"></textarea>
 
-                <label for="recursos">Métodos e recursos
+                <label for="recursos" data-i18n="sugerir.recursos.label">Métodos e recursos
                     <span class="rotulo-nota">Um por linha, como na lista de verificação da página de detalhes.</span>
                 </label>
                 <textarea id="recursos" name="recursos" placeholder="DFT híbrido com RI&#10;CCSD(T)&#10;Solvatação implícita COSMO"></textarea>
 
                 <div class="linha">
                     <div>
-                        <label for="plataformas">Plataformas
+                        <label for="plataformas" data-i18n="sugerir.plataformas.label">Plataformas
                             <span class="rotulo-nota">Separadas por vírgula.</span>
                         </label>
-                        <input type="text" id="plataformas" name="plataformas" placeholder="Linux, macOS, Windows">
+                        <input type="text" id="plataformas" name="plataformas" data-i18n-placeholder="sugerir.plataformas.ph" placeholder="Linux, macOS, Windows">
                     </div>
                     <div>
-                        <label for="publicacao">Como citar
+                        <label for="publicacao" data-i18n="sugerir.publicacao.label">Como citar
                             <span class="rotulo-nota">Referência da publicação fundadora, se houver.</span>
                         </label>
-                        <input type="text" id="publicacao" name="publicacao" placeholder="Autor et al. Título. Revista, ano, v. X, p. Y.">
+                        <input type="text" id="publicacao" name="publicacao" data-i18n-placeholder="sugerir.publicacao.ph" placeholder="Autor et al. Título. Revista, ano, v. X, p. Y.">
                     </div>
                 </div>
             </div>
 
             <div class="card">
-                <h2>4. Links oficiais</h2>
-                <p class="hint">Deixe em branco o que não existir. Nunca invente endereço: o administrador verifica um a um.</p>
+                <h2 data-i18n-text="sugerir.c4.titulo">4. Links oficiais</h2>
+                <p class="hint" data-i18n="sugerir.c4.hint">Deixe em branco o que não existir. Nunca invente endereço: o administrador verifica um a um.</p>
                 <div class="linha">
                     <div>
-                        <label for="link-download">Download / instalação</label>
+                        <label for="link-download" data-i18n-text="sugerir.link.download">Download / instalação</label>
                         <input type="url" id="link-download" placeholder="https://…">
                     </div>
                     <div>
-                        <label for="link-documentacao">Documentação</label>
+                        <label for="link-documentacao" data-i18n-text="sugerir.link.documentacao">Documentação</label>
                         <input type="url" id="link-documentacao" placeholder="https://…">
                     </div>
                     <div>
-                        <label for="link-tutorial">Tutoriais</label>
+                        <label for="link-tutorial" data-i18n-text="sugerir.link.tutorial">Tutoriais</label>
                         <input type="url" id="link-tutorial" placeholder="https://…">
                     </div>
                     <div>
-                        <label for="link-suporte">Suporte / comunidade</label>
+                        <label for="link-suporte" data-i18n-text="sugerir.link.suporte">Suporte / comunidade</label>
                         <input type="url" id="link-suporte" placeholder="https://…">
                     </div>
                     <div>
-                        <label for="link-codigo">Código-fonte</label>
+                        <label for="link-codigo" data-i18n-text="sugerir.link.codigo">Código-fonte</label>
                         <input type="url" id="link-codigo" placeholder="https://…">
                     </div>
                     <div>
-                        <label for="link-publicacao">Publicação / DOI</label>
+                        <label for="link-publicacao" data-i18n-text="sugerir.link.publicacao">Publicação / DOI</label>
                         <input type="url" id="link-publicacao" placeholder="https://doi.org/…">
                     </div>
                 </div>
@@ -216,47 +216,47 @@
             </div>
 
             <div class="card">
-                <h2>5. Quem sugere</h2>
-                <p class="hint">Opcional, mas ajuda se o administrador precisar de um esclarecimento. Os dados vão apenas no e-mail.</p>
+                <h2 data-i18n-text="sugerir.c5.titulo">5. Quem sugere</h2>
+                <p class="hint" data-i18n="sugerir.c5.hint">Opcional, mas ajuda se o administrador precisar de um esclarecimento. Os dados vão apenas no e-mail.</p>
                 <div class="linha">
                     <div>
-                        <label for="proponente-nome">Seu nome</label>
+                        <label for="proponente-nome" data-i18n-text="sugerir.proponente.nome">Seu nome</label>
                         <input type="text" id="proponente-nome" autocomplete="name">
                     </div>
                     <div>
-                        <label for="proponente-email">Seu e-mail</label>
+                        <label for="proponente-email" data-i18n-text="sugerir.proponente.email">Seu e-mail</label>
                         <input type="email" id="proponente-email" autocomplete="email">
                         <p class="erro" id="erro-proponente-email"></p>
                     </div>
                 </div>
-                <label for="motivo">Por que incluir no catálogo?</label>
-                <textarea id="motivo" placeholder="Ex.: usamos em rotina de triagem virtual e falta uma referência em português sobre o assunto."></textarea>
+                <label for="motivo" data-i18n-text="sugerir.motivo">Por que incluir no catálogo?</label>
+                <textarea id="motivo" data-i18n-placeholder="sugerir.motivo.ph" placeholder="Ex.: usamos em rotina de triagem virtual e falta uma referência em português sobre o assunto."></textarea>
             </div>
 
             <div class="acoes">
-                <button type="submit" class="btn btn-primario" id="btnEmail">📧 Enviar por e-mail</button>
-                <button type="button" class="btn btn-fantasma" id="btnCopiar">📋 Copiar sugestão</button>
-                <button type="button" class="btn btn-suave" id="btnBaixar">⬇️ Baixar .json</button>
-                <button type="button" class="btn btn-suave" id="btnLimpar">🗑️ Limpar formulário</button>
+                <button type="submit" class="btn btn-primario" id="btnEmail" data-i18n-text="sugerir.btn.email">📧 Enviar por e-mail</button>
+                <button type="button" class="btn btn-fantasma" id="btnCopiar" data-i18n-text="sugerir.btn.copiar">📋 Copiar sugestão</button>
+                <button type="button" class="btn btn-suave" id="btnBaixar" data-i18n-text="sugerir.btn.baixar">⬇️ Baixar .json</button>
+                <button type="button" class="btn btn-suave" id="btnLimpar" data-i18n-text="sugerir.btn.limpar">🗑️ Limpar formulário</button>
             </div>
             <p class="erro" id="msgStatus" role="status" style="min-height:1.3rem;margin-top:0.9rem;"></p>
         </form>
 
         <div class="card" id="painelTexto" hidden>
-            <h2>Texto pronto para o e-mail</h2>
-            <p class="hint">Se o programa de e-mail não abrir, copie abaixo e cole na mensagem. O bloco codificado entre as marcações é o que o painel do administrador lê.</p>
+            <h2 data-i18n-text="sugerir.painel.titulo">Texto pronto para o e-mail</h2>
+            <p class="hint" data-i18n="sugerir.painel.hint">Se o programa de e-mail não abrir, copie abaixo e cole na mensagem. O bloco codificado entre as marcações é o que o painel do administrador lê.</p>
             <pre id="saidaTexto"></pre>
         </div>
 
-        <p class="rodape">Antes de sugerir, confira a <a href="index.html">lista completa</a> — sugestões duplicadas são recusadas. Ver também <a href="CONTRIBUTING.md">CONTRIBUTING.md</a>.</p>
+        <p class="rodape" data-i18n="sugerir.rodape">Antes de sugerir, confira a <a href="index.html">lista completa</a> — sugestões duplicadas são recusadas. Ver também <a href="CONTRIBUTING.md">CONTRIBUTING.md</a>.</p>
     </div>
 
     <script src="dados/catalogo.js"></script>
+    <script src="i18n.js"></script>
     <script>
     // ── Configuração ──────────────────────────────────────────────────────────
     // Endereço que recebe as sugestões. Troque antes de publicar o site.
     const EMAIL_ADMIN = 'sci.rividy@gmail.com';
-    const ASSUNTO = '[Catálogo] Nova sugestão de software';
     const MARCA_INICIO = '--- INICIO CAT 1 ---';
     const MARCA_FIM = '--- FIM CAT 1 ---';
     const RASCUNHO = 'qcat_sugestao_rascunho_v1';
@@ -264,6 +264,10 @@
     const CAT = typeof CATALOGO !== 'undefined' ? CATALOGO : [];
     const $ = (id) => document.getElementById(id);
     const form = $('formSugestao');
+
+    // Rótulo do vocabulário no idioma ativo; valor fora do vocabulário fica como veio.
+    const rt = (prefixo, valor) => (I18N.TEXTOS.pt[prefixo + '.' + valor] ? I18N.t(prefixo + '.' + valor) : valor);
+    const msg = (chave, variaveis) => I18N.t('sugerir.' + chave, variaveis);
 
     const semAcento = (v) => String(v).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
     const slug = (nome) => semAcento(nome).replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
@@ -289,6 +293,7 @@
         return {
             versao: 1,
             enviado_em: new Date().toISOString(),
+            idioma: I18N.get(),
             name: $('name').value.trim(),
             area: $('area').value,
             applicability,
@@ -309,37 +314,50 @@
     }
 
     // ── Validação ─────────────────────────────────────────────────────────────
+    // Cada erro guarda [chave do dicionário, variáveis] para ser vertido de novo ao trocar de idioma.
     function errosDeValidacao(p) {
         const e = {};
-        if (p.name.length < 2) e.name = 'Informe o nome do software.';
-        if (!/^https?:\/\/.+\..+/i.test(p.website)) e.website = 'Informe o site oficial completo, começando com https://';
-        if (p.description.length < 10) e.description = 'Descreva em uma frase (mínimo 10 caracteres).';
-        if (!p.area) e.area = 'Escolha a área de estudo.';
-        if (!p.price) e.price = 'Escolha o preço para uso.';
-        if (!p.applicability.length) e.applicability = 'Marque ao menos uma aplicabilidade.';
-        if (!p.license) e.license = 'Informe a licença declarada pelo site oficial.';
+        if (p.name.length < 2) e.name = ['err.name'];
+        if (!/^https?:\/\/.+\..+/i.test(p.website)) e.website = ['err.website'];
+        if (p.description.length < 10) e.description = ['err.description'];
+        if (!p.area) e.area = ['err.area'];
+        if (!p.price) e.price = ['err.price'];
+        if (!p.applicability.length) e.applicability = ['err.applicability'];
+        if (!p.license) e.license = ['err.license'];
         const urlsOpc = Object.entries(p.links).filter(([c]) => c !== 'site');
         const ruins = urlsOpc.filter(([, u]) => u && !/^https?:\/\/.+\..+/i.test(u)).map(([c]) => c);
-        if (ruins.length) e.links = 'Endereço inválido em: ' + ruins.join(', ');
-        if ($('proponente-email').value.trim() && !emailValido(p.proponente.email)) e['proponente-email'] = 'E-mail inválido.';
+        if (ruins.length) e.links = ['err.links', { campos: ruins.join(', ') }];
+        if ($('proponente-email').value.trim() && !emailValido(p.proponente.email)) e['proponente-email'] = ['err.email'];
         return e;
     }
 
-    function mostrarErros(e) {
+    const textoDoErro = (item) => (item ? msg(item[0], item[1]) : '');
+
+    let errosMostrados = {};
+
+    function mostrarErros(e, silencioso) {
+        errosMostrados = e;
         const campos = ['name', 'website', 'description', 'area', 'price', 'applicability', 'license', 'links', 'proponente-email'];
         campos.forEach(c => {
             const alvo = $('erro-' + c);
-            if (alvo) alvo.textContent = e[c] || '';
+            if (alvo) alvo.textContent = textoDoErro(e[c]);
             const campo = $(c) || $(c.replace('-email', '-email'));
             const entrada = c === 'applicability' ? $('.checagens input') : (c === 'links' ? $('link-download') : campo);
             if (entrada) entrada.setAttribute('aria-invalid', e[c] ? 'true' : 'false');
         });
         const primeiro = Object.keys(e)[0];
-        if (primeiro) {
+        if (primeiro && !silencioso) {
             const foco = $(primeiro) || $('formSugestao');
             if (foco && foco.focus) foco.focus();
         }
         return !primeiro;
+    }
+
+    // Guarda a última mensagem para que ela seja vertida de novo ao trocar de idioma.
+    let ultimaMensagem = null;
+    function statusDe(chave, variaveis) {
+        ultimaMensagem = { chave, variaveis };
+        $('msgStatus').textContent = msg(chave, variaveis);
     }
 
     // ── Duplicados ────────────────────────────────────────────────────────────
@@ -363,8 +381,8 @@
         const encontros = procurarDuplicados(p);
         if (!encontros.length) { caixa.hidden = true; return false; }
         $('duplicadoTexto').innerHTML = encontros.map(({ software, exato }) =>
-            `${exato ? 'Já cadastrado' : 'Possível duplicado'}: <strong>${software.name}</strong> — ` +
-            `<a href="${software.arquivo}" target="_blank" rel="noopener">ver a página</a> (${software.website || 'sem site'})`
+            `${exato ? msg('dup.exato') : msg('dup.possivel')}: <strong>${software.name}</strong> — ` +
+            `<a href="${software.arquivo}" target="_blank" rel="noopener">${msg('dup.ver')}</a> (${software.website || msg('dup.semSite')})`
         ).join('<br>');
         caixa.hidden = false;
         return encontros.some(x => x.exato);
@@ -385,29 +403,27 @@
     }
 
     function textoLegivel(p, compacto) {
-        const L = { 'quimica-quantica': 'Química Quântica', 'dft-solidos': 'DFT e Sólidos', 'dinamica-molecular': 'Dinâmica Molecular', 'quimioinformatica': 'Quimioinformática', 'bioquimica': 'Bioquímica / Proteínas', 'visualizacao': 'Visualização Molecular', 'docking': 'Docking e Descoberta de Fármacos', 'bases-dados': 'Bases de Dados e Portais' };
-        const P = { free: 'Gratuito / Open Source', academic: 'Grátis Acadêmico / Pago Comercial', paid: 'Pago / Comercial', freemium: 'Freemium' };
         if (compacto) {
-            return [`Nome: ${p.name}`, `Site oficial: ${p.website}`, `Área: ${L[p.area] || p.area}`, `Preço: ${P[p.price] || p.price}`, `Licença: ${p.license}`,
-                ...(p.proponente.email ? [`Resposta para: ${p.proponente.email}`] : [])].join('\r\n');
+            return [`${msg('lbl.nome')}: ${p.name}`, `${msg('lbl.site')}: ${p.website}`, `${msg('lbl.area')}: ${rt('area', p.area)}`, `${msg('lbl.preco')}: ${rt('preco', p.price)}`, `${msg('lbl.licenca')}: ${p.license}`,
+                ...(p.proponente.email ? [`${msg('lbl.resposta')}: ${p.proponente.email}`] : [])].join('\r\n');
         }
         const linhas = [
-            `Nome: ${p.name}`,
-            `Site oficial: ${p.website}`,
-            `Área: ${L[p.area] || p.area}`,
-            `Preço: ${P[p.price] || p.price}`,
-            `Licença: ${p.license}`,
-            `Aplicabilidade: ${p.applicability.join(', ')}`,
-            `Descrição: ${p.description}`
+            `${msg('lbl.nome')}: ${p.name}`,
+            `${msg('lbl.site')}: ${p.website}`,
+            `${msg('lbl.area')}: ${rt('area', p.area)}`,
+            `${msg('lbl.preco')}: ${rt('preco', p.price)}`,
+            `${msg('lbl.licenca')}: ${p.license}`,
+            `${msg('lbl.aplicabilidade')}: ${p.applicability.map(a => rt('app', a)).join(', ')}`,
+            `${msg('lbl.descricao')}: ${p.description}`
         ];
-        if (p.tags.length) linhas.push(`Tags: ${p.tags.join(', ')}`);
-        if (p.resumo) linhas.push(`Resumo: ${p.resumo}`);
-        if (p.recursos.length) linhas.push(`Recursos: ${p.recursos.join(' | ')}`);
-        if (p.plataformas.length) linhas.push(`Plataformas: ${p.plataformas.join(', ')}`);
-        if (p.publicacao) linhas.push(`Citação: ${p.publicacao}`);
-        Object.entries(p.links).forEach(([chave, valor]) => { if (valor && chave !== 'site') linhas.push(`Link ${chave}: ${valor}`); });
-        if (p.motivo) linhas.push(`Motivo: ${p.motivo}`);
-        if (p.proponente.nome || p.proponente.email) linhas.push(`Sugestão de: ${p.proponente.nome}${p.proponente.email ? ' <' + p.proponente.email + '>' : ''}`);
+        if (p.tags.length) linhas.push(`${msg('lbl.tags')}: ${p.tags.join(', ')}`);
+        if (p.resumo) linhas.push(`${msg('lbl.resumo')}: ${p.resumo}`);
+        if (p.recursos.length) linhas.push(`${msg('lbl.recursos')}: ${p.recursos.join(' | ')}`);
+        if (p.plataformas.length) linhas.push(`${msg('lbl.plataformas')}: ${p.plataformas.join(', ')}`);
+        if (p.publicacao) linhas.push(`${msg('lbl.citacao')}: ${p.publicacao}`);
+        Object.entries(p.links).forEach(([chave, valor]) => { if (valor && chave !== 'site') linhas.push(`${msg('lbl.link', { chave })}: ${valor}`); });
+        if (p.motivo) linhas.push(`${msg('lbl.motivo')}: ${p.motivo}`);
+        if (p.proponente.nome || p.proponente.email) linhas.push(`${msg('lbl.de')}: ${p.proponente.nome}${p.proponente.email ? ' <' + p.proponente.email + '>' : ''}`);
         return linhas.join('\r\n');
     }
 
@@ -420,7 +436,7 @@
             quebrar(base64Utf8(json), 72),
             MARCA_FIM,
             '',
-            'Envie este texto sem alterar as marcações: o painel do administrador decodifica o bloco acima.'
+            msg('mensagem.rodape')
         ].join('\r\n');
     }
 
@@ -434,15 +450,15 @@
         return p;
     }
 
-    function confirmar(r, p) {
-        if (!mostrarErros(errosDeValidacao(p))) { r('Preencha os campos obrigatórios destacados antes de enviar.'); return false; }
-        if (bloquearEnvio) { r('Este software já consta no catálogo — a sugestão seria recusada. Confira a página indicada no aviso acima.'); return false; }
+    function confirmar(p) {
+        if (!mostrarErros(errosDeValidacao(p))) { statusDe('status.obrigatorios'); return false; }
+        if (bloquearEnvio) { statusDe('status.duplicado'); return false; }
         return true;
     }
 
     function copiarTexto(texto, aoTerminar) {
         if (navigator.clipboard && window.isSecureContext) {
-            navigator.clipboard.writeText(texto).then(() => aoTerminar('Sugestão copiada. Cole no e-mail para o administrador.'), () => aoTerminar(legadoCopiar(texto)));
+            navigator.clipboard.writeText(texto).then(() => aoTerminar('status.copiado'), () => aoTerminar(legadoCopiar(texto)));
             return;
         }
         aoTerminar(legadoCopiar(texto));
@@ -459,45 +475,42 @@
         let ok = false;
         try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
         sel.removeAllRanges();
-        return ok ? 'Sugestão copiada. Cole no e-mail para o administrador.' : 'Seleção pronta no painel de baixo: copie manualmente (Ctrl+C).';
+        return ok ? 'status.copiado' : 'status.selecionado';
     }
 
     form.addEventListener('submit', (ev) => {
         ev.preventDefault();
-        const status = $('msgStatus');
         const p = preparar();
-        if (!confirmar((m) => { status.textContent = m; }, p)) return;
+        if (!confirmar(p)) return;
 
         if (enderecoConfigurendo()) {
             $('painelTexto').hidden = false;
-            status.textContent = 'O destino ainda não foi configurado em EMAIL_ADMIN. Use Copiar sugestão ou Baixar .json e envie ao administrador.';
+            statusDe('status.semDestino');
             return;
         }
-        const mailtoDe = (corpo) => `mailto:${EMAIL_ADMIN}?subject=${encodeURIComponent(ASSUNTO + ' — ' + p.name)}&body=${encodeURIComponent(corpo)}`;
+        const mailtoDe = (corpo) => `mailto:${EMAIL_ADMIN}?subject=${encodeURIComponent(I18N.t('sugerir.assunto') + ' — ' + p.name)}&body=${encodeURIComponent(corpo)}`;
         let corpo = montarMensagem(p);
         let mailto = mailtoDe(corpo);
         if (mailto.length > 1900) { corpo = montarMensagem(p, true); mailto = mailtoDe(corpo); }
         if (mailto.length > 1900) {
             $('painelTexto').hidden = false;
-            status.textContent = 'A mensagem ficou longa demais para o link de e-mail. Copie o texto pronto abaixo (o bloco codificado está no fim) ou baixe o .json.';
+            statusDe('status.muitoLonga');
             return;
         }
-        status.textContent = 'Abrindo seu programa de e-mail… Se nada acontecer, use Copiar sugestão.';
+        statusDe('status.abrindo');
         window.location.href = mailto;
         $('painelTexto').hidden = false;
     });
 
     $('btnCopiar').addEventListener('click', () => {
-        const status = $('msgStatus');
         const p = preparar();
-        if (!confirmar((m) => { status.textContent = m; }, p)) return;
-        copiarTexto(montarMensagem(p), (m) => { status.textContent = m; $('painelTexto').hidden = false; });
+        if (!confirmar(p)) return;
+        copiarTexto(montarMensagem(p), (chave) => { statusDe(chave); $('painelTexto').hidden = false; });
     });
 
     $('btnBaixar').addEventListener('click', () => {
-        const status = $('msgStatus');
         const p = preparar();
-        if (!confirmar((m) => { status.textContent = m; }, p)) return;
+        if (!confirmar(p)) return;
         const nomeArquivo = `sugestao-${slug(p.name) || 'software'}.json`;
         const blob = new Blob([JSON.stringify(p, null, 2)], { type: 'application/json' });
         const url = URL.createObjectURL(blob);
@@ -505,18 +518,17 @@
         a.href = url; a.download = nomeArquivo;
         document.body.appendChild(a); a.click(); a.remove();
         setTimeout(() => URL.revokeObjectURL(url), 4000);
-        status.textContent = `Arquivo ${nomeArquivo} baixado. Anexe-o ao e-mail para o administrador.`;
+        statusDe('status.baixado', { arquivo: nomeArquivo });
     });
 
     $('btnLimpar').addEventListener('click', () => {
         form.reset();
         $('avisoDuplicado').hidden = true;
         $('painelTexto').hidden = true;
-        $('msgStatus').textContent = '';
         mostrarErros({});
         ['name', 'website', 'description', 'area', 'price', 'license'].forEach(c => { const e = $(c); if (e) e.setAttribute('aria-invalid', 'false'); });
         try { localStorage.removeItem(RASCUNHO); } catch (e) { }
-        $('msgStatus').textContent = 'Formulário limpo e rascunho apagado.';
+        statusDe('status.limpo');
     });
 
     // ── Rascunho automático ───────────────────────────────────────────────────
@@ -553,17 +565,24 @@
         $('proponente-nome').value = pr.nome || '';
         $('proponente-email').value = pr.email || '';
         atualizarAvisoDuplicado(coletar());
-        $('msgStatus').textContent = 'Rascunho recuperado deste navegador.';
+        statusDe('status.rascunho');
         return true;
     }
 
+    I18N.init({
+        onChange: () => {
+            preparar();
+            mostrarErros(errosMostrados, true);
+            if (ultimaMensagem) statusDe(ultimaMensagem.chave, ultimaMensagem.variaveis);
+        }
+    });
     $('avisoEmail').hidden = !enderecoConfigurendo();
     restaurarRascunho();
     </script>
 
 <footer class="site-footer">
-    <span>Faltou alguma ferramenta? <a href="sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
-    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;">Desenvolvido pelo Pople Computational Chemistry Laboratory </div>
+    <span data-i18n="rodape.sugerir">Faltou alguma ferramenta? <a href="sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
+    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;"><span data-i18n-text="rodape.credito">Desenvolvido pelo Pople Computational Chemistry Laboratory</span></div>
 </footer>
 </body>
 </html>

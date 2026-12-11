@@ -1,22 +1,32 @@
 # CompMol - Portal de Aplicações Computacionais Moleculares
 
-Catálogo aberto, em português, de softwares e bases de dados usados em química computacional — química quântica, DFT de sólidos, dinâmica molecular, quimioinformática, docking, visualização, bioquímica e portais de dados. Cada entrada tem uma página dedicada com resumo, métodos suportados, plataformas, forma de citação e links oficiais verificados.
+Catálogo aberto, em português e inglês, de softwares e bases de dados usados em química computacional — química quântica, DFT de sólidos, dinâmica molecular, quimioinformática, docking, visualização, bioquímica e portais de dados. Cada entrada tem uma página dedicada com resumo, métodos suportados, plataformas, forma de citação e links oficiais verificados.
 
 É um site **totalmente estático**: HTML, CSS e JavaScript puro, sem framework, sem build e sem servidor. Basta abrir `index.html` no navegador.
 
 ## Marca e identidade visual
 
-O portal usa paleta azul e branco. O rodapé da página principal exibe o crédito "Desenvolvido pelo Pople Computational Chemistry".
+O portal usa paleta azul e branco. O rodapé da página principal exibe o crédito "Desenvolvido pelo Pople Computational Chemistry Laboratory".
 
 ## Como usar
 
-- **Buscar** — o campo de busca cobre nome, descrição, tags, métodos, plataformas e licença, ignora acentos e aceita várias palavras (ex.: `planos de onda`, `ccsd`, `gpu`).
+- **Buscar** — o campo de busca cobre nome, descrição, tags, métodos, plataformas e licença, ignora acentos e aceita várias palavras (ex.: `planos de onda`, `ccsd`, `gpu`). Em inglês, a busca também alcança `description_en` e os métodos traduzidos (`basis set`, `force field`).
 - **Filtrar** — por área de estudo, aplicabilidade e preço. Ao filtrar, os cards de resumo dão lugar a um único card com o número de resultados.
 - **Comparar** — clique em *⚖️ Comparar* em até 3 cards e abra a tabela lado a lado (preço, licença, plataformas, métodos, documentação, download, código-fonte).
-- **Compartilhar** — filtros, busca e seleção de comparação vivem na URL (`?area=docking&price=free&busca=vina&comparar=20,11`). O botão *🔗 Copiar link desta seleção* gera um link que reabre a página exatamente naquele estado.
+- **Trocar o idioma** — o botão **🌐 English / Português** no canto superior direito converte a interface e o conteúdo do catálogo. Veja [Idioma](#idioma).
+- **Compartilhar** — filtros, busca, seleção de comparação e idioma vivem na URL (`?area=docking&price=free&busca=vina&comparar=20,11&lang=en`). O botão *🔗 Copiar link desta seleção* gera um link que reabre a página exatamente naquele estado.
 - **Sugerir** — faltou alguma ferramenta? O formulário de sugestão leva a proposta ao administrador, que aprova antes de entrar no catálogo. Veja [Sugerir um software ou base de dados](#sugerir-um-software-ou-base-de-dados).
 
 > A URL só é atualizada quando o site é servido por HTTP. Abrindo `index.html` com duplo clique (`file://`), o navegador bloqueia a escrita na barra de endereços — filtros e comparação continuam funcionando normalmente, apenas não são compartilháveis.
+
+## Idioma
+
+Todo o site existe em **português** (padrão) e **inglês**. O botão no canto superior direito alterna os dois; a escolha fica no `localStorage` (`qcat_idioma_v1`) e pode ser fixada na URL com `?lang=en` ou `?lang=pt`.
+
+- **Interface** — rótulos, botões, mensagens de status e vocabulários (`area`, `price`, `applicability`) vêm do dicionário de [`i18n.js`](i18n.js), com uma chave por texto nas duas línguas.
+- **Conteúdo do catálogo** — as versões traduzidas ficam em `description_en` (`dados/softwares.json`) e `resumo_en`, `recursos_en`, `licenca_en` (`dados/detalhes.json`). Sem o campo em inglês, a página mostra o texto em português, então dá para cadastrar um software só em pt-BR e traduzir depois.
+- **Páginas geradas** — `gerar-paginas.js` escreve cada frase traduzível duas vezes (`.tr-pt` e `.tr-en`) e o CSS deixa visível apenas o par do idioma ativo, o que mantém a página legível mesmo sem JavaScript.
+- **Busca** — alcançando os dois idiomas, `basis set` e `planos de onda` retornam as mesmas entradas.
 
 ## Estrutura
 
@@ -24,6 +34,7 @@ O portal usa paleta azul e branco. O rodapé da página principal exibe o crédi
 index.html              página principal (cards, filtros, busca, comparação) — editável à mão
 sugerir.html            formulário para propor um software ou base de dados
 admin.html              painel de revisão das sugestões (uso do mantenedor)
+i18n.js                 dicionário pt/en, persistência do idioma e botão de troca
 gerar-paginas.js        recria as páginas do site a partir dos dados
 mesclar-sugestoes.js    aplica ao catálogo o pacote de sugestões aprovadas
 dados/

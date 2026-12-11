@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="CompMol - Portal de Aplicações Computacionais Moleculares: catálogo de softwares e bases de dados para química computacional, busca, filtros e comparação de ferramentas para pesquisa e ensino.">
+    <meta name="description" data-i18n-content="marca.meta" content="CompMol - Portal de Aplicações Computacionais Moleculares: catálogo de softwares e bases de dados para química computacional, busca, filtros e comparação de ferramentas para pesquisa e ensino.">
     <title>CompMol</title>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -111,110 +111,110 @@
 </head>
 <body>
 <header>
-    <h1><img src="assets/Designer.png" alt="CompMol" style="height: 4rem; width: auto; vertical-align: middle; margin-right: 1rem;">CompMol</h1>
-    <p id="headerDesc">Portal de Aplicações Computacionais Moleculares</p>
+    <h1><img src="assets/Designer.png" alt="CompMol" style="height: 4rem; width: auto; vertical-align: middle; margin-right: 1rem;"><span data-i18n="marca.nome">CompMol</span></h1>
+    <p id="headerDesc" data-i18n="marca.tagline">Portal de Aplicações Computacionais Moleculares</p>
 </header>
 
 <div class="container">
     <aside class="sidebar">
         <div class="search-container">
             <div class="search-box">
-                <input type="search" id="searchInput" placeholder="Buscar software..." aria-label="Buscar software por nome, método, licença ou descrição">
+                <input type="search" id="searchInput" data-i18n-placeholder="indice.busca.placeholder" data-i18n-aria-label="indice.busca.aria" placeholder="Buscar software..." aria-label="Buscar software por nome, método, licença ou descrição">
             </div>
-            <p class="search-dica">A busca também cobre tags, métodos, licença e descrição. Use várias palavras.</p>
-            <a class="btn-sugerir" href="sugerir.html">➕ Sugerir software ou base de dados</a>
+            <p class="search-dica" data-i18n="indice.busca.dica">A busca também cobre tags, métodos, licença e descrição. Use várias palavras.</p>
+            <a class="btn-sugerir" href="sugerir.html" data-i18n="acao.sugerir">➕ Sugerir software ou base de dados</a>
         </div>
 
         <div class="filter-group">
-            <h3>📊 Área de Estudo</h3>
-            <button class="filter-btn active" data-filter="area" data-value="all">Todas as áreas</button>
-            <button class="filter-btn" data-filter="area" data-value="quimica-quantica">Química Quântica</button>
-            <button class="filter-btn" data-filter="area" data-value="dft-solidos">DFT e Sólidos</button>
-            <button class="filter-btn" data-filter="area" data-value="dinamica-molecular">Dinâmica Molecular</button>
-            <button class="filter-btn" data-filter="area" data-value="quimioinformatica">Quimioinformática</button>
-            <button class="filter-btn" data-filter="area" data-value="bioquimica">Bioquímica / Proteínas</button>
-            <button class="filter-btn" data-filter="area" data-value="visualizacao">Visualização Molecular</button>
-            <button class="filter-btn" data-filter="area" data-value="docking">Docking e Descoberta de Fármacos</button>
-            <button class="filter-btn" data-filter="area" data-value="bases-dados">Bases de Dados e Portais</button>
+            <h3 data-i18n="indice.filtro.area">📊 Área de Estudo</h3>
+            <button class="filter-btn active" data-filter="area" data-value="all" data-i18n-text="indice.filtro.area.todas">Todas as áreas</button>
+            <button class="filter-btn" data-filter="area" data-value="quimica-quantica" data-i18n-text="area.quimica-quantica">Química Quântica</button>
+            <button class="filter-btn" data-filter="area" data-value="dft-solidos" data-i18n-text="area.dft-solidos">DFT e Sólidos</button>
+            <button class="filter-btn" data-filter="area" data-value="dinamica-molecular" data-i18n-text="area.dinamica-molecular">Dinâmica Molecular</button>
+            <button class="filter-btn" data-filter="area" data-value="quimioinformatica" data-i18n-text="area.quimioinformatica">Quimioinformática</button>
+            <button class="filter-btn" data-filter="area" data-value="bioquimica" data-i18n-text="area.bioquimica">Bioquímica / Proteínas</button>
+            <button class="filter-btn" data-filter="area" data-value="visualizacao" data-i18n-text="area.visualizacao">Visualização Molecular</button>
+            <button class="filter-btn" data-filter="area" data-value="docking" data-i18n-text="area.docking">Docking e Descoberta de Fármacos</button>
+            <button class="filter-btn" data-filter="area" data-value="bases-dados" data-i18n-text="area.bases-dados">Bases de Dados e Portais</button>
         </div>
 
         <div class="filter-group">
-            <h3>🖥️ Aplicabilidade</h3>
-            <button class="filter-btn active" data-filter="app" data-value="all">Todos os tipos</button>
-            <button class="filter-btn" data-filter="app" data-value="desktop">Desktop (Win/Mac/Linux)</button>
-            <button class="filter-btn" data-filter="app" data-value="hpc">HPC / Supercomputadores</button>
-            <button class="filter-btn" data-filter="app" data-value="web">Web / Nuvem</button>
-            <button class="filter-btn" data-filter="app" data-value="cli">CLI / Linha de Comando</button>
-            <button class="filter-btn" data-filter="app" data-value="python">Python / Biblioteca</button>
+            <h3 data-i18n="indice.filtro.app">🖥️ Aplicabilidade</h3>
+            <button class="filter-btn active" data-filter="app" data-value="all" data-i18n-text="indice.filtro.app.todos">Todos os tipos</button>
+            <button class="filter-btn" data-filter="app" data-value="desktop" data-i18n-text="indice.filtro.app.desktop">Desktop (Win/Mac/Linux)</button>
+            <button class="filter-btn" data-filter="app" data-value="hpc" data-i18n-text="app.hpc">HPC / Supercomputadores</button>
+            <button class="filter-btn" data-filter="app" data-value="web" data-i18n-text="app.web">Web / Nuvem</button>
+            <button class="filter-btn" data-filter="app" data-value="cli" data-i18n-text="app.cli">CLI / Linha de Comando</button>
+            <button class="filter-btn" data-filter="app" data-value="python" data-i18n-text="app.python">Python / Biblioteca</button>
         </div>
 
         <div class="filter-group">
-            <h3>💰 Preço para Uso</h3>
-            <button class="filter-btn active" data-filter="price" data-value="all">Todos os preços</button>
-            <button class="filter-btn" data-filter="price" data-value="free">Gratuito / Open Source</button>
-            <button class="filter-btn" data-filter="price" data-value="academic">Grátis Acadêmico / Pago Comercial</button>
-            <button class="filter-btn" data-filter="price" data-value="paid">Pago / Comercial</button>
-            <button class="filter-btn" data-filter="price" data-value="freemium">Freemium</button>
+            <h3 data-i18n="indice.filtro.preco">💰 Preço para Uso</h3>
+            <button class="filter-btn active" data-filter="price" data-value="all" data-i18n-text="indice.filtro.preco.todos">Todos os preços</button>
+            <button class="filter-btn" data-filter="price" data-value="free" data-i18n-text="preco.free">Gratuito / Open Source</button>
+            <button class="filter-btn" data-filter="price" data-value="academic" data-i18n-text="preco.academic">Grátis Acadêmico / Pago Comercial</button>
+            <button class="filter-btn" data-filter="price" data-value="paid" data-i18n-text="preco.paid">Pago / Comercial</button>
+            <button class="filter-btn" data-filter="price" data-value="freemium" data-i18n-text="preco.freemium">Freemium</button>
         </div>
 
         <div style="margin-top: 1.5rem; padding: 1rem; background: #f0f4ff; border-radius: 10px; border: 1px solid #e1e8ff;">
-            <strong style="color:#1a2a6c;">📈 Total:</strong> <span id="sidebarCount" style="color:#1a2a6c; font-size:1.1rem;">0</span> softwares
+            <strong style="color:#1a2a6c;" data-i18n-text="indice.sidebar.total">📈 Total:</strong> <span id="sidebarCount" style="color:#1a2a6c; font-size:1.1rem;">0</span> <span data-i18n-text="indice.sidebar.itens">softwares</span>
         </div>
 
         <div class="share-box">
-            <button type="button" class="btn-ghost" id="shareBtn">🔗 Copiar link desta seleção</button>
+            <button type="button" class="btn-ghost" id="shareBtn" data-i18n-text="indice.compartilhar">🔗 Copiar link desta seleção</button>
             <p class="share-msg" id="shareMsg" role="status"></p>
         </div>
     </aside>
 
     <main class="main-content">
         <section id="purposeSection" class="purpose-section">
-            <h2>🎯 Sobre este Catálogo</h2>
-            <p>Este portal reúne os <strong>principais softwares disponíveis</strong> para química computacional em um único local, facilitando a escolha da ferramenta ideal para suas necessidades de pesquisa e ensino.</p>
-            <p>Seja você um estudante iniciando em simulações moleculares, um pesquisador acadêmico em busca de ferramentas open source, ou um profissional da indústria avaliando soluções comerciais, aqui você encontra informações essenciais para comparar e selecionar o software mais adequado ao seu projeto.</p>
+            <h2 data-i18n="indice.sobre.titulo">🎯 Sobre este Catálogo</h2>
+            <p data-i18n="indice.sobre.p1">Este portal reúne os <strong>principais softwares disponíveis</strong> para química computacional em um único local, facilitando a escolha da ferramenta ideal para suas necessidades de pesquisa e ensino.</p>
+            <p data-i18n="indice.sobre.p2">Seja você um estudante iniciando em simulações moleculares, um pesquisador acadêmico em busca de ferramentas open source, ou um profissional da indústria avaliando soluções comerciais, aqui você encontra informações essenciais para comparar e selecionar o software mais adequado ao seu projeto.</p>
             <div class="purpose-features">
                 <div class="purpose-feature">
-                    <strong>🔍 Busca Rápida</strong>
-                    <span>Nome, método, licença e tags</span>
+                    <strong data-i18n-text="indice.sobre.f1">🔍 Busca Rápida</strong>
+                    <span data-i18n-text="indice.sobre.f1d">Nome, método, licença e tags</span>
                 </div>
                 <div class="purpose-feature">
-                    <strong>📊 Filtros Inteligentes</strong>
-                    <span>Por área, aplicação e preço</span>
+                    <strong data-i18n-text="indice.sobre.f2">📊 Filtros Inteligentes</strong>
+                    <span data-i18n-text="indice.sobre.f2d">Por área, aplicação e preço</span>
                 </div>
                 <div class="purpose-feature">
-                    <strong>⚖️ Comparação</strong>
-                    <span>Até 3 ferramentas lado a lado</span>
+                    <strong data-i18n-text="indice.sobre.f3">⚖️ Comparação</strong>
+                    <span data-i18n-text="indice.sobre.f3d">Até 3 ferramentas lado a lado</span>
                 </div>
                 <div class="purpose-feature">
-                    <strong>🔗 Links Oficiais</strong>
-                    <span>Acesso direto aos sites</span>
+                    <strong data-i18n-text="indice.sobre.f4">🔗 Links Oficiais</strong>
+                    <span data-i18n-text="indice.sobre.f4d">Acesso direto aos sites</span>
                 </div>
             </div>
         </section>
 
         <div class="stats" id="stats">
             <div class="stat-card stat-summary">
-                <h4>Total de Softwares</h4>
+                <h4 data-i18n-text="indice.stats.total">Total de Softwares</h4>
                 <span class="number" id="statTotal">0</span>
             </div>
             <div class="stat-card stat-summary">
-                <h4>Gratuitos / Open Source</h4>
+                <h4 data-i18n-text="indice.stats.gratuitos">Gratuitos / Open Source</h4>
                 <span class="number" id="statFree">0</span>
             </div>
             <div class="stat-card stat-summary">
-                <h4>Áreas Cobertas</h4>
+                <h4 data-i18n-text="indice.stats.areas">Áreas Cobertas</h4>
                 <span class="number" id="statAreas">0</span>
             </div>
             <div class="stat-card">
-                <h4>Resultados Exibidos</h4>
+                <h4 data-i18n-text="indice.stats.resultados">Resultados Exibidos</h4>
                 <span class="number" id="statResults" aria-live="polite">0</span>
             </div>
         </div>
 
         <div id="emptyState" class="empty-state">
-            <h2>Nenhum software encontrado</h2>
-            <p>Tente ajustar os filtros ou a busca.</p>
-            <button type="button" class="btn-primary" id="resetBtn">Limpar filtros e busca</button>
+            <h2 data-i18n-text="indice.vazio.titulo">Nenhum software encontrado</h2>
+            <p data-i18n-text="indice.vazio.texto">Tente ajustar os filtros ou a busca.</p>
+            <button type="button" class="btn-primary" id="resetBtn" data-i18n-text="indice.vazio.limpar">Limpar filtros e busca</button>
         </div>
 
         <div class="software-grid" id="softwareGrid">
@@ -223,51 +223,32 @@
 </div>
 
 <footer class="site-footer">
-    <span>Faltou alguma ferramenta? <a href="sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
-    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;">Desenvolvido pelo Pople Computational Chemistry Laboratory</div>
+    <span data-i18n="rodape.sugerir">Faltou alguma ferramenta? <a href="sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
+    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;"><span data-i18n-text="rodape.credito">Desenvolvido pelo Pople Computational Chemistry Laboratory</span></div>
 </footer>
 
 <div class="compare-bar" id="compareBar" hidden>
     <strong id="compareInfo">0 selecionados</strong>
-    <button type="button" class="btn-primary" id="compareOpen">⚖️ Comparar</button>
-    <button type="button" class="btn-ghost" id="compareClear">Limpar seleção</button>
+    <button type="button" class="btn-primary" id="compareOpen" data-i18n-text="indice.card.comparar">⚖️ Comparar</button>
+    <button type="button" class="btn-ghost" id="compareClear" data-i18n-text="indice.barra.limpar">Limpar seleção</button>
 </div>
 
-<div class="compare-overlay" id="compareOverlay" role="dialog" aria-modal="true" aria-label="Comparação de softwares" hidden>
+<div class="compare-overlay" id="compareOverlay" role="dialog" aria-modal="true" data-i18n-aria-label="indice.comparacao.aria" aria-label="Comparação de softwares" hidden>
     <div class="compare-panel">
-        <button type="button" class="compare-close" id="compareClose" aria-label="Fechar comparação">✕</button>
+        <button type="button" class="compare-close" id="compareClose" data-i18n-aria-label="indice.comparacao.fechar" aria-label="Fechar comparação">✕</button>
         <div id="compareContent"></div>
     </div>
 </div>
 
 <script src="dados/catalogo.js"></script>
+<script src="i18n.js"></script>
 <script>
     const MAX_COMPARACAO = 3;
-    const LABELS = {
-        area: {
-            'quimica-quantica': 'Química Quântica',
-            'dft-solidos': 'DFT e Sólidos',
-            'dinamica-molecular': 'Dinâmica Molecular',
-            'quimioinformatica': 'Quimioinformática',
-            'bioquimica': 'Bioquímica / Proteínas',
-            'visualizacao': 'Visualização Molecular',
-            'docking': 'Docking e Descoberta de Fármacos',
-            'bases-dados': 'Bases de Dados e Portais'
-        },
-        price: {
-            free: 'Gratuito / Open Source',
-            academic: 'Grátis Acadêmico / Pago Comercial',
-            paid: 'Pago / Comercial',
-            freemium: 'Freemium'
-        },
-        app: {
-            desktop: 'Desktop',
-            hpc: 'HPC / Supercomputadores',
-            web: 'Web / Nuvem',
-            cli: 'CLI / Linha de Comando',
-            python: 'Python / Biblioteca'
-        }
-    };
+    const rotuloVocab = (prefixo) => (chave) =>
+        (I18N.TEXTOS.pt[prefixo + '.' + chave] ? I18N.t(prefixo + '.' + chave) : chave);
+    const getAreaLabel = rotuloVocab('area');
+    const getPriceLabel = rotuloVocab('preco');
+    const getAppLabel = rotuloVocab('app');
 
     const grid = document.getElementById('softwareGrid');
     const searchInput = document.getElementById('searchInput');
@@ -286,14 +267,12 @@
     const esc = (v) => String(v)
         .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
     const semAcento = (v) => String(v).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-    const getAreaLabel = (a) => LABELS.area[a] || a;
-    const getPriceLabel = (p) => LABELS.price[p] || p;
-    const getAppLabel = (a) => LABELS.app[a] || a;
 
+    // O corpus de busca traz as duas línguas: um termo inglês acha um cadastro escrito em português.
     function textoDeBusca(s) {
         return semAcento([
-            s.name, s.description, s.license, getAreaLabel(s.area),
-            (s.tags || []).join(' '), (s.recursos || []).join(' '),
+            s.name, s.description, s.description_en, s.license, s.license_en, getAreaLabel(s.area),
+            (s.tags || []).join(' '), (s.recursos || []).join(' '), (s.recursos_en || []).join(' '),
             (s.plataformas || []).join(' ')
         ].join(' '));
     }
@@ -318,6 +297,7 @@
         if (currentFilters.price !== 'all') p.set('price', currentFilters.price);
         if (searchInput.value.trim()) p.set('busca', searchInput.value.trim());
         if (selecionados.size) p.set('comparar', [...selecionados].join(','));
+        if (I18N.get() === 'en') p.set('lang', 'en');
         const url = location.pathname + (p.toString() ? '?' + p.toString().replace(/%2C/g, ',') : '') + location.hash;
         try {
             history.replaceState(null, '', url);
@@ -363,12 +343,12 @@
 
     function atualizarBarraComparacao() {
         compareBar.hidden = selecionados.size === 0;
-        compareInfo.textContent = `${selecionados.size} de ${MAX_COMPARACAO} selecionados`;
+        compareInfo.textContent = I18N.t('indice.barra.selecionados', { n: selecionados.size, max: MAX_COMPARACAO });
         document.querySelectorAll('.compare-toggle').forEach(btn => {
             const id = Number(btn.dataset.id);
             const marcado = selecionados.has(id);
             btn.setAttribute('aria-pressed', String(marcado));
-            btn.textContent = marcado ? '✓ Na comparação' : '⚖️ Comparar';
+            btn.textContent = marcado ? I18N.t('indice.card.naComparacao') : I18N.t('indice.card.comparar');
             btn.disabled = !marcado && selecionados.size >= MAX_COMPARACAO;
         });
     }
@@ -396,14 +376,14 @@
                     </div>
                 </div>
                 <div class="card-body">
-                    <p>${esc(s.description)}</p>
+                    <p>${esc(I18N.campo(s, 'description'))}</p>
                     <div class="tags">${tagsHtml}</div>
-                    <p class="card-open">Ver detalhes →</p>
+                    <p class="card-open">${esc(I18N.t('indice.card.detalhes'))}</p>
                 </div>
             </a>
             <div class="card-footer">
-                <span class="license">${esc(s.license)}</span>
-                <button type="button" class="compare-toggle" data-id="${s.id}" aria-pressed="false">⚖️ Comparar</button>
+                <span class="license">${esc(I18N.campo(s, 'license'))}</span>
+                <button type="button" class="compare-toggle" data-id="${s.id}" aria-pressed="false">${esc(I18N.t('indice.card.comparar'))}</button>
             </div>`;
         card.querySelector('.compare-toggle').addEventListener('click', () => alternarSelecao(s.id));
         return card;
@@ -420,38 +400,39 @@
         atualizarBarraComparacao();
     }
 
-    function linkCelula(url, rotulo) {
-        return url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(rotulo)}</a>` : '—';
+    function linkCelula(url, chave) {
+        return url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(I18N.t(chave))}</a>` : '—';
     }
 
     function montarComparacao() {
         const itens = CATALOGO.filter(s => selecionados.has(s.id));
         if (itens.length < 2) {
-            compareContent.innerHTML = '<h2>Comparação</h2><p>Selecione pelo menos duas ferramentas para comparar.</p>';
+            compareContent.innerHTML = `<h2>${esc(I18N.t('indice.comparacao.cabecalho'))}</h2><p>${esc(I18N.t('indice.comparacao.duas'))}</p>`;
         } else {
+            const abrir = 'indice.comparacao.abrir';
             const campos = [
-                ['Área', s => esc(getAreaLabel(s.area))],
-                ['Preço', s => esc(getPriceLabel(s.price))],
-                ['Licença', s => esc(s.license)],
-                ['Plataformas', s => s.plataformas.length ? esc(s.plataformas.join(', ')) : '—'],
-                ['Aplicabilidade', s => esc(s.applicability.map(getAppLabel).join(', '))],
-                ['Métodos e recursos', s => (s.recursos || []).length ? esc(s.recursos.slice(0, 7).join('; ')) : '—'],
-                ['Documentação', s => linkCelula(s.links && s.links.documentacao, 'abrir')],
-                ['Download', s => linkCelula(s.links && s.links.download, 'abrir')],
-                ['Tutoriais', s => linkCelula(s.links && s.links.tutorial, 'abrir')],
-                ['Suporte', s => linkCelula(s.links && s.links.suporte, 'abrir')],
-                ['Código-fonte', s => linkCelula(s.links && s.links.codigo, 'abrir')],
-                ['Site oficial', s => linkCelula(s.website, 'abrir')],
-                ['Página no catálogo', s => `<a href="${esc(s.arquivo)}" target="_blank" rel="noopener">ver</a>`]
+                ['indice.comparacao.area', s => esc(getAreaLabel(s.area))],
+                ['indice.comparacao.preco', s => esc(getPriceLabel(s.price))],
+                ['indice.comparacao.licenca', s => esc(I18N.campo(s, 'license'))],
+                ['indice.comparacao.plataformas', s => s.plataformas.length ? esc(s.plataformas.join(', ')) : '—'],
+                ['indice.comparacao.aplicabilidade', s => esc(s.applicability.map(getAppLabel).join(', '))],
+                ['indice.comparacao.metodos', s => (I18N.campo(s, 'recursos') || []).length ? esc(I18N.campo(s, 'recursos').slice(0, 7).join('; ')) : '—'],
+                ['indice.comparacao.documentacao', s => linkCelula(s.links && s.links.documentacao, abrir)],
+                ['indice.comparacao.download', s => linkCelula(s.links && s.links.download, abrir)],
+                ['indice.comparacao.tutoriais', s => linkCelula(s.links && s.links.tutorial, abrir)],
+                ['indice.comparacao.suporte', s => linkCelula(s.links && s.links.suporte, abrir)],
+                ['indice.comparacao.codigo', s => linkCelula(s.links && s.links.codigo, abrir)],
+                ['indice.comparacao.site', s => linkCelula(s.website, abrir)],
+                ['indice.comparacao.pagina', s => `<a href="${esc(s.arquivo)}" target="_blank" rel="noopener">${esc(I18N.t('indice.comparacao.ver'))}</a>`]
             ];
             compareContent.innerHTML = `
-                <h2>⚖️ Comparação de ${itens.length} ferramentas</h2>
+                <h2>${esc(I18N.t('indice.comparacao.titulo', { n: itens.length }))}</h2>
                 <table class="compare-table">
                     <thead>
                         <tr><th></th>${itens.map(s => `<th>${esc(s.name)}</th>`).join('')}</tr>
                     </thead>
                     <tbody>
-                        ${campos.map(([rotulo, fn]) => `<tr><th scope="row">${esc(rotulo)}</th>${itens.map(s => `<td>${fn(s)}</td>`).join('')}</tr>`).join('')}
+                        ${campos.map(([chave, fn]) => `<tr><th scope="row">${esc(I18N.t(chave))}</th>${itens.map(s => `<td>${fn(s)}</td>`).join('')}</tr>`).join('')}
                     </tbody>
                 </table>`;
         }
@@ -473,6 +454,13 @@
     }
 
     document.addEventListener('DOMContentLoaded', () => {
+        I18N.init({
+            onChange: () => {
+                render();
+                escreverEstadoNaUrl();
+                if (!compareOverlay.hidden) montarComparacao();
+            }
+        });
         lerEstadoDaUrl();
         sincronizarBotoes();
         render();
@@ -500,7 +488,7 @@
             const msg = document.getElementById('shareMsg');
             try {
                 await navigator.clipboard.writeText(location.href);
-                msg.textContent = 'Link copiado para a área de transferência.';
+                msg.textContent = I18N.t('indice.compartilhar.ok');
             } catch (err) {
                 msg.textContent = location.href;
             }

@@ -30,7 +30,7 @@ const PRICE = {
     freemium: 'Freemium'
 };
 const APP = {
-    desktop: 'Desktop (Win/Mac/Linux)',
+    desktop: 'Desktop',
     hpc: 'HPC / Supercomputadores',
     web: 'Web / Nuvem',
     cli: 'CLI / Linha de Comando',
@@ -111,6 +111,8 @@ const CSS = `
         .aviso { margin-top: 1.5rem; font-size: 0.85rem; color: #777; background: #f0f4ff; border: 1px solid #e1e8ff; border-radius: 8px; padding: 0.9rem 1.1rem; }
         .website-link { display: inline-flex; align-items: center; gap: 0.5rem; background: #1a2a6c; color: white; padding: 0.8rem 1.5rem; border-radius: 6px; text-decoration: none; font-weight: 600; transition: background 0.2s; }
         .website-link:hover { background: #1a2a6c; }
+        html[lang="en"] .tr-pt { display: none; }
+        html:not([lang="en"]) .tr-en { display: none; }
         @media (max-width: 768px) { .container { padding: 1rem; } header h1 { font-size: 1.8rem; } .detail-body { padding: 1.25rem; } .recursos { grid-template-columns: 1fr; } }
         .site-footer { width: 100%; margin: 0 auto; padding: 0 clamp(1rem, 2.5vw, 3rem) 2.5rem; display: flex; flex-direction: column; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: #1a2a6c; text-align: center; }`;
 
@@ -133,29 +135,58 @@ function buildLinks(detalhe, fallbackSite) {
         return true;
     }).map(([tipo, url]) => `
                     <a class="link-card" href="${esc(url)}" target="_blank" rel="noopener noreferrer">
-                        <span>${esc(LINK_LABELS[tipo] || tipo)}</span>
+                        <span${LINK_LABELS[tipo] ? ` data-i18n-text="detalhe.link.${tipo}"` : ''}>${esc(LINK_LABELS[tipo] || tipo)}</span>
                         <span class="domain">${esc(domainOf(url))}</span>
                     </a>`).join('');
 }
 
+// Emite o par bilíngue de um elemento: sem tradução, um só elemento em português.
+// A escolha de idioma é feita por CSS a partir de <html lang>, então o conteúdo
+// funciona mesmo sem JavaScript; o i18n.js apenas troca o atributo lang.
+function bil(tag, classes, pt, en) {
+    const abrir = (extra) => {
+        const c = [classes, extra].filter(Boolean).join(' ');
+        return `<${tag}${c ? ` class="${c}"` : ''}`;
+    };
+    if (!en || en === pt) return `${abrir('')}>${pt}</${tag}>`;
+    return `${abrir('tr-pt')} lang="pt-BR">${pt}</${tag}>\n                    ${abrir('tr-en')} lang="en">${en}</${tag}>`;
+}
+
+// Rótulo do vocabulário: o texto vivo vem do dicionário (i18n.js), o conteúdo do HTML é o padrão em português.
+function rotuloElemento(prefixo, chave, mapa, tag, classes) {
+    const pt = mapa[chave] || chave;
+    const attrs = [classes ? `class="${classes}"` : '', mapa[chave] ? `data-i18n-text="${prefixo}.${chave}"` : '']
+        .filter(Boolean).join(' ');
+    return `<${tag}${attrs ? ' ' + attrs : ''}>${esc(pt)}</${tag}>`;
+}
+
 function page(s, detalhe) {
-    const areaLabel = esc(AREA[s.area] || s.area);
-    const priceLabel = esc(PRICE[s.price] || s.price);
+    const areaBadge = rotuloElemento('area', s.area, AREA, 'span', 'badge badge-area');
+    const priceBadge = rotuloElemento('preco', s.price, PRICE, 'span', `badge badge-price price-${s.price}`);
     const appBadges = s.applicability
-        .map(a => `<span class="badge badge-applicability app-${a}">${esc(APP[a] || a)}</span>`).join('\n                    ');
+        .map(a => rotuloElemento('app', a, APP, 'span', `badge badge-applicability app-${a}`)).join('\n                    ');
+    const areaTexto = rotuloElemento('area', s.area, AREA, 'p', null);
+    const priceTexto = rotuloElemento('preco', s.price, PRICE, 'p', null);
 
     const plataformas = detalhe && detalhe.plataformas && detalhe.plataformas.length
-        ? esc(detalhe.plataformas.join(', '))
-        : 'Não especificado no site oficial';
-    const resumo = detalhe ? esc(detalhe.resumo) : esc(s.description);
-    const licenca = esc(detalhe && detalhe.licenca ? detalhe.licenca : s.license);
-    const recursos = detalhe && detalhe.recursos && detalhe.recursos.length
-        ? detalhe.recursos.map(r => `<li>${esc(r)}</li>`).join('\n                        ')
-        : s.tags.map(r => `<li>${esc(r)}</li>`).join('\n                        ');
+        ? `<p>${esc(detalhe.plataformas.join(', '))}</p>`
+        : `<p data-i18n-text="detalhe.plataformas.nenhum">Não especificado no site oficial</p>`;
 
-    const citacao = detalhe && detalhe.publicacao ? `
+    const resumoPt = detalhe ? esc(detalhe.resumo) : esc(s.description);
+    const resumoEn = detalhe ? esc(detalhe.resumo_en || '') : esc(s.description_en || '');
+    const licencaPt = esc(detalhe && detalhe.licenca ? detalhe.licenca : s.license);
+    const licencaEn = esc(detalhe && detalhe.licenca_en ? detalhe.licenca_en : (s.license_en || ''));
+
+    const listaPt = detalhe && detalhe.recursos && detalhe.recursos.length ? detalhe.recursos : s.tags;
+    const listaEn = detalhe && detalhe.recursos_en && detalhe.recursos_en.length === listaPt.length ? detalhe.recursos_en : null;
+    const recursos = listaPt
+        .map((r, i) => bil('li', null, esc(r), listaEn ? esc(listaEn[i]) : null))
+        .join('\n                        ');
+
+    const temCitacao = detalhe && detalhe.publicacao;
+    const citacao = temCitacao ? `
                 <div class="info-section">
-                    <h3>Como citar</h3>
+                    <h3 data-i18n-text="detalhe.secao.citar">Como Citar</h3>
                     <div class="citacao">
                         <p>${esc(detalhe.publicacao)}${detalhe.doi_url ? ` &nbsp;<a href="${esc(detalhe.doi_url)}" target="_blank" rel="noopener noreferrer">DOI</a>` : ''}</p>
                     </div>
@@ -175,22 +206,22 @@ function page(s, detalhe) {
 </head>
 <body>
     <header>
-        <h1><a href="../index.html" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;">CompMol</a></h1>
-        <p>Portal de Aplicações Computacionais Moleculares</p>
+        <h1><a href="../index.html" data-i18n-aria-label="marca.voltarAria" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;"><span data-i18n="marca.nome">CompMol</span></a></h1>
+        <p data-i18n="marca.tagline">Portal de Aplicações Computacionais Moleculares</p>
     </header>
 
     <div class="container">
         <div class="nav-back">
-            <a href="../index.html">← Voltar à lista de softwares</a>
+            <a href="../index.html" data-i18n-text="acao.voltar">← Voltar à lista de softwares</a>
         </div>
 
         <div class="software-detail">
             <div class="detail-header">
                 <h2>${esc(s.name)}</h2>
-                <p class="detail-subtitle">${esc(s.description)}</p>
+                ${bil('p', 'detail-subtitle', esc(s.description), esc(s.description_en || ''))}
                 <div class="detail-meta">
-                    <span class="badge badge-area">${areaLabel}</span>
-                    <span class="badge badge-price price-${s.price}">${priceLabel}</span>
+                    ${areaBadge}
+                    ${priceBadge}
                     ${appBadges}
                 </div>
             </div>
@@ -198,56 +229,58 @@ function page(s, detalhe) {
             <div class="detail-body">
                 <div class="grid-info">
                     <div class="info-card">
-                        <h4>Área de Estudo</h4>
-                        <p>${areaLabel}</p>
+                        <h4 data-i18n-text="detalhe.secao.area">Área de Estudo</h4>
+                        ${areaTexto}
                     </div>
                     <div class="info-card">
-                        <h4>Licença</h4>
-                        <p>${licenca}</p>
+                        <h4 data-i18n-text="detalhe.secao.licenca">Licença</h4>
+                        ${bil('p', null, licencaPt, licencaEn)}
                     </div>
                     <div class="info-card">
-                        <h4>Preço para Uso</h4>
-                        <p>${priceLabel}</p>
+                        <h4 data-i18n-text="detalhe.secao.preco">Preço para Uso</h4>
+                        ${priceTexto}
                     </div>
                     <div class="info-card">
-                        <h4>Plataformas</h4>
-                        <p>${plataformas}</p>
+                        <h4 data-i18n-text="detalhe.secao.plataformas">Plataformas</h4>
+                        ${plataformas}
                     </div>
                 </div>
 
                 <div class="info-section">
-                    <h3>Visão Geral</h3>
-                    <p>${resumo}</p>
+                    <h3 data-i18n-text="detalhe.secao.visao">Visão Geral</h3>
+                    ${bil('p', null, resumoPt, resumoEn)}
                 </div>
 
                 <div class="info-section">
-                    <h3>Principais Recursos</h3>
+                    <h3 data-i18n-text="detalhe.secao.recursos">Principais Recursos</h3>
                     <ul class="recursos">
                         ${recursos}
                     </ul>
                 </div>
 
                 <div class="info-section">
-                    <h3>Tags</h3>
+                    <h3 data-i18n-text="detalhe.secao.tags">Tags</h3>
                     <div class="tags">
                         ${tagsHtml}
                     </div>
                 </div>
 ${citacao}
                 <div class="info-section">
-                    <h3>Links Úteis</h3>
+                    <h3 data-i18n-text="detalhe.secao.links">Links Úteis</h3>
                     <div class="links-grid">${buildLinks(detalhe, s.website)}
                     </div>
                 </div>
 
-                <p class="aviso">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
+                <p class="aviso" data-i18n="detalhe.verificado">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
             </div>
         </div>
     </div>
 <footer class="site-footer">
-                    <span>Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
-                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;">Desenvolvido pelo Pople Computational Chemistry Laboratory</div>
+                    <span data-i18n="rodape.sugerirSub">Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
+                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;"><span data-i18n-text="rodape.credito">Desenvolvido pelo Pople Computational Chemistry Laboratory</span></div>
                 </footer>
+<script src="../i18n.js"></script>
+<script>I18N.init();</script>
 </body>
 </html>
 `;
@@ -267,6 +300,8 @@ softwares.forEach(s => {
         ...s,
         arquivo: `softwares/${file}`,
         recursos: detalhe ? detalhe.recursos : s.tags,
+        recursos_en: detalhe && detalhe.recursos_en && detalhe.recursos_en.length === (detalhe.recursos || []).length
+            ? detalhe.recursos_en : null,
         plataformas: detalhe ? detalhe.plataformas : [],
         links: detalhe ? detalhe.links : { site: s.website }
     });
