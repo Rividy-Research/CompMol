@@ -1,6 +1,7 @@
 {
   "1": {
     "resumo": "O Gaussian 16 é a versão mais recente da série de programas Gaussian, voltada à modelagem da estrutura eletrônica com capacidades de última geração. É amplamente utilizado por químicos teóricos e computacionais, tanto na academia quanto na indústria, para calcular estruturas, energias e propriedades espectroscópicas de moléculas.",
+    "resumo_en": "Gaussian 16 is the latest version of the Gaussian series of programs, aimed at electronic structure modeling with state-of-the-art capabilities. It is widely used by theoretical and computational chemists, both in academia and in industry, to calculate structures, energies and spectroscopic properties of molecules.",
     "recursos": [
       "Hartree-Fock (HF)",
       "DFT",
@@ -10,6 +11,15 @@
       "ONIOM (métodos multinível)",
       "Análise vibracional (IR/Raman/VCD/ROA)"
     ],
+    "recursos_en": [
+      "Hartree-Fock (HF)",
+      "DFT",
+      "MP2 and coupled cluster methods (CCSD)",
+      "CASSCF",
+      "Semiempirical methods (AM1/PM3/PM6/PDDG)",
+      "ONIOM (multilevel methods)",
+      "Vibrational analysis (IR/Raman/VCD/ROA)"
+    ],
     "plataformas": [
       "Linux",
       "macOS",
@@ -17,6 +27,7 @@
       "Unix"
     ],
     "licenca": "Comercial",
+    "licenca_en": "Commercial",
     "publicacao": "Gaussian 16, Rev. C.01, M. J. Frisch, G. W. Trucks, H. B. Schlegel, G. E. Scuseria et al., Gaussian, Inc., Wallingford CT, 2016.",
     "doi_url": null,
     "url_oficial_corrigida": null,
@@ -32,6 +43,7 @@
   },
   "2": {
     "resumo": "O ORCA é um pacote de química quântica de propósito geral, flexível e fácil de usar, iniciado por Frank Neese e desenvolvido pelo Max-Planck-Institut für Kohlenforschung junto à FACCTs, com ênfase nas propriedades espectroscópicas de sistemas de camada aberta. É gratuito para uso acadêmico e muito empregado em química computacional, inorgânica e espectroscopia teórica.",
+    "resumo_en": "ORCA is a general-purpose, flexible and easy-to-use quantum chemistry package started by Frank Neese and developed by the Max-Planck-Institut für Kohlenforschung together with FACCTs, with emphasis on the spectroscopic properties of open-shell systems. It is free for academic use and widely employed in computational chemistry, inorganic chemistry and theoretical spectroscopy.",
     "recursos": [
       "Métodos semiempíricos",
       "DFT",
@@ -40,12 +52,21 @@
       "Métodos multirreferenciais",
       "Propriedades espectroscópicas de sistemas de camada aberta"
     ],
+    "recursos_en": [
+      "Semiempirical methods",
+      "DFT",
+      "Many-body perturbation (MPn)",
+      "Coupled cluster (CC)",
+      "Multireference methods",
+      "Spectroscopic properties of open-shell systems"
+    ],
     "plataformas": [
       "Linux",
       "macOS",
       "Windows"
     ],
     "licenca": "Gratuito para uso acadêmico (uso comercial via FACCTs)",
+    "licenca_en": "Free for academic use (commercial use via FACCTs)",
     "publicacao": "Neese, F. The ORCA program system. WIREs Computational Molecular Science, 2012, v. 2, p. 73-78.",
     "doi_url": "https://doi.org/10.1002/wcms.81",
     "url_oficial_corrigida": "https://www.faccts.de/orca/",
@@ -61,6 +82,7 @@
   },
   "3": {
     "resumo": "O Psi4 é um programa de estrutura eletrônica ab initio de código aberto, com núcleo em C++ e driver em Python, capaz de executar cálculos em múltiplos núcleos de CPU. É usado por pesquisadores, docentes, estudantes e também pela indústria em química computacional.",
+    "resumo_en": "Psi4 is an open-source ab initio electronic structure program, with a C++ core and a Python driver, able to run calculations on multiple CPU cores. It is used by researchers, teachers and students, and also by industry in computational chemistry.",
     "recursos": [
       "DFT",
       "MP2",
@@ -70,12 +92,22 @@
       "Density fitting",
       "Execução multi-core com driver Python"
     ],
+    "recursos_en": [
+      "DFT",
+      "MP2",
+      "SAPT",
+      "Coupled cluster (CCSD(T))",
+      "DLPNO and explicitly correlated methods (F12)",
+      "Density fitting",
+      "Multi-core execution with a Python driver"
+    ],
     "plataformas": [
       "Linux",
       "macOS",
       "Windows"
     ],
     "licenca": "Código aberto (GNU LGPL)",
+    "licenca_en": "Open source (GNU LGPL)",
     "publicacao": "Psi4 1.4: Open-Source Software for High-Throughput Quantum Chemistry, D. G. A. Smith et al., J. Chem. Phys. 152, 184108 (2020).",
     "doi_url": "https://doi.org/10.1063/5.0006002",
     "url_oficial_corrigida": null,
@@ -91,6 +123,7 @@
   },
   "4": {
     "resumo": "O GAMESS (General Atomic and Molecular Electronic Structure System) é um programa de química quântica ab initio para o cálculo de funções de onda moleculares e propriedades de moléculas e materiais. É distribuído gratuitamente mediante cadastro e amplamente utilizado pela comunidade acadêmica e industrial.",
+    "resumo_en": "GAMESS (General Atomic and Molecular Electronic Structure System) is an ab initio quantum chemistry program for the calculation of molecular wavefunctions and properties of molecules and materials. It is distributed free of charge upon registration and is widely used by the academic and industrial community.",
     "recursos": [
       "SCF/Hartree-Fock (RHF/ROHF/UHF)",
       "DFT",
@@ -100,12 +133,22 @@
       "Semiempíricos (AM1/PM3/PM6/PDDG)",
       "Teoria do vínculo de valência (VB)"
     ],
+    "recursos_en": [
+      "SCF/Hartree-Fock (RHF/ROHF/UHF)",
+      "DFT",
+      "MP2",
+      "CI and CCSD methods",
+      "CASSCF",
+      "Semiempirical (AM1/PM3/PM6/PDDG)",
+      "Valence bond theory (VB)"
+    ],
     "plataformas": [
       "Linux",
       "macOS",
       "Windows"
     ],
     "licenca": "Gratuito (requer cadastro/licença)",
+    "licenca_en": "Free (requires registration/license)",
     "publicacao": "General Atomic and Molecular Electronic Structure System, M. W. Schmidt, K. K. Baldridge, J. A. Boatz, S. T. Elbert, M. S. Gordon et al., J. Comput. Chem. 14, 1347-1363 (1993).",
     "doi_url": "https://doi.org/10.1002/jcc.540141112",
     "url_oficial_corrigida": null,
@@ -121,6 +164,7 @@
   },
   "5": {
     "resumo": "O Q-Chem é um programa comercial de química quântica para prever com rapidez e precisão estruturas, reatividades, propriedades e espectros de moléculas e materiais. Inclui os pacotes relacionados QC-PBC (modelagem periódica) e M-Chem (modelagem biomolecular), sendo usado em academia e indústria.",
+    "resumo_en": "Q-Chem is a commercial quantum chemistry program for predicting quickly and accurately the structures, reactivities, properties and spectra of molecules and materials. It includes the related packages QC-PBC (periodic modeling) and M-Chem (biomolecular modeling), and is used in academia and industry.",
     "recursos": [
       "DFT com mais de 200 funcionais",
       "MP2 de escala linear e DFT dupla-híbrida",
@@ -130,12 +174,22 @@
       "ALMO-EDA e XSAPT",
       "Sólidos periódicos (QC-PBC)"
     ],
+    "recursos_en": [
+      "DFT with more than 200 functionals",
+      "Linear-scaling MP2 and double-hybrid DFT",
+      "Excited states (CIS/TDDFT, MRSF-TDDFT)",
+      "X-ray spectroscopy and NMR",
+      "Solvation models and QM/MM",
+      "ALMO-EDA and XSAPT",
+      "Periodic solids (QC-PBC)"
+    ],
     "plataformas": [
       "Linux",
       "macOS",
       "Windows"
     ],
     "licenca": "Comercial",
+    "licenca_en": "Commercial",
     "publicacao": null,
     "doi_url": null,
     "url_oficial_corrigida": null,
@@ -151,6 +205,7 @@
   },
   "6": {
     "resumo": "Pacote para modelagem de materiais em escala atômica a partir de primeiros princípios, desenvolvido na Universidade de Viena. É um código comercial licenciado, amplamente usado em física, química e ciência dos materiais para cálculos de estrutura eletrônica e simulações atomísticas.",
+    "resumo_en": "Package for atomistic materials modeling from first principles, developed at the University of Vienna. It is a licensed commercial code, widely used in physics, chemistry and materials science for electronic structure calculations and atomistic simulations.",
     "recursos": [
       "DFT com base de ondas planas",
       "Pseudopotenciais PAW e ultrasuaves",
@@ -160,8 +215,18 @@
       "Fónons e RMN de estado sólido",
       "Machine-learned force fields"
     ],
+    "recursos_en": [
+      "DFT with a plane-wave basis",
+      "PAW and ultrasoft pseudopotentials",
+      "Ab initio molecular dynamics",
+      "Exchange-correlation functionals including meta-GGA and hybrids",
+      "Many-body spectroscopy (GW, BSE, XAS)",
+      "Phonons and solid-state NMR",
+      "Machine-learned force fields"
+    ],
     "plataformas": [],
     "licenca": "Comercial (licenciamento obrigatório via registro)",
+    "licenca_en": "Commercial (licensing mandatory via registration)",
     "publicacao": "G. Kresse e J. Furthmüller, Efficient iterative schemes for ab initio total-energy calculations using a plane-wave basis set, Phys. Rev. B 54, 11169 (1996).",
     "doi_url": "https://doi.org/10.1103/PhysRevB.54.11169",
     "url_oficial_corrigida": null,
@@ -177,6 +242,7 @@
   },
   "7": {
     "resumo": "Suíte integrada de códigos open-source para cálculos de estrutura eletrônica e modelagem de materiais na nanoescala, baseada em teoria do funcional da densidade (DFT), ondas planas e pseudopotenciais. Mantida pela Quantum ESPRESSO Foundation e usada por pesquisadores acadêmicos e industriais em todo o mundo.",
+    "resumo_en": "Integrated suite of open-source codes for electronic structure calculations and nanoscale materials modeling, based on density functional theory (DFT), plane waves and pseudopotentials. Maintained by the Quantum ESPRESSO Foundation and used by academic and industrial researchers worldwide.",
     "recursos": [
       "DFT com ondas planas",
       "Pseudopotenciais (com banco de dados oficial)",
@@ -184,8 +250,16 @@
       "Versões habilitadas para GPU",
       "Ecossistema de módulos e ferramentas integradas"
     ],
+    "recursos_en": [
+      "DFT with plane waves",
+      "Pseudopotentials (with an official database)",
+      "Nanoscale materials modeling",
+      "GPU-enabled versions",
+      "Ecosystem of modules and integrated tools"
+    ],
     "plataformas": [],
     "licenca": "GNU GPL v2 ou posterior (open source)",
+    "licenca_en": "GNU GPL v2 or later (open source)",
     "publicacao": "P. Giannozzi et al., Quantum ESPRESSO: a modular and open-source software project for quantum simulations of materials, J. Phys.: Condens. Matter 21, 395502 (2009).",
     "doi_url": "https://doi.org/10.1088/0953-8984/21/39/395502",
     "url_oficial_corrigida": null,
@@ -201,6 +275,7 @@
   },
   "8": {
     "resumo": "Pacote de software de química quântica e física do estado sólido, escrito em Fortran 2008, para simulações atomísticas de sistemas sólidos, líquidos, moleculares, periódicos, cristalinos e biológicos. É open-source e usado em dinâmica molecular eletrônica com alto desempenho paralelo.",
+    "resumo_en": "Quantum chemistry and solid-state physics software package, written in Fortran 2008, for atomistic simulations of solid, liquid, molecular, periodic, crystalline and biological systems. It is open source and used in electronic molecular dynamics with high parallel performance.",
     "recursos": [
       "DFT com abordagem mista Gaussianas/plano de onda (GPW e GAPW)",
       "DFTB, LDA, GGA, MP2, RPA e semiempíricos (AM1, PM3, PM6, MNDO)",
@@ -210,12 +285,22 @@
       "Análise vibracional e otimização de estado de transição (NEB/dimer)",
       "Paralelismo com multithreading, MPI, CUDA e HIP"
     ],
+    "recursos_en": [
+      "DFT with the mixed Gaussian/plane-wave approach (GPW and GAPW)",
+      "DFTB, LDA, GGA, MP2, RPA and semiempirical methods (AM1, PM3, PM6, MNDO)",
+      "Classical force fields (AMBER, CHARMM)",
+      "Ab initio molecular dynamics, metadynamics and Monte Carlo",
+      "QM/MM (Quickstep and FIST components)",
+      "Vibrational analysis and transition-state optimization (NEB/dimer)",
+      "Parallelism with multithreading, MPI, CUDA and HIP"
+    ],
     "plataformas": [
       "Linux",
       "macOS",
       "Windows"
     ],
     "licenca": "GNU GPL (gratuito/open source)",
+    "licenca_en": "GNU GPL (free/open source)",
     "publicacao": "T. D. Kühne et al., CP2K: An electronic structure and molecular dynamics software package - Quickstep, J. Chem. Phys. 152, 194103 (2020).",
     "doi_url": "https://doi.org/10.1063/5.0007045",
     "url_oficial_corrigida": null,
@@ -231,6 +316,7 @@
   },
   "9": {
     "resumo": "Método e programa para cálculos eficientes de estrutura eletrônica e dinâmica molecular ab initio de moléculas e sólidos, usando orbitais atômicos estritamente localizados que permitem escala linear (O(N)). É open-source e usado por vários milhares de usuários em geociências, biologia, engenharia e física/química de materiais.",
+    "resumo_en": "Method and program for efficient electronic structure calculations and ab initio molecular dynamics of molecules and solids, using strictly localized atomic orbitals that allow linear scaling (O(N)). It is open source and used by several thousand users in geosciences, biology, engineering and materials physics/chemistry.",
     "recursos": [
       "DFT de Kohn-Sham (LDA-LSD e GGA, com van der Waals)",
       "Pseudopotenciais norm-conserving não locais (Kleinman-Bylander)",
@@ -240,8 +326,18 @@
       "Fónons e TDDFT em tempo real",
       "TranSIESTA para transporte quântico em nanoescala"
     ],
+    "recursos_en": [
+      "Kohn-Sham DFT (LDA-LSD and GGA, with van der Waals)",
+      "Non-local norm-conserving pseudopotentials (Kleinman-Bylander)",
+      "Finite-support localized atomic orbitals (multiple zeta, polarization)",
+      "O(N) scaling",
+      "Molecular dynamics with Nosé thermostat and Parrinello-Rahman cell",
+      "Phonons and real-time TDDFT",
+      "TranSIESTA for nanoscale quantum transport"
+    ],
     "plataformas": [],
     "licenca": "GNU GPL v3 (open source desde 2016)",
+    "licenca_en": "GNU GPL v3 (open source since 2016)",
     "publicacao": "J. M. Soler et al., The SIESTA method for ab initio order-N materials simulation, J. Phys.: Condens. Matter 14, 2745 (2002).",
     "doi_url": "https://doi.org/10.1088/0953-8984/14/11/302",
     "url_oficial_corrigida": "https://siesta-project.org/siesta",
@@ -257,6 +353,7 @@
   },
   "10": {
     "resumo": "Código de primeira princípios para calcular propriedades de materiais, baseado em teoria do funcional da densidade (DFT), cobrindo energias, estrutura atômica, vibrações, resposta eletrônica e espectroscopias comparáveis a experimentos. É distribuído gratuitamente para uso acadêmico sob licença do STFC, com versão comercial integrada ao BIOVIA Materials Studio.",
+    "resumo_en": "First-principles code for calculating material properties, based on density functional theory (DFT), covering energies, atomic structure, vibrations, electronic response and spectroscopies comparable to experiments. It is distributed free of charge for academic use under an STFC license, with a commercial version integrated into BIOVIA Materials Studio.",
     "recursos": [
       "DFT com ondas planas e pseudopotenciais",
       "Espectroscopia vibracional (IR/Raman)",
@@ -265,14 +362,23 @@
       "Propriedades estruturais e dinâmica",
       "Solucionadores eletrônicos e paralelismo"
     ],
+    "recursos_en": [
+      "DFT with plane waves and pseudopotentials",
+      "Vibrational spectroscopy (IR/Raman)",
+      "Solid-state NMR",
+      "Optical and core-loss spectroscopies",
+      "Structural properties and dynamics",
+      "Electronic solvers and parallelism"
+    ],
     "plataformas": [],
     "licenca": "Gratuita para acadêmicos (licença STFC); comercial via BIOVIA Materials Studio",
+    "licenca_en": "Free for academics (STFC license); commercial via BIOVIA Materials Studio",
     "publicacao": null,
     "doi_url": null,
     "url_oficial_corrigida": null,
     "links": {
       "site": "https://www.castep.org",
-      "download": "https://licences.stfc.ac.uk/product/castep",
+      "download": "https://licenses.stfc.ac.uk/product/castep",
       "documentacao": "https://castep-docs.github.io/castep-docs",
       "tutorial": "https://castep-docs.github.io/castep-docs/",
       "suporte": "http://www.jiscmail.ac.uk/lists/CASTEP.html",
@@ -282,6 +388,7 @@
   },
   "11": {
     "resumo": "Suíte gratuita e de código aberto para dinâmica molecular de alto desempenho e análise de resultados, usada sobretudo em simulações de biomoléculas, com foco em desempenho que vai de laptops a supercomputadores.",
+    "resumo_en": "Free and open source suite for high-performance molecular dynamics and analysis of results, used mainly in simulations of biomolecules, with a focus on performance that ranges from laptops to supercomputers.",
     "recursos": [
       "Dinâmica molecular de alto desempenho",
       "Análise de saída e trajetórias",
@@ -290,12 +397,21 @@
       "Paralelismo MPI e Thread MPI",
       "Simulações em larga escala em supercomputadores"
     ],
+    "recursos_en": [
+      "High-performance molecular dynamics",
+      "Analysis of output and trajectories",
+      "GPU acceleration with CUDA, OpenCL and SYCL",
+      "SIMD optimization on CPU",
+      "MPI and Thread MPI parallelism",
+      "Large-scale simulations on supercomputers"
+    ],
     "plataformas": [
       "Linux",
       "macOS",
       "Windows"
     ],
     "licenca": "GNU LGPL v2.1 (software livre)",
+    "licenca_en": "GNU LGPL v2.1 (free software)",
     "publicacao": "M. J. Abraham, T. Murtola, R. Schulz, S. Páll, J. C. Smith, B. Hess, E. Lindahl, GROMACS: High performance molecular simulations through multi-level parallelism from laptops to supercomputers, SoftwareX 1-2, 19-25 (2015).",
     "doi_url": "https://doi.org/10.1016/j.softx.2015.06.001",
     "url_oficial_corrigida": null,
@@ -311,6 +427,7 @@
   },
   "12": {
     "resumo": "Conjunto de programas de simulação biomolecular com origem no final dos anos 1970, que designa tanto o conjunto público de campos de força moleculares quanto o pacote de programas de simulação com código-fonte. É distribuído em duas partes: AmberTools (gratuito) e Amber (mediante licença).",
+    "resumo_en": "Set of biomolecular simulation programs originating in the late 1970s, a name that designates both the public set of molecular force fields and the package of simulation programs with source code. It is distributed in two parts: AmberTools (free) and Amber (under license).",
     "recursos": [
       "Campos de força para biomoléculas (ff19SB, OL24, OL3, GLYCAM_06j, lipids21, gaff2)",
       "Dinâmica molecular com sander e pmemd",
@@ -320,12 +437,22 @@
       "REMD de temperatura e Hamiltoniano",
       "AmberTools com antechamber, tleap, cpptraj e sqm"
     ],
+    "recursos_en": [
+      "Force fields for biomolecules (ff19SB, OL24, OL3, GLYCAM_06j, lipids21, gaff2)",
+      "Molecular dynamics with sander and pmemd",
+      "GPU acceleration (pmemd.cuda)",
+      "Alchemical free energy (soft-core potentials, Jarzynski/Crooks)",
+      "Implicit solvent via Poisson-Boltzmann/GB",
+      "Temperature and Hamiltonian REMD",
+      "AmberTools with antechamber, tleap, cpptraj and sqm"
+    ],
     "plataformas": [
       "Linux",
       "macOS",
       "Windows"
     ],
     "licenca": "AmberTools gratuito (maioria GPL); Amber requer licença — gratuita para uso não comercial",
+    "licenca_en": "AmberTools free (mostly GPL); Amber requires a license, free for non-commercial use",
     "publicacao": "D. A. Case et al., Recent Developments in Amber Biomolecular Simulations, J. Chem. Inf. Model. 65, 7835-7843 (2025).",
     "doi_url": "https://doi.org/10.1021/acs.jcim.5c01063",
     "url_oficial_corrigida": null,
@@ -341,6 +468,7 @@
   },
   "13": {
     "resumo": "Código de dinâmica molecular paralelo projetado para simulação de alto desempenho de grandes sistemas biomoleculares, construído sobre o runtime paralelo Charm++. É distribuído gratuitamente com código-fonte pelo Theoretical and Computational Biophysics Group e usado com o VMD para preparo e análise.",
+    "resumo_en": "Parallel molecular dynamics code designed for the high-performance simulation of large biomolecular systems, built on the Charm++ parallel runtime. It is distributed free of charge with source code by the Theoretical and Computational Biophysics Group and used with VMD for preparation and analysis.",
     "recursos": [
       "Dinâmica molecular paralela de grandes sistemas biomoleculares",
       "Paralelismo Charm++ com balanceamento de carga",
@@ -350,12 +478,22 @@
       "Replica exchange, umbrella sampling e energia livre alquímica",
       "Solvente implícito Generalized Born e campo coarse-grain MARTINI"
     ],
+    "recursos_en": [
+      "Parallel molecular dynamics of large biomolecular systems",
+      "Charm++ parallelism with load balancing",
+      "GPU-accelerated builds (CUDA and AMD HIP/ROCm)",
+      "Particle Mesh Ewald electrostatics",
+      "Langevin thermostat and pressure control",
+      "Replica exchange, umbrella sampling and alchemical free energy",
+      "Generalized Born implicit solvent and the MARTINI coarse-grain force field"
+    ],
     "plataformas": [
       "Linux",
       "macOS",
       "Windows"
     ],
     "licenca": "Gratuito para uso acadêmico e de pesquisa; uso comercial exige licença",
+    "licenca_en": "Free for academic and research use; commercial use requires a license",
     "publicacao": "J. C. Phillips, D. J. Hardy, J. D. C. Maia et al., Scalable molecular dynamics on CPU and GPU architectures with NAMD, Journal of Chemical Physics 153, 044130 (2020).",
     "doi_url": "https://doi.org/10.1063/5.0014475",
     "url_oficial_corrigida": null,
@@ -371,6 +509,7 @@
   },
   "14": {
     "resumo": "Código de dinâmica molecular clássica com foco em modelagem de materiais (Large-scale Atomic/Molecular Massively Parallel Simulator). Modela átomos ou atua como simulador paralelo de partículas em escala atômica, meso ou continuum, distribuído como software aberto sob GPLv2.",
+    "resumo_en": "Classical molecular dynamics code focused on materials modeling (Large-scale Atomic/Molecular Massively Parallel Simulator). It models atoms or acts as a parallel particle simulator at the atomic, meso or continuum scale, distributed as open software under GPLv2.",
     "recursos": [
       "Dinâmica molecular clássica para modelagem de materiais",
       "Potenciais para sólidos (metais, semicondutores) e matéria mole",
@@ -380,12 +519,22 @@
       "Arquitetura extensível por packages",
       "LAMMPS-GUI interativa multiplataforma"
     ],
+    "recursos_en": [
+      "Classical molecular dynamics for materials modeling",
+      "Potentials for solids (metals, semiconductors) and soft matter",
+      "Parallelism with message-passing and spatial decomposition",
+      "Accelerated performance on CPU and GPU",
+      "Simulation at the atomic, meso and continuum scale",
+      "Architecture extensible through packages",
+      "Cross-platform interactive LAMMPS-GUI"
+    ],
     "plataformas": [
       "Linux",
       "macOS",
       "Windows"
     ],
     "licenca": "GPLv2 (open source)",
+    "licenca_en": "GPLv2 (open source)",
     "publicacao": "A. P. Thompson et al., LAMMPS - a flexible simulation tool for particle-based materials modeling at the atomic, meso, and continuum scales, Comp. Phys. Comm. 271, 108171 (2022).",
     "doi_url": "https://doi.org/10.1016/j.cpc.2021.108171",
     "url_oficial_corrigida": null,
@@ -401,6 +550,7 @@
   },
   "15": {
     "resumo": "Ferramenta de simulação molecular de alta performance e personalizável, que pode ser usada como aplicação autônoma ou como biblioteca embutida em outros programas. Oferece flexibilidade extrema, abertura e alto desempenho, especialmente em GPUs recentes.",
+    "resumo_en": "High-performance and customizable molecular simulation tool, which can be used as a standalone application or as a library embedded in other programs. It offers extreme flexibility, openness and high performance, especially on recent GPUs.",
     "recursos": [
       "Dinâmica molecular de alta performance, especialmente em GPU",
       "Plataformas CUDA, OpenCL, HIP, CPU e Reference",
@@ -409,12 +559,21 @@
       "APIs em Python, C++ e Fortran",
       "Potenciais de machine learning (OpenMM 8) e forças polarizáveis AMOEBA"
     ],
+    "recursos_en": [
+      "High-performance molecular dynamics, especially on GPU",
+      "CUDA, OpenCL, HIP, CPU and Reference platforms",
+      "Customizable forces and integrators",
+      "Application layer and library of APIs",
+      "APIs in Python, C++ and Fortran",
+      "Machine learning potentials (OpenMM 8) and polarizable AMOEBA forces"
+    ],
     "plataformas": [
       "Linux",
       "macOS",
       "Windows"
     ],
     "licenca": "MIT ou GNU LGPL (maior parte do código)",
+    "licenca_en": "MIT or GNU LGPL (most of the code)",
     "publicacao": "P. Eastman, R. Galvelis, R. P. Peláez et al. e T. E. Markland, OpenMM 8: Molecular Dynamics Simulation with Machine Learning Potentials, J. Phys. Chem. B 128(1), 109-116 (2024).",
     "doi_url": "https://doi.org/10.1021/acs.jpcb.3c06662",
     "url_oficial_corrigida": null,
@@ -430,6 +589,7 @@
   },
   "16": {
     "resumo": "Conjunto de bibliotecas de quimioinformática de código aberto. O núcleo de estruturas de dados e algoritmos é escrito em C++, com wrappers para Python, Java e C#, além de componentes de integração. É usado por químicos computacionais e desenvolvedores que precisam manipular moléculas programaticamente.",
+    "resumo_en": "Set of open source chemoinformatics libraries. The core of data structures and algorithms is written in C++, with wrappers for Python, Java and C#, plus integration components. It is used by computational chemists and developers who need to manipulate molecules programmatically.",
     "recursos": [
       "Núcleo de quimioinformática em C++",
       "Wrapper para Python 3.x",
@@ -439,12 +599,22 @@
       "Nós de quimioinformática para KNIME",
       "Instalação via pip e conda-forge"
     ],
+    "recursos_en": [
+      "Chemoinformatics core in C++",
+      "Wrapper for Python 3.x",
+      "Java and C# wrappers generated with SWIG",
+      "JavaScript wrapper (emscripten) and CFFI",
+      "Cartridge for PostgreSQL",
+      "Chemoinformatics nodes for KNIME",
+      "Installation via pip and conda-forge"
+    ],
     "plataformas": [
       "Linux",
       "macOS",
       "Windows"
     ],
     "licenca": "BSD (BSD-3-Clause)",
+    "licenca_en": "BSD (BSD-3-Clause)",
     "publicacao": null,
     "doi_url": null,
     "url_oficial_corrigida": null,
@@ -460,6 +630,7 @@
   },
   "17": {
     "resumo": "Caixa de ferramentas química projetada para falar as muitas linguagens dos dados químicos, um projeto aberto e colaborativo para buscar, converter, analisar e armazenar dados moleculares. Oferece programas prontos e um kit completo para programadores, sendo amplamente usado em quimioinformática e bioinformática.",
+    "resumo_en": "Chemistry toolbox designed to speak the many languages of chemical data, an open and collaborative project for searching, converting, analyzing and storing molecular data. It offers ready-to-use programs and a complete kit for programmers, and is widely used in chemoinformatics and bioinformatics.",
     "recursos": [
       "Leitura, escrita e conversão de mais de 110 formatos químicos",
       "Filtragem e busca de arquivos moleculares com SMARTS",
@@ -467,12 +638,20 @@
       "Suporte a modelagem molecular, quimioinformática e bioinformática",
       "Cobertura de química orgânica, inorgânica e materiais de estado sólido"
     ],
+    "recursos_en": [
+      "Reading, writing and conversion of more than 110 chemical formats",
+      "Filtering and searching of molecular files with SMARTS",
+      "Ready-to-use programs and a toolkit for programmers",
+      "Support for molecular modeling, chemoinformatics and bioinformatics",
+      "Coverage of organic, inorganic and solid-state materials chemistry"
+    ],
     "plataformas": [
       "Windows",
       "Linux",
       "macOS"
     ],
     "licenca": "GNU GPL (GPL-2.0)",
+    "licenca_en": "GNU GPL (GPL-2.0)",
     "publicacao": "N. M. O'Boyle, M. Banck, C. A. James, C. Morley, T. Vandermeersch, G. R. Hutchison, Open Babel: An open chemical toolbox, Journal of Cheminformatics 3, 33 (2011).",
     "doi_url": "https://doi.org/10.1186/1758-2946-3-33",
     "url_oficial_corrigida": null,
@@ -488,6 +667,7 @@
   },
   "18": {
     "resumo": "Software comercial de desenho químico da Revvity Signals Software: a URL antiga da PerkinElmer retorna 404 e o produto hoje pertence à Revvity. Reúne ferramentas de desenho e edição para criar estruturas e reações, com opções desktop e em nuvem, destinado a químicos que produzem figuras e esquemas reacionais para publicação.",
+    "resumo_en": "Commercial chemical drawing software from Revvity Signals Software: the old PerkinElmer URL returns 404 and the product today belongs to Revvity. It gathers drawing and editing tools to create structures and reactions, with desktop and cloud options, aimed at chemists who produce figures and reaction schemes for publication.",
     "recursos": [
       "Ferramentas de desenho e edição de estruturas e reações",
       "Name-to-Structure e Structure-to-Name",
@@ -497,11 +677,21 @@
       "Coleções de moléculas e reações na nuvem",
       "Conexão do canvas a bases científicas como SciFinder e Reaxys"
     ],
+    "recursos_en": [
+      "Drawing and editing tools for structures and reactions",
+      "Name-to-Structure and Structure-to-Name",
+      "Prediction of 1H and 13C NMR and of pKa (Professional editions)",
+      "Structure analysis and checking with stereochemical perception",
+      "Fragmentation tools by masses",
+      "Cloud collections of molecules and reactions",
+      "Connection of the canvas to scientific databases such as SciFinder and Reaxys"
+    ],
     "plataformas": [
       "Windows",
       "macOS"
     ],
     "licenca": "Comercial",
+    "licenca_en": "Commercial",
     "publicacao": null,
     "doi_url": null,
     "url_oficial_corrigida": "https://revvitysignals.com/products/research/chemdraw",
@@ -517,6 +707,7 @@
   },
   "19": {
     "resumo": "Editor químico da ChemAxon, hoje distribuído sob a marca Certara após a aquisição. A página oficial apresenta o Marvin Desktop Suite, que reúne o MarvinSketch para desenho de estruturas, queries e reações, o visualizador MarvinView e o conversor de linha de comando Molconvert.",
+    "resumo_en": "Chemical editor from ChemAxon, today distributed under the Certara brand after the acquisition. The official page presents the Marvin Desktop Suite, which brings together MarvinSketch for drawing structures, queries and reactions, the MarvinView visualizer and the Molconvert command-line converter.",
     "recursos": [
       "Editor químico avançado e com consciência química",
       "Desenho de estruturas, queries e reações",
@@ -526,12 +717,22 @@
       "Importação/exportação nos formatos químicos mais comuns e no CXN",
       "Execução em desktop e como componente web (Marvin JS)"
     ],
+    "recursos_en": [
+      "Advanced and chemistry-aware chemical editor",
+      "Drawing of structures, queries and reactions",
+      "Visualization of multiple structures with MarvinView",
+      "Conversion between chemical formats via Molconvert",
+      "Support for the ChemAxon calculation plugins",
+      "Import/export in the most common chemical formats and in CXN",
+      "Runs on desktop and as a web component (Marvin JS)"
+    ],
     "plataformas": [
       "Windows",
       "macOS",
       "Linux"
     ],
     "licenca": "Comercial (versão gratuita para uso acadêmico)",
+    "licenca_en": "Commercial (free version for academic use)",
     "publicacao": null,
     "doi_url": null,
     "url_oficial_corrigida": "https://www.certara.com/marvin/",
@@ -547,6 +748,7 @@
   },
   "20": {
     "resumo": "Programa de código aberto para docking molecular, criado por Oleg Trott no Molecular Graphics Lab (hoje CCSB) do Scripps Research e um dos motores da AutoDock Suite. É usado para docking proteína-ligante, com o site cobrindo a versão legada 1.1.2 e as versões 1.2.x mantidas no GitHub da instituição.",
+    "resumo_en": "Open source program for molecular docking, created by Oleg Trott at the Molecular Graphics Lab (now CCSB) of Scripps Research and one of the engines of the AutoDock Suite. It is used for protein-ligand docking, with the site covering the legacy version 1.1.2 and the 1.2.x versions maintained on the institution's GitHub.",
     "recursos": [
       "Docking molecular proteína-ligante",
       "Cadeias laterais flexíveis no receptor",
@@ -556,12 +758,22 @@
       "Ordens de magnitude mais rápido que o AutoDock 4",
       "Suporte a múltiplas CPUs/núcleos"
     ],
+    "recursos_en": [
+      "Protein-ligand molecular docking",
+      "Flexible side chains in the receptor",
+      "Compatible with the AutoDock PDBQT format",
+      "Does not require grid maps, GPF/DPF files or atomic charges",
+      "No conformational statistical bias",
+      "Orders of magnitude faster than AutoDock 4",
+      "Support for multiple CPUs/cores"
+    ],
     "plataformas": [
       "Linux",
       "macOS",
       "Windows"
     ],
     "licenca": "Apache License 2.0",
+    "licenca_en": "Apache License 2.0",
     "publicacao": "O. Trott e A. J. Olson, AutoDock Vina: improving the speed and accuracy of docking with a new scoring function, efficient optimization and multithreading, J. Comput. Chem. 31, 455-461 (2010).",
     "doi_url": "https://doi.org/10.1002/jcc.21334",
     "url_oficial_corrigida": null,
@@ -577,6 +789,7 @@
   },
   "21": {
     "resumo": "Plataforma comercial de descoberta computacional de fármacos e de materiais, descrita como uma plataforma computacional movida por física, que combina física computacional e aprendizado de máquina em um ambiente unificado. Reúne módulos como Maestro, Glide, FEP+, Desmond, Jaguar e LiveDesign.",
+    "resumo_en": "Commercial platform for computational drug and materials discovery, described as a physics-driven computational platform that combines computational physics and machine learning in a unified environment. It brings together modules such as Maestro, Glide, FEP+, Desmond, Jaguar and LiveDesign.",
     "recursos": [
       "Modelagem e docking de moléculas pequenas (Glide)",
       "Cálculos de energia livre de ligação (FEP+)",
@@ -586,12 +799,22 @@
       "API em Python para automação de fluxos de trabalho",
       "Predição de propriedades e toxicidade"
     ],
+    "recursos_en": [
+      "Small molecule modeling and docking (Glide)",
+      "Binding free energy calculations (FEP+)",
+      "Molecular dynamics (Desmond)",
+      "Quantum chemistry (Jaguar)",
+      "Unified Maestro environment",
+      "Python API for workflow automation",
+      "Property and toxicity prediction"
+    ],
     "plataformas": [
       "Linux",
       "Windows",
       "macOS"
     ],
     "licenca": "Comercial (acesso a downloads e documentação mediante conta/licença)",
+    "licenca_en": "Commercial (access to downloads and documentation requires an account/license)",
     "publicacao": "Pede-se citar a release exata usada, no formato \"Schrödinger Release 2026-4: <módulo>, Schrödinger, LLC, New York, NY, 2026\", além do artigo de cada módulo.",
     "doi_url": null,
     "url_oficial_corrigida": null,
@@ -607,6 +830,7 @@
   },
   "22": {
     "resumo": "Plataforma de modelagem, simulação e análise de dados para ciências da vida da BIOVIA (Dassault Systèmes), descrita como a solução mais completa de modelagem 3D e simulação para descoberta de fármacos, apoiando o trabalho de Target ID a Lead Optimization. O Discovery Studio Visualizer é distribuído gratuitamente para visualização.",
+    "resumo_en": "Modeling, simulation and data analysis platform for the life sciences from BIOVIA (Dassault Systèmes), described as the most complete 3D modeling and simulation solution for drug discovery, supporting work from Target ID to Lead Optimization. The Discovery Studio Visualizer is distributed free of charge for visualization.",
     "recursos": [
       "Modelagem molecular e dinâmica molecular (CHARMm, NAMD, OpenMM)",
       "Design baseado em estrutura com docking CDOCKER",
@@ -616,11 +840,21 @@
       "Visualização 3D com imagens de qualidade de publicação",
       "Fluxos de trabalho automatizados na plataforma 3DEXPERIENCE"
     ],
+    "recursos_en": [
+      "Molecular modeling and molecular dynamics (CHARMm, NAMD, OpenMM)",
+      "Structure-based design with CDOCKER docking",
+      "Ligand-based design and pharmacophores (Catalyst)",
+      "Modeling of biotherapeutics and antibodies, including humanization",
+      "QSAR models, ADMET and predictive toxicology",
+      "3D visualization with publication-quality images",
+      "Automated workflows on the 3DEXPERIENCE platform"
+    ],
     "plataformas": [
       "Windows",
       "Linux"
     ],
     "licenca": "Comercial (Discovery Studio Visualizer gratuito)",
+    "licenca_en": "Commercial (Discovery Studio Visualizer free)",
     "publicacao": null,
     "doi_url": null,
     "url_oficial_corrigida": "https://www.3ds.com/products/biovia/discovery-studio",
@@ -636,6 +870,7 @@
   },
   "23": {
     "resumo": "Sistema de visualização molecular patrocinado por usuários sobre uma fundação open source, mantido e distribuído pela Schrödinger. É amplamente usado para inspecionar estruturas, preparar imagens com ray tracing de qualidade de publicação e montar filmes, inclusive multi-estado com trajetórias de MD.",
+    "resumo_en": "User-sponsored molecular visualization system built on an open source foundation, maintained and distributed by Schrödinger. It is widely used to inspect structures, prepare images with publication-quality ray tracing, and assemble movies, including multi-state ones with MD trajectories.",
     "recursos": [
       "Renderização com ray tracing de qualidade de publicação",
       "Criação de filmes com timeline e interpolação de cenas",
@@ -645,12 +880,22 @@
       "Scripts e plugins em Python",
       "Arquivos de sessão para salvar e compartilhar cenários"
     ],
+    "recursos_en": [
+      "Rendering with publication-quality ray tracing",
+      "Movie creation with a timeline and scene interpolation",
+      "Multi-state movies, including NMR structures and MD trajectories",
+      "Selections, styles, and binding pocket analysis",
+      "Import of scenes from Maestro",
+      "Python scripts and plugins",
+      "Session files to save and share scenes"
+    ],
     "plataformas": [
       "Windows",
       "macOS",
       "Linux"
     ],
     "licenca": "Open Source (licença tipo BSD) e produto comercial PyMOL 3 mediante licença",
+    "licenca_en": "Open source (BSD-style license) and the commercial PyMOL 3 product under license",
     "publicacao": "The PyMOL Molecular Graphics System, Version 3.0, Schrödinger, LLC.",
     "doi_url": null,
     "url_oficial_corrigida": null,
@@ -666,6 +911,7 @@
   },
   "24": {
     "resumo": "Programa de visualização molecular para exibir, animar e analisar grandes sistemas biomoleculares com gráficos 3D e scripting embutido, desenvolvido pelo Theoretical and Computational Biophysics Group da University of Illinois Urbana-Champaign. É distribuído gratuitamente, com código-fonte, para uso acadêmico e de pesquisa.",
+    "resumo_en": "Molecular visualization program to display, animate, and analyze large biomolecular systems with 3D graphics and embedded scripting, developed by the Theoretical and Computational Biophysics Group at the University of Illinois Urbana-Champaign. It is distributed free of charge, with source code, for academic and research use.",
     "recursos": [
       "Representações moleculares e biblioteca de plugins",
       "Leitura de ampla variedade de formatos moleculares",
@@ -675,12 +921,22 @@
       "Plugins de preparo e análise (QwikMD, ParseFEP, MDFF, ffTK, NMWiz)",
       "Ray tracing interativo e renderização de filmes 360º"
     ],
+    "recursos_en": [
+      "Molecular representations and a plugin library",
+      "Reading of a wide variety of molecular formats",
+      "GPU-accelerated computation",
+      "Interactive molecular dynamics (IMD)",
+      "Parallel analysis and visualization for cell-scale simulations",
+      "Preparation and analysis plugins (QwikMD, ParseFEP, MDFF, ffTK, NMWiz)",
+      "Interactive ray tracing and 360° movie rendering"
+    ],
     "plataformas": [
       "macOS",
       "Unix",
       "Windows"
     ],
     "licenca": "Gratuito para uso acadêmico e de pesquisa (inclui código-fonte); uso comercial requer licença",
+    "licenca_en": "Free for academic and research use (includes source code); commercial use requires a license",
     "publicacao": "W. Humphrey, A. Dalke, K. Schulten, VMD - Visual Molecular Dynamics, J. Molec. Graphics 14, 33-38 (1996).",
     "doi_url": null,
     "url_oficial_corrigida": null,
@@ -696,6 +952,7 @@
   },
   "25": {
     "resumo": "Programa de visualização molecular de nova geração do Resource for Biocomputing, Visualization, and Informatics (RBVI) da UCSF, sucessor do UCSF Chimera, voltado a pesquisadores, educadores e desenvolvedores. Além da visualização, traz ferramentas de análise e suporte a mapas cryo-EM, AlphaFold e realidade virtual.",
+    "resumo_en": "New-generation molecular visualization program from the Resource for Biocomputing, Visualization, and Informatics (RBVI) at UCSF, successor to UCSF Chimera, aimed at researchers, educators, and developers. Beyond visualization, it provides analysis tools and support for cryo-EM maps, AlphaFold, and virtual reality.",
     "recursos": [
       "Sobreposição de estruturas (matchmaker) e morphing para animação",
       "Análise de interfaces entre cadeias por área superficial soterrada",
@@ -705,12 +962,22 @@
       "Renderização de imagens e filmes com exportação GLTF",
       "Suporte a realidade virtual (SteamVR) e sessões colaborativas"
     ],
+    "recursos_en": [
+      "Structure superposition (matchmaker) and morphing for animation",
+      "Analysis of interfaces between chains by buried surface area",
+      "Identification of cavities and channels (KVFinder, MOLE)",
+      "Visualization of density maps and cryo-EM",
+      "Loading of AlphaFold predictions with coloring by confidence",
+      "Rendering of images and movies with GLTF export",
+      "Support for virtual reality (SteamVR) and collaborative sessions"
+    ],
     "plataformas": [
       "Windows",
       "macOS",
       "Linux"
     ],
     "licenca": "Gratuito para uso acadêmico, governamental e pessoal; licença comercial necessária",
+    "licenca_en": "Free for academic, government, and personal use; a commercial license is required",
     "publicacao": "Pettersen EF, Goddard TD, Huang CC, Meng EC, Couch GS, Croll TI, Morris JH, Ferrin TE. UCSF ChimeraX: Structure visualization for researchers, educators, and developers. Protein Science 30(1), 70-82 (2021).",
     "doi_url": "https://doi.org/10.1002/pro.3943",
     "url_oficial_corrigida": null,
@@ -726,6 +993,7 @@
   },
   "26": {
     "resumo": "Suíte de software em C++ para modelagem macromolecular, com funcionalidades de predição de estrutura, design e remodelagem de proteínas e ácidos nucleicos. É desenvolvido pelo Rosetta Commons, uma colaboração de mais de 100 grupos acadêmicos, e licenciado pela University of Washington.",
+    "resumo_en": "C++ software suite for macromolecular modeling, with features for predicting structure and for designing and redesigning proteins and nucleic acids. It is developed by Rosetta Commons, a collaboration of more than 100 academic groups, and licensed by the University of Washington.",
     "recursos": [
       "Predição de estrutura de proteínas",
       "Design de novo de proteínas",
@@ -735,11 +1003,21 @@
       "PyRosetta (scripting em Python)",
       "RosettaScripts (scripting em XML)"
     ],
+    "recursos_en": [
+      "Protein structure prediction",
+      "De novo protein design",
+      "Enzyme design",
+      "Ligand docking",
+      "Modeling of macromolecular complexes",
+      "PyRosetta (Python scripting)",
+      "RosettaScripts (XML scripting)"
+    ],
     "plataformas": [
       "Linux",
       "macOS"
     ],
     "licenca": "Gratuito para uso acadêmico/não comercial; licença comercial paga via University of Washington",
+    "licenca_en": "Free for academic/non-commercial use; a paid commercial license via the University of Washington",
     "publicacao": "Leman JK et al., Macromolecular modeling and design in Rosetta: recent methods and frameworks, Nature Methods 17, 665-680 (2020). O Rosetta Commons recomenda citar os artigos dos protocolos usados.",
     "doi_url": "https://doi.org/10.1038/s41592-020-0848-2",
     "url_oficial_corrigida": null,
@@ -755,6 +1033,7 @@
   },
   "27": {
     "resumo": "Sistema completo de programas ab initio para cálculos avançados de estrutura eletrônica molecular, projetado e mantido por H.-J. Werner e P. J. Knowles com contribuições de muitos outros autores. É usado tanto para aplicações padrão quanto para métodos de alto nível e como plataforma de desenvolvimento de novos métodos.",
+    "resumo_en": "Complete system of ab initio programs for advanced molecular electronic structure calculations, designed and maintained by H.-J. Werner and P. J. Knowles with contributions from many other authors. It is used both for standard applications and for high-level methods, and as a platform for developing new methods.",
     "recursos": [
       "CASPT2-F12, MRCI-F12 e CCSD(T)-F12",
       "PNO-LCCSD(T)-F12 para moléculas com 100-200 átomos",
@@ -764,11 +1043,21 @@
       "Embedding WF-in-DFT e métodos QM/MM",
       "Interfaces gráficas iMolpro e gmolpro"
     ],
+    "recursos_en": [
+      "CASPT2-F12, MRCI-F12, and CCSD(T)-F12",
+      "PNO-LCCSD(T)-F12 for molecules with 100-200 atoms",
+      "DFT and TD-DFT with a large number of functionals",
+      "Analytic gradients and properties for ground and excited states",
+      "Relativistic effects: Douglas-Kroll-Hess, Breit-Pauli, and ECP",
+      "WF-in-DFT embedding and QM/MM methods",
+      "iMolpro and gmolpro graphical interfaces"
+    ],
     "plataformas": [
       "Linux",
       "macOS"
     ],
     "licenca": "Comercial/proprietário; licenças não comerciais e de teste por 30 dias",
+    "licenca_en": "Commercial/proprietary; non-commercial licenses and a 30-day trial",
     "publicacao": "H.-J. Werner, P. J. Knowles, G. Knizia, F. R. Manby, M. Schütz et al., Molpro: a general-purpose quantum chemistry program package, WIREs Comput. Mol. Sci. 2, 242-253 (2012).",
     "doi_url": "https://doi.org/10.1002/wcms.82",
     "url_oficial_corrigida": null,
@@ -784,6 +1073,7 @@
   },
   "28": {
     "resumo": "Ambiente completo de modelagem e simulação multiescala da BIOVIA (Dassault Systèmes) que permite relacionar a estrutura atômica e molecular de um material com suas propriedades e comportamento. Cobre do nível quântico ao mesoscópico, voltado a polímeros, catalisadores, baterias, semicondutores e metais.",
+    "resumo_en": "Complete multiscale modeling and simulation environment from BIOVIA (Dassault Systèmes) that lets you relate the atomic and molecular structure of a material to its properties and behavior. It spans from the quantum to the mesoscopic level, aimed at polymers, catalysts, batteries, semiconductors, and metals.",
     "recursos": [
       "Solvers quânticos CASTEP, DMol3, DFTB+, ONETEP e VAMP",
       "Simulação clássica e Monte Carlo com Forcite, GULP, Mesocite e MesoDyn",
@@ -792,11 +1082,20 @@
       "Modelos de campo de fases e dinâmica granular",
       "Execução acelerada em GPUs NVIDIA e suporte a clusters Linux"
     ],
+    "recursos_en": [
+      "CASTEP, DMol3, DFTB+, ONETEP, and VAMP quantum solvers",
+      "Classical and Monte Carlo simulation with Forcite, GULP, Mesocite, and MesoDyn",
+      "Reactive molecular dynamics via kinetic Monte Carlo (ReactionFinder)",
+      "DFT-D4, ReaxFF libraries, and transition state search (FlexTS)",
+      "Phase field models and granular dynamics",
+      "Acceleration on NVIDIA GPUs and support for Linux clusters"
+    ],
     "plataformas": [
       "Windows",
       "Linux"
     ],
     "licenca": "Comercial (licenças para instituições de ensino e pesquisa)",
+    "licenca_en": "Commercial (licenses for teaching and research institutions)",
     "publicacao": null,
     "doi_url": null,
     "url_oficial_corrigida": "https://www.3ds.com/products/biovia/materials-studio",
@@ -812,6 +1111,7 @@
   },
   "29": {
     "resumo": "Pacote open source de química computacional de alto desempenho, mantido pela EMSL do PNNL. Cobre métodos quânticos, clássicos e híbridos, para estados fundamentais e excitados, com bases gaussianas ou ondas planas, e é projetado para escalar de um a milhares de processadores.",
+    "resumo_en": "High-performance open source computational chemistry package, maintained by EMSL at PNNL. It covers quantum, classical, and hybrid methods, for ground and excited states, with Gaussian bases or plane waves, and is designed to scale from one to thousands of processors.",
     "recursos": [
       "Hartree-Fock e DFT para moléculas",
       "TD-DFT, CIS/TDHF e real-time TDDFT",
@@ -821,11 +1121,21 @@
       "Modelos de solvatação (PCM, 1D-RISM) e efeitos relativísticos",
       "Dinâmica molecular, NEB e estados de transição"
     ],
+    "recursos_en": [
+      "Hartree-Fock and DFT for molecules",
+      "TD-DFT, CIS/TDHF, and real-time TDDFT",
+      "MP2, CCSD, MCSCF, and GW",
+      "DFT with plane waves and DFTB/XTB",
+      "QM/MM calculations and ONIOM hybrids",
+      "Solvation models (PCM, 1D-RISM) and relativistic effects",
+      "Molecular dynamics, NEB, and transition states"
+    ],
     "plataformas": [
       "Linux",
       "macOS"
     ],
     "licenca": "Código aberto, Educational Community License (ECL) 2.0",
+    "licenca_en": "Open source, Educational Community License (ECL) 2.0",
     "publicacao": "E. Aprà et al., NWChem: Past, present, and future, The Journal of Chemical Physics 152, 184102 (2020).",
     "doi_url": "https://doi.org/10.1063/5.0004997",
     "url_oficial_corrigida": null,
@@ -841,6 +1151,7 @@
   },
   "30": {
     "resumo": "Sistema de programas de estrutura eletrônica molecular de uso geral, composto pelos executáveis Dalton e LSDalton; este último é um código HF/DFT de escalamento linear para sistemas grandes, agora também com capacidades CCSD. Oferece extenso escopo de cálculos de propriedades moleculares nos níveis HF, DFT, MCSCF e CC.",
+    "resumo_en": "General-purpose molecular electronic structure program system, made up of the Dalton and LSDalton executables; the latter is a linear-scaling HF/DFT code for large systems, now also with CCSD capabilities. It offers an extensive scope of molecular property calculations at the HF, DFT, MCSCF, and CC levels.",
     "recursos": [
       "Teoria de resposta dependente de frequência linear, quadrática e cúbica",
       "Propriedades de RMN (blindagens e parâmetros magnéticos)",
@@ -850,8 +1161,18 @@
       "Gradientes, hessianos, estados de transição e análise vibracional",
       "Modelos multiescala: SCRF/PCM, polarizable embedding (PE), QM/MM"
     ],
+    "recursos_en": [
+      "Linear, quadratic, and cubic frequency-dependent response theory",
+      "NMR properties (shieldings and magnetic parameters)",
+      "RHF/ROHF and DFT with DFT-D2/D3/D3BJ dispersion corrections",
+      "MCSCF/CASSCF, FCI, and NEVPT2 for multireference systems",
+      "MP2, SCS-MP2, SOS-MP2, and R12 models",
+      "Gradients, Hessians, transition states, and vibrational analysis",
+      "Multiscale models: SCRF/PCM, polarizable embedding (PE), QM/MM"
+    ],
     "plataformas": [],
     "licenca": "Código aberto, GNU LGPL v2.1",
+    "licenca_en": "Open source, GNU LGPL v2.1",
     "publicacao": "K. Aidas et al., The Dalton quantum chemistry program system, WIREs Computational Molecular Science 4, 269-284 (2014).",
     "doi_url": "https://doi.org/10.1002/wcms.1172",
     "url_oficial_corrigida": "https://gitlab.com/dalton/dalton",
@@ -867,6 +1188,7 @@
   },
   "31": {
     "resumo": "O PySCF ('Quantum chemistry with Python') é um pacote de estrutura eletrônica rápido e modular, com núcleo em C/C++ e interface em Python. Cobre de Hartree-Fock e DFT a CCSD(T), CASSCF/DMRG e NEVPT2, inclui sistemas periódicos em k-ponto, métodos relativísticos X2C e propriedades NMR/EPR. É mantido por um conselho acadêmico e usado como base de muitos fluxos de aprendizado de máquina em química.",
+    "resumo_en": "PySCF ('Quantum chemistry with Python') is a fast and modular electronic structure package with a C/C++ core and a Python interface. It spans from Hartree-Fock and DFT to CCSD(T), CASSCF/DMRG, and NEVPT2, includes k-point periodic systems, X2C relativistic methods, and NMR/EPR properties. It is maintained by an academic board and used as the basis of many machine learning workflows in chemistry.",
     "recursos": [
       "RHF/UHF/DHF e DKS relativístico",
       "RKS/UKS, TDDFT",
@@ -876,8 +1198,18 @@
       "Sólidos periódicos em k-ponto",
       "Propriedades NMR e EPR"
     ],
+    "recursos_en": [
+      "RHF/UHF/DHF and relativistic DKS",
+      "RKS/UKS, TDDFT",
+      "MP2, CCSD, and CCSD(T)",
+      "CASSCF/CASCI with DMRG and FCIQMC",
+      "SC-NEVPT2",
+      "k-point periodic solids",
+      "NMR and EPR properties"
+    ],
     "plataformas": [],
     "licenca": "Apache-2.0",
+    "licenca_en": "Apache-2.0",
     "publicacao": "Q. Sun et al., J. Chem. Phys. 165, 102502 (2026) — citado na página About do site oficial.",
     "doi_url": "https://doi.org/10.1063/5.0337441",
     "url_oficial_corrigida": null,
@@ -893,6 +1225,7 @@
   },
   "32": {
     "resumo": "O xtb implementa as parametrizações GFN0/GFN1/GFN2-xTB, o campo de força GFN-FF, correções de dispersão DFT-D4 e modelos de solvatação implícita (GBSA, ALPB, ddCOSMO, CPCM-X). Também oferece sTDA-xTB, Hessiano numérico, metadinâmica e cálculos ONIOM, sendo comum na preparação de conformeros antes de um cálculo DFT. Há binários estáticos para Linux e Windows, pacotes conda-forge e build por Meson ou CMake.",
+    "resumo_en": "xtb implements the GFN0/GFN1/GFN2-xTB parametrizations, the GFN-FF force field, DFT-D4 dispersion corrections, and implicit solvation models (GBSA, ALPB, ddCOSMO, CPCM-X). It also offers sTDA-xTB, a numerical Hessian, metadynamics, and ONIOM calculations, and is commonly used to prepare conformers before a DFT calculation. Static binaries are available for Linux and Windows, conda-forge packages, and a build via Meson or CMake.",
     "recursos": [
       "GFN0-xTB, GFN1-xTB e GFN2-xTB",
       "Força de campo GFN-FF",
@@ -901,12 +1234,21 @@
       "sTDA-xTB",
       "Metadinâmica e ONIOM"
     ],
+    "recursos_en": [
+      "GFN0-xTB, GFN1-xTB, and GFN2-xTB",
+      "GFN-FF force field",
+      "DFT-D4 dispersion corrections",
+      "GBSA/ALPB and ddCOSMO/CPCM-X",
+      "sTDA-xTB",
+      "Metadynamics and ONIOM"
+    ],
     "plataformas": [
       "Linux",
       "macOS",
       "Windows"
     ],
     "licenca": "LGPL-3.0-or-later",
+    "licenca_en": "LGPL-3.0-or-later",
     "publicacao": "C. Bannwarth et al., WIREs Comput. Mol. Sci. 11, e01493 (2021) — citado pelo README.",
     "doi_url": "https://doi.org/10.1002/wcms.1493",
     "url_oficial_corrigida": null,
@@ -922,6 +1264,7 @@
   },
   "33": {
     "resumo": "O TURBOMOLE é apresentado no site oficial como um pacote de estrutura eletrônica ab initio com DFT rápido e robusto (RI-J, RI-CFMM) para moléculas e sólidos, métodos de função de onda (MP2, CC2, CCSD(T) e variantes F12/PNO, RPA, GW), estados excitados (TDDFT, ADC(2), GW-BSE, RT-TDDFT), relativística X2C/DKH, propriedades espectroscópicas (NMR, EPR, VCD) e solvatação implícita COSMO. Executa em número arbitrário de núcleos de CPU e em GPU.",
+    "resumo_en": "TURBOMOLE is presented on the official site as an ab initio electronic structure package with fast and robust DFT (RI-J, RI-CFMM) for molecules and solids, wavefunction methods (MP2, CC2, CCSD(T) and F12/PNO variants, RPA, GW), excited states (TDDFT, ADC(2), GW-BSE, RT-TDDFT), X2C/DKH relativistic treatment, spectroscopic properties (NMR, EPR, VCD), and COSMO implicit solvation. It runs on an arbitrary number of CPU cores and on GPU.",
     "recursos": [
       "RI-DFT (GGA, híbridos, double hybrids, D3/D4)",
       "MP2, CC2, CCSD(T), F12 e PNO",
@@ -931,12 +1274,22 @@
       "COSMO",
       "Dinâmica ab initio"
     ],
+    "recursos_en": [
+      "RI-DFT (GGA, hybrids, double hybrids, D3/D4)",
+      "MP2, CC2, CCSD(T), F12, and PNO",
+      "TDDFT and ADC(2)",
+      "GW/BSE",
+      "X2C and spin-orbit relativistic treatment",
+      "COSMO",
+      "Ab initio dynamics"
+    ],
     "plataformas": [
       "Linux",
       "macOS",
       "Windows"
     ],
     "licenca": "Comercial; licenças perpétuas para academias, organizações sem fins lucrativos e indústria, e licença educacional gratuita para estudantes",
+    "licenca_en": "Commercial; perpetual licenses for academia, non-profit organizations, and industry, and a free educational license for students",
     "publicacao": "F. J. Goedig, Y. J. Franzke et al., TURBOMOLE: Today and Tomorrow, J. Chem. Theory Comput. 19, 6859-6890 (2023).",
     "doi_url": "https://doi.org/10.1021/acs.jctc.3c00347",
     "url_oficial_corrigida": null,
@@ -952,6 +1305,7 @@
   },
   "34": {
     "resumo": "A Amsterdam Modeling Suite reúne o ADF (código DFT molecular rápido e preciso com base de orbitais atômicos), o BAND para sólidos periódicos, métodos semiempíricos rápidos (DFTB e MOPAC) e potenciais reativos ReaxFF, todos integrados à interface gráfica AMSinput. A SCM distribui para Windows, macOS e Linux e oferece licenças acadêmicas com desconto e trial gratuito.",
+    "resumo_en": "The Amsterdam Modeling Suite brings together ADF (a fast and accurate molecular DFT code with an atomic orbital basis), BAND for periodic solids, fast semiempirical methods (DFTB and MOPAC), and the ReaxFF reactive potentials, all integrated with the AMSinput graphical interface. SCM distributes for Windows, macOS, and Linux and offers discounted academic licenses and a free trial.",
     "recursos": [
       "ADF: DFT molecular com orbital base",
       "BAND: DFT periódico",
@@ -960,12 +1314,21 @@
       "Interface AMSinput",
       "Análise de energia de ligação e fragmentos"
     ],
+    "recursos_en": [
+      "ADF: molecular DFT with an orbital basis",
+      "BAND: periodic DFT",
+      "DFTB and the MOPAC module",
+      "ReaxFF potentials",
+      "AMSinput interface",
+      "Bond energy and fragment analysis"
+    ],
     "plataformas": [
       "Windows",
       "macOS",
       "Linux"
     ],
     "licenca": "Comercial; licenças acadêmicas anuais pagas e avaliação gratuita",
+    "licenca_en": "Commercial; paid annual academic licenses and a free evaluation",
     "publicacao": null,
     "doi_url": null,
     "url_oficial_corrigida": null,
@@ -981,6 +1344,7 @@
   },
   "35": {
     "resumo": "Segundo o site oficial, o MRCC é um conjunto de programas ab initio e de funcionais de densidade para cálculos de alta acurácia, mantido pelo grupo de química quântica da Universidade Tecnológica e Econômica de Budapeste. Oferece métodos CC e CI com referência simples até alto grau de excitação, abordagens multirreferência, derivadas de energia e funções de resposta, métodos perturbativos, hamiltonianas relativísticas e técnicas de correlação local para moléculas médias e grandes.",
+    "resumo_en": "According to the official site, MRCC is a set of ab initio and density functional programs for high-accuracy calculations, maintained by the quantum chemistry group of the Budapest University of Technology and Economics. It offers single-reference CC and CI methods up to high excitation levels, multireference approaches, energy derivatives and response functions, perturbative methods, relativistic Hamiltonians, and local correlation techniques for medium and large molecules.",
     "recursos": [
       "CCSDT e CCQPR em referência simples",
       "CC multirreferência",
@@ -989,8 +1353,17 @@
       "Hamiltonianas relativísticas",
       "Correlação local (pNO e afins)"
     ],
+    "recursos_en": [
+      "CCSDT and CCQPR with a single reference",
+      "Multireference CC",
+      "Energy derivatives and response functions",
+      "Perturbative methods",
+      "Relativistic Hamiltonians",
+      "Local correlation (pNO and related)"
+    ],
     "plataformas": [],
     "licenca": "Gratuito para uso acadêmico mediante registro com e-mail institucional e aceite do acordo de licença; uso comercial sob termos próprios",
+    "licenca_en": "Free for academic use upon registration with an institutional e-mail and acceptance of the license agreement; commercial use under its own terms",
     "publicacao": null,
     "doi_url": null,
     "url_oficial_corrigida": null,
@@ -1006,6 +1379,7 @@
   },
   "36": {
     "resumo": "O TeraChem é um pacote de estrutura eletrônica e dinâmica molecular ab initio de primeira princípio para moléculas e sistemas biológicos, escrito do zero para arquiteturas GPU NVIDIA e distribuído pela PetaChem, LLC. Requer Linux de 64 bits e ao menos uma GPU NVIDIA, e é usado sobretudo em dinâmica ab initio em larga escala e em geração de dados de treinamento para potenciais de machine learning, com distribuição de pontos on-the-fly.",
+    "resumo_en": "TeraChem is an ab initio first-principles electronic structure and molecular dynamics package for molecules and biological systems, written from scratch for NVIDIA GPU architectures and distributed by PetaChem, LLC. It requires 64-bit Linux and at least one NVIDIA GPU, and is used mainly for large-scale ab initio dynamics and for generating training data for machine learning potentials, with on-the-fly point distribution.",
     "recursos": [
       "Cálculos em GPU NVIDIA/CUDA",
       "Dinâmica ab initio",
@@ -1013,10 +1387,18 @@
       "Distribuição on-the-fly de dados de treinamento",
       "Versão de avaliação"
     ],
+    "recursos_en": [
+      "Calculations on NVIDIA/CUDA GPU",
+      "Ab initio dynamics",
+      "Electronic structure of molecules and biomolecules",
+      "On-the-fly distribution of training data",
+      "Evaluation version"
+    ],
     "plataformas": [
       "Linux"
     ],
     "licenca": "Proprietário, licença anual por máquina (valores acadêmicos e industriais publicados na página de preços)",
+    "licenca_en": "Proprietary, annual per-machine license (academic and industrial prices published on the pricing page)",
     "publicacao": "S. Seritan et al., TeraChem: Accelerating electronic structure and ab initio molecular dynamics on GPUs, WIREs Comput. Mol. Sci. 10, e1494 (2020).",
     "doi_url": "https://doi.org/10.1002/wcms.1494",
     "url_oficial_corrigida": null,
@@ -1032,6 +1414,7 @@
   },
   "37": {
     "resumo": "O MOPAC ('Enabling simple, low-cost quantum chemistry calculations since 1983') implementa os modelos semiempíricos AM1, PM6 e PM7, o modelo de solvatação implícita COSMO, o solver MOZYME para cálculos de camada fechada rápidos e tratamento periódico 1D, 2D e 3D no ponto gama. O desenvolvimento comercial terminou no MOPAC2016 e a versão atual é mantida como projeto aberto, com instaladores para Linux, macOS e Windows, pacote conda-forge e código no GitHub.",
+    "resumo_en": "MOPAC ('Enabling simple, low-cost quantum chemistry calculations since 1983') implements the AM1, PM6, and PM7 semiempirical models, the COSMO implicit solvation model, the MOZYME solver for fast closed-shell calculations, and 1D, 2D, and 3D periodic treatment at the gamma point. Commercial development ended with MOPAC2016 and the current version is maintained as an open project, with installers for Linux, macOS, and Windows, a conda-forge package, and code on GitHub.",
     "recursos": [
       "Modelos AM1, PM6 e PM7",
       "Solvatação implícita COSMO",
@@ -1039,12 +1422,20 @@
       "Tratamento periódico 1D-3D no ponto gama",
       "API e uso via linha de comando"
     ],
+    "recursos_en": [
+      "AM1, PM6, and PM7 models",
+      "COSMO implicit solvation",
+      "MOZYME solver",
+      "1D-3D periodic treatment at the gamma point",
+      "API and command-line use"
+    ],
     "plataformas": [
       "Linux",
       "macOS",
       "Windows"
     ],
     "licenca": "Apache-2.0 (versão open source atual, mantida com o MolSSI)",
+    "licenca_en": "Apache-2.0 (current open source version, maintained with MolSSI)",
     "publicacao": null,
     "doi_url": null,
     "url_oficial_corrigida": null,
@@ -1060,6 +1451,7 @@
   },
   "38": {
     "resumo": "O ABINIT calcula energia total, densidade de carga e estrutura eletrônica na DFT com pseudopotenciais ou dados PAW em base de ondas planas, e obtém propriedades ópticas, mecânicas e vibracionais de materiais. Através de Density-Functional Perturbation Theory gera fônons, cargas efetivas de Born e tensores dielétricos; estados excitados são tratados por GW e equação de Bethe-Salpeter, e há DFT+U e DMFT para materiais fortemente correlacionados. Inclui a biblioteca Python AbiPy para pós-processamento.",
+    "resumo_en": "ABINIT computes total energy, charge density, and electronic structure within DFT using pseudopotentials or PAW data on a plane-wave basis, and obtains the optical, mechanical, and vibrational properties of materials. Through Density-Functional Perturbation Theory it generates phonons, Born effective charges, and dielectric tensors; excited states are treated by GW and the Bethe-Salpeter equation, and there is DFT+U and DMFT for strongly correlated materials. It includes the AbiPy Python library for post-processing.",
     "recursos": [
       "DFT com pseudopotenciais e PAW em ondas planas",
       "DFPT: fônons, cargas de Born, dielétricos",
@@ -1069,11 +1461,21 @@
       "Dinâmica molecular ab initio",
       "Biblioteca Python AbiPy e interface Wannier90"
     ],
+    "recursos_en": [
+      "DFT with pseudopotentials and PAW in plane waves",
+      "DFPT: phonons, Born charges, dielectrics",
+      "GW and the Bethe-Salpeter equation",
+      "DFT+U and DMFT",
+      "Linear and real-time TDDFT",
+      "Ab initio molecular dynamics",
+      "AbiPy Python library and Wannier90 interface"
+    ],
     "plataformas": [
       "Linux",
       "macOS"
     ],
     "licenca": "GNU GPL v3",
+    "licenca_en": "GNU GPL v3",
     "publicacao": null,
     "doi_url": null,
     "url_oficial_corrigida": null,
@@ -1089,6 +1491,7 @@
   },
   "39": {
     "resumo": "Mantido no Institute of Materials Chemistry da TU Wien, o WIEN2k é um dos esquemas mais precisos de cálculo de estrutura de bandas: full-potential (linearized) augmented plane-wave mais local orbitals, com tratamento all-electron inclusive dos efeitos relativísticos. O acesso é solicitado on-line e liberado por userid e senha após o pagamento da licença de grupo. Escrito em Fortran 90, roda de um único PC a clusters, com paralelização por k-ponto e por núcleo.",
+    "resumo_en": "Maintained at the Institute of Materials Chemistry of TU Wien, WIEN2k is one of the most accurate band structure calculation schemes: full-potential (linearized) augmented plane-wave plus local orbitals, with all-electron treatment including relativistic effects. Access is requested online and granted with a userid and password after payment of the group license. Written in Fortran 90, it runs from a single PC to clusters, with parallelization by k-point and by core.",
     "recursos": [
       "Método FP-(L)APW com local orbitals",
       "Tratamento all-electron e relativístico",
@@ -1096,10 +1499,18 @@
       "Paralelização por k-ponto, MPI e OpenMP",
       "Licença de grupo com código-fonte"
     ],
+    "recursos_en": [
+      "FP-(L)APW method with local orbitals",
+      "All-electron and relativistic treatment",
+      "Band structures and density of states",
+      "Parallelization by k-point, MPI, and OpenMP",
+      "Group license with source code"
+    ],
     "plataformas": [
       "Linux"
     ],
     "licenca": "Software não gratuito, disponível por taxa única de licença de grupo (valores distintos para academia, laboratório governamental e indústria), com código-fonte e atualizações",
+    "licenca_en": "Non-free software, available through a one-time group license fee (different prices for academia, government laboratory, and industry), with source code and updates",
     "publicacao": "P. Blaha, K. Schwarz, F. Tran, R. Laskowski, G. K. H. Madsen, L. D. Marks, J. Chem. Phys. 152, 074101 (2020).",
     "doi_url": "https://doi.org/10.1063/1.5143061",
     "url_oficial_corrigida": null,
@@ -1115,6 +1526,7 @@
   },
   "40": {
     "resumo": "O Elk é um código all-electron full-potential linearised augmented-plane wave escrito em Fortran 2008 e executado de forma híbrida com OpenMP e MPI. Cobre LSDA, GGA e meta-GGA variacional via Libxc, LDA+U, magnetismo não colinear com spin-órbita e espirais magnéticas, exchange exato OEP e Hartree-Fock para sólidos, TDDFT em resposta linear e tempo real, GW experimental, BSE, DFPT com fônons em supercélula e acoplamento elétron-fônico, além de interface com o Wannier90.",
+    "resumo_en": "Elk is an all-electron full-potential linearised augmented-plane wave code written in Fortran 2008 and run in a hybrid way with OpenMP and MPI. It covers LSDA, GGA, and variational meta-GGA via Libxc, LDA+U, non-collinear magnetism with spin-orbit and magnetic spirals, exact exchange OEP and Hartree-Fock for solids, TDDFT in linear response and real time, experimental GW, BSE, DFPT with supercell phonons and electron-phonon coupling, plus an interface with Wannier90.",
     "recursos": [
       "FP-LAPW com core pela equação radial de Dirac",
       "LDA+U e meta-GGA variacional (Libxc)",
@@ -1124,8 +1536,18 @@
       "DFPT e fônons em supercélula",
       "Interface Wannier90"
     ],
+    "recursos_en": [
+      "FP-LAPW with core via the radial Dirac equation",
+      "LDA+U and variational meta-GGA (Libxc)",
+      "Non-collinear magnetism and spin-orbit",
+      "TDDFT in linear response and real time",
+      "GW and BSE",
+      "DFPT and supercell phonons",
+      "Wannier90 interface"
+    ],
     "plataformas": [],
     "licenca": "GNU GPL v3 ou posterior",
+    "licenca_en": "GNU GPL v3 or later",
     "publicacao": null,
     "doi_url": null,
     "url_oficial_corrigida": null,
@@ -1141,6 +1563,7 @@
   },
   "41": {
     "resumo": "O manual oficial define o Octopus como um pacote de pseudopotenciais em espaço real para simular a dinâmica elétron-íon de sistemas 1D, 2D e 3D sob campos eletromagnéticos dependentes do tempo, no esquema de Kohn-Sham da TDDFT, com todas as quantidades em malha regular. É usado para espectros de absorção lineares e não lineares, emissão de harmônicos e fragmentação induzida por laser, e inclui DFT+U, spin-órbita, fônons, controle ótimo e acoplamento Maxwell-matéria.",
+    "resumo_en": "The official manual defines Octopus as a real-space pseudopotential package to simulate the electron-ion dynamics of 1D, 2D, and 3D systems under time-dependent electromagnetic fields, in the Kohn-Sham scheme of TDDFT, with all quantities on a regular grid. It is used for linear and nonlinear absorption spectra, harmonic emission and laser-induced fragmentation, and includes DFT+U, spin-orbit, phonons, optimal control, and Maxwell-matter coupling.",
     "recursos": [
       "Malhas no espaço real e propagação em tempo real",
       "TDDFT linear por Casida e Sternheimer",
@@ -1150,12 +1573,22 @@
       "Acoplamento Maxwell-matéria",
       "Utilitários oct-wannier90 e oct-photoelectron_spectrum"
     ],
+    "recursos_en": [
+      "Real-space grids and real-time propagation",
+      "Linear TDDFT by Casida and Sternheimer",
+      "Optimal control and Floquet dynamics",
+      "DFT+U, spin-orbit, and exact exchange",
+      "Phonons and vibrational modes",
+      "Maxwell-matter coupling",
+      "oct-wannier90 and oct-photoelectron_spectrum utilities"
+    ],
     "plataformas": [
       "Linux",
       "macOS",
       "Windows"
     ],
     "licenca": "GNU GPL v3 com exceções para bibliotecas externas",
+    "licenca_en": "GNU GPL v3 with exceptions for external libraries",
     "publicacao": null,
     "doi_url": null,
     "url_oficial_corrigida": null,
@@ -1171,6 +1604,7 @@
   },
   "42": {
     "resumo": "O OpenMX (Material eXplorer) trata aglomerados, moléculas, sólidos, superfícies, interfaces, materiais de baixa dimensionalidade e líquidos num mesmo arcabouço, com norm-conserving pseudopotentials e pseudo-atomic basis functions otimizadas. A versão atual tem builds de CPU e GPU, pacote Debian para Linux/WSL e imagem Docker. Recursos incluem DFT+U, método O(N) e low-order scaling, magnetismo não colinear, dinâmica molecular NVE/NVT/NPT, NEB, transporte por NEGF, polarização por Berry phase e interface com o Wannier90.",
+    "resumo_en": "OpenMX (Material eXplorer) handles clusters, molecules, solids, surfaces, interfaces, low-dimensional materials, and liquids within the same framework, with optimized norm-conserving pseudopotentials and pseudo-atomic basis functions. The current version has CPU and GPU builds, a Debian package for Linux/WSL, and a Docker image. Features include DFT+U, the O(N) method and low-order scaling, non-collinear magnetism, NVE/NVT/NPT molecular dynamics, NEB, transport via NEGF, polarization by Berry phase, and an interface with Wannier90.",
     "recursos": [
       "Pseudopotenciais de conservação de norma e bases pseudo-atômicas",
       "Método O(N) e low-order scaling",
@@ -1180,11 +1614,21 @@
       "Dinâmica molecular NVE/NVT/NPT e NEB",
       "Wannier functions e interface Wannier90"
     ],
+    "recursos_en": [
+      "Norm-conserving pseudopotentials and pseudo-atomic basis functions",
+      "O(N) method and low-order scaling",
+      "DFT+U, LDA/LSDA, and GGA",
+      "Non-collinear DFT with orbital moments",
+      "Transport via NEGF",
+      "NVE/NVT/NPT molecular dynamics and NEB",
+      "Wannier functions and Wannier90 interface"
+    ],
     "plataformas": [
       "Linux",
       "macOS"
     ],
     "licenca": "GNU GPL v3",
+    "licenca_en": "GNU GPL v3",
     "publicacao": null,
     "doi_url": null,
     "url_oficial_corrigida": null,
@@ -1200,6 +1644,7 @@
   },
   "43": {
     "resumo": "No GPAW as funções de onda podem ser descritas por ondas planas (pw), funções de base atômicas centralizadas (lcao) ou malhas uniformes no espaço real com multigrid e diferenças finitas (fd), sempre pelo método PAW. Instala-se via PyPI ou a partir do código no GitLab, exige ASE e compila partes em C que falam com BLAS, Libxc, MPI e ScaLAPACK. A documentação descreve resposta dielétrica linear (RPA e ALDA), energia de correlação RPA, TDDFT e suporte a GPU.",
+    "resumo_en": "In GPAW the wavefunctions can be described by plane waves (pw), centered atomic basis functions (lcao), or uniform real-space grids with multigrid and finite differences (fd), always by the PAW method. It installs via PyPI or from the code on GitLab, requires ASE, and compiles C parts that communicate with BLAS, Libxc, MPI, and ScaLAPACK. The documentation describes the linear dielectric response (RPA and ALDA), the RPA correlation energy, TDDFT, and GPU support.",
     "recursos": [
       "Método PAW com modos pw, lcao e fd",
       "Scripting em Python via ASE",
@@ -1208,11 +1653,20 @@
       "MPI com ScaLAPACK e suporte a GPU",
       "Bibliotecas de setups PAW incluindo lantanídeos"
     ],
+    "recursos_en": [
+      "PAW method with the pw, lcao, and fd modes",
+      "Python scripting via ASE",
+      "RPA and the RPA correlation energy",
+      "Linear dielectric response and TDDFT",
+      "MPI with ScaLAPACK and GPU support",
+      "PAW setup libraries including lanthanides"
+    ],
     "plataformas": [
       "Linux",
       "macOS"
     ],
     "licenca": "GNU GPL v3 ou posterior",
+    "licenca_en": "GNU GPL v3 or later",
     "publicacao": "Mortensen, K. A.; Larsen, A. H.; Kuisma, M. J. et al. GPAW: An open Python package for electronic structure calculations. Journal of Chemical Physics, 2024, v. 160, p. 092503.",
     "doi_url": "https://doi.org/10.1063/5.0182685",
     "url_oficial_corrigida": null,
@@ -1228,6 +1682,7 @@
   },
   "44": {
     "resumo": "O Wannier90 calcula maximally-localised Wannier functions (MLWFs) e as usa para obter propriedades eletrônicas com eficiência: bandas, densidade de estados e superfícies de Fermi por interpolação, além de propriedades de Berry como curvatura, condutividade Hall anômala e magnetização orbital, e transporte de Boltzmann (BoltzWann) e Landauer-Büttiker. Inclui desentrelaçamento de bandas de Souza-Marzari-Vanderbilt, projeções iniciais por SCDM, funções adaptadas a simetria e spinor Wannier functions, e roda como biblioteca com MPI.",
+    "resumo_en": "Wannier90 calculates maximally-localised Wannier functions (MLWFs) and uses them to obtain electronic properties efficiently: bands, density of states and Fermi surfaces by interpolation, in addition to Berry properties such as curvature, anomalous Hall conductivity and orbital magnetization, and Boltzmann (BoltzWann) and Landauer-Büttiker transport. It includes the Souza-Marzari-Vanderbilt band disentanglement, initial projections by SCDM, symmetry-adapted functions and spinor Wannier functions, and runs as a library with MPI.",
     "recursos": [
       "MLWF pelo esquema de Marzari-Vanderbilt",
       "Desentrelaçamento de Souza-Marzari-Vanderbilt",
@@ -1237,8 +1692,18 @@
       "Curvatura de Berry, Hall anômalo e magnetização orbital",
       "Transporte de Boltzmann (BoltzWann)"
     ],
+    "recursos_en": [
+      "MLWFs by the Marzari-Vanderbilt scheme",
+      "Souza-Marzari-Vanderbilt disentanglement",
+      "Initial projections by SCDM",
+      "Symmetry-adapted and spinor Wannier functions",
+      "Interpolation of bands, DOS and Fermi surfaces",
+      "Berry curvature, anomalous Hall and orbital magnetization",
+      "Boltzmann transport (BoltzWann)"
+    ],
     "plataformas": [],
     "licenca": "GNU LGPL v2.1 ou posterior (versões até 3.1.0 sob GNU GPL v2)",
+    "licenca_en": "GNU LGPL v2.1 or later (versions up to 3.1.0 under GNU GPL v2)",
     "publicacao": "G. Pizzi et al., J. Phys.: Condens. Matter 32, 165902 (2020).",
     "doi_url": "https://doi.org/10.1088/1361-648X/ab51ff",
     "url_oficial_corrigida": null,
@@ -1254,6 +1719,7 @@
   },
   "45": {
     "resumo": "O Yambo calcula energias de quasipartícula pela aproximação GW e propriedades ópticas pela equação de Bethe-Salpeter ou pela ALDA adiabática, em sólidos no arcabouço de many-body perturbation theory e TDDFT. Exige uma estrutura eletrônica previamente calculada e por isso é interfaces com Quantum ESPRESSO e ABINIT. Cobre screening dinâmico, correções elétron-fônicas, absorção e éxcitons, EELS, dinâmica em tempo real, óptica não linear com polarização por Berry phase, interpolação de quasipartículas e os scripts Python YAMBOPY.",
+    "resumo_en": "Yambo calculates quasiparticle energies through the GW approximation and optical properties through the Bethe-Salpeter equation or the adiabatic ALDA, in solids within the many-body perturbation theory and TDDFT framework. It requires an electronic structure calculated beforehand and therefore interfaces with Quantum ESPRESSO and ABINIT. It covers dynamic screening, electron-phonon corrections, absorption and excitons, EELS, real-time dynamics, non-linear optics with Berry phase polarization, quasiparticle interpolation and the YAMBOPY Python scripts.",
     "recursos": [
       "Aproximação GW para a autoenergia",
       "Equação de Bethe-Salpeter para éxcitons",
@@ -1263,8 +1729,18 @@
       "Óptica não linear com Berry phase",
       "YAMBOPY e plugins AiiDA"
     ],
+    "recursos_en": [
+      "GW approximation for the self-energy",
+      "Bethe-Salpeter equation for excitons",
+      "ALDA/TDDFT and real-time dynamics",
+      "Plasmon-pole, multipole and full-frequency screening",
+      "Electron-phonon corrections",
+      "Non-linear optics with Berry phase",
+      "YAMBOPY and AiiDA plugins"
+    ],
     "plataformas": [],
     "licenca": "Código aberto sob GNU GPL",
+    "licenca_en": "Open source under GNU GPL",
     "publicacao": null,
     "doi_url": null,
     "url_oficial_corrigida": null,
@@ -1280,6 +1756,7 @@
   },
   "46": {
     "resumo": "O Atomic Simulation Environment representa sistemas com o objeto Atoms e os conecta a uma longa lista de calculadoras externas (VASP, Quantum ESPRESSO, GPAW, LAMMPS e potentials empíricos) ou internas. A documentação traz tutoriais de optimização, structures and calculators, NEB, estruturas de banda, fônons e catálogos de estruturas, e o projeto é governado por um Steering Committee.",
+    "resumo_en": "The Atomic Simulation Environment represents systems with the Atoms object and connects them to a long list of external (VASP, Quantum ESPRESSO, GPAW, LAMMPS and empirical potentials) or internal calculators. The documentation provides tutorials on optimization, structures and calculators, NEB, band structures, phonons and structure catalogs, and the project is governed by a Steering Committee.",
     "recursos": [
       "Objeto Atoms para construir e manipular sistemas",
       "Interface com dezenas de calculadoras externas",
@@ -1288,11 +1765,20 @@
       "Visualização e leitura/escrita de trajetórias",
       "Catálogo de estruturas e bibliotecas de potenciais"
     ],
+    "recursos_en": [
+      "Atoms object to build and manipulate systems",
+      "Interface with dozens of external calculators",
+      "NEB, band and phonon chains",
+      "Optimizers and molecular dynamics",
+      "Visualization and reading/writing of trajectories",
+      "Structure catalog and potential libraries"
+    ],
     "plataformas": [
       "Linux",
       "macOS"
     ],
     "licenca": "GNU LGPL v2.1 ou posterior",
+    "licenca_en": "GNU LGPL v2.1 or later",
     "publicacao": "A. H. Larsen et al., J. Phys.: Condens. Matter 29, 273002 (2017).",
     "doi_url": "https://doi.org/10.1088/1361-648X/aa680e",
     "url_oficial_corrigida": null,
@@ -1308,6 +1794,7 @@
   },
   "47": {
     "resumo": "O pymatgen (Python Materials Genomics) é a biblioteca que sustenta o Materials Project. Oferece classes para Element, Site, Molecule e Structure, leitura e escrita de VASP, ABINIT, CIF, Gaussian e XYZ, análises de diagramas de fase, Pourbaix, difusão e reações, além de DOS e estrutura de bandas. Integra-se à REST API do Materials Project e ao Crystallography Open Database, exige Python 3.10+ e traz o utilitário de linha de comando pmg.",
+    "resumo_en": "pymatgen (Python Materials Genomics) is the library that underpins the Materials Project. It offers classes for Element, Site, Molecule and Structure, reading and writing of VASP, ABINIT, CIF, Gaussian and XYZ formats, analyses of phase diagrams, Pourbaix, diffusion and reactions, in addition to DOS and band structure. It integrates with the Materials Project REST API and the Crystallography Open Database, requires Python 3.10+ and includes the pmg command-line utility.",
     "recursos": [
       "Classes Element, Site, Molecule e Structure",
       "Importação/exportação de VASP, ABINIT, CIF, XYZ",
@@ -1316,12 +1803,21 @@
       "Integração com Materials Project e COD",
       "CLI pmg e complementos custodian/pymatgen-db"
     ],
+    "recursos_en": [
+      "Element, Site, Molecule and Structure classes",
+      "Import/export of VASP, ABINIT, CIF, XYZ",
+      "Phase diagrams, Pourbaix and reactions",
+      "DOS and band structure analysis",
+      "Integration with Materials Project and COD",
+      "pmg CLI and custodian/pymatgen-db add-ons"
+    ],
     "plataformas": [
       "Linux",
       "macOS",
       "Windows"
     ],
     "licenca": "MIT",
+    "licenca_en": "MIT",
     "publicacao": "S. P. Ong et al., Comput. Mater. Sci. 68, 314-319 (2013).",
     "doi_url": "https://doi.org/10.1016/j.commatsci.2012.10.028",
     "url_oficial_corrigida": null,
@@ -1337,6 +1833,7 @@
   },
   "48": {
     "resumo": "O HOOMD-blue simula sistemas de partículas em CPUs e GPUs, fazendo Monte Carlo de partículas rígidas de várias classes de formas (HPMC) e dinâmica molecular com potenciais de par, ligação e ângulo. Voltado à pesquisa em matéria mole mas de propósito geral, usa MPI para múltiplos núcleos e GPUs, lê e escreve arquivos GSD e é distribuído por conda-forge, Docker e Singularity.",
+    "resumo_en": "HOOMD-blue simulates particle systems on CPUs and GPUs, carrying out rigid-particle Monte Carlo for several shape classes (HPMC) and molecular dynamics with pair, bond and angle potentials. Aimed at soft matter research but general purpose, it uses MPI for multiple cores and GPUs, reads and writes GSD files and is distributed through conda-forge, Docker and Singularity.",
     "recursos": [
       "Monte Carlo de partículas rígidas (HPMC)",
       "Potenciais de par, ligação e ângulo",
@@ -1345,8 +1842,17 @@
       "Integradores NVT e termostatos",
       "Distribuição via conda-forge, Docker e Singularity"
     ],
+    "recursos_en": [
+      "Rigid-particle Monte Carlo (HPMC)",
+      "Pair, bond and angle potentials",
+      "Execution on CPU and GPU with MPI",
+      "GSD trajectory format",
+      "NVT integrators and thermostats",
+      "Distribution via conda-forge, Docker and Singularity"
+    ],
     "plataformas": [],
     "licenca": "BSD-3-Clause",
+    "licenca_en": "BSD-3-Clause",
     "publicacao": "J. A. Anderson, J. Glaser, S. C. Glotzer, Comput. Mater. Sci. 173, 109363 (2020).",
     "doi_url": "https://doi.org/10.1016/j.commatsci.2019.109363",
     "url_oficial_corrigida": null,
@@ -1362,6 +1868,7 @@
   },
   "49": {
     "resumo": "A documentação oficial (DL Software Digital Guide) descreve o DL_POLY como dinâmica molecular clássica de propósito geral para sistemas poliatômicos, de quase qualquer tipo de sistema molecular, do biológico ao estado sólido. É um código Fortran 90 com MPI2 autossuficiente, paralelo por decomposição de domínios, que roda do notebook ao supercomputador, com propriedades termodinâmicas calculadas durante a execução.",
+    "resumo_en": "The official documentation (DL Software Digital Guide) describes DL_POLY as general-purpose classical molecular dynamics for polyatomic systems, of almost any type of molecular system, from biological to solid state. It is a Fortran 90 code with self-contained MPI2, parallel through domain decomposition, which runs from a laptop to a supercomputer, with thermodynamic properties calculated during execution.",
     "recursos": [
       "Dinâmica molecular clássica Fortran90 + MPI2",
       "Otimização por gradiente conjugado",
@@ -1369,12 +1876,20 @@
       "Paralelismo por decomposição de domínios",
       "Exercícios e tutoriais oficiais"
     ],
+    "recursos_en": [
+      "Fortran90 + MPI2 classical molecular dynamics",
+      "Conjugate-gradient optimization",
+      "Thermodynamic properties during execution",
+      "Parallelism by domain decomposition",
+      "Official exercises and tutorials"
+    ],
     "plataformas": [
       "Linux",
       "macOS",
       "Windows"
     ],
     "licenca": "Gratuito para uso acadêmico e em pesquisa, distribuído como código-fonte pelo STFC Daresbury Laboratory mediante cadastro",
+    "licenca_en": "Free for academic and research use, distributed as source code by STFC Daresbury Laboratory upon registration",
     "publicacao": null,
     "doi_url": null,
     "url_oficial_corrigida": null,
@@ -1390,6 +1905,7 @@
   },
   "50": {
     "resumo": "CHARMM (Chemistry at HARvard Macromolecular Mechanics) oferece um amplo conjunto de funções de energia, métodos de amostragem aprimorada e abordagens multinível (QM/MM, MM/CG e solvente implícito), aplicados a peptídeos, proteínas, ligantes, ácidos nucleicos e lipídios. Desde 2022 a versão acadêmica é gratuita e completa, roda em clusters paralelos e em GPU (DOMDEC-GPU, BLaDE, OpenMM), e a interface pyCHARMM expõe o programa em Python.",
+    "resumo_en": "CHARMM (Chemistry at HARvard Macromolecular Mechanics) offers a broad set of energy functions, enhanced sampling methods and multilevel approaches (QM/MM, MM/CG and implicit solvent), applied to peptides, proteins, ligands, nucleic acids and lipids. Since 2022 the academic version is free and complete, it runs on parallel clusters and on GPU (DOMDEC-GPU, BLaDE, OpenMM), and the pyCHARMM interface exposes the program in Python.",
     "recursos": [
       "Funções de energia abrangentes com campos de força CHARMM",
       "Amostragem aprimorada (REMD e afins)",
@@ -1398,11 +1914,20 @@
       "pyCHARMM em Python",
       "Paralelismo MPI/OpenMP e GPU"
     ],
+    "recursos_en": [
+      "Comprehensive energy functions with CHARMM force fields",
+      "Enhanced sampling (REMD and similar)",
+      "QM/MM, MM/CG and implicit solvent",
+      "Model building and analysis tools",
+      "pyCHARMM in Python",
+      "MPI/OpenMP parallelism and GPU"
+    ],
     "plataformas": [
       "Linux",
       "macOS"
     ],
     "licenca": "Versão acadêmica gratuita para instituições de ensino, governo e sem fins lucrativos; uso comercial pela versão CHARMm licenciada",
+    "licenca_en": "Academic version free for educational, government and non-profit institutions; commercial use through the licensed CHARMm version",
     "publicacao": "T. Hwang et al., J. Phys. Chem. B 128, 9976-10042 (2024).",
     "doi_url": "https://doi.org/10.1021/acs.jpcb.4c04100",
     "url_oficial_corrigida": null,
@@ -1418,6 +1943,7 @@
   },
   "51": {
     "resumo": "O site do Ponder Lab (Washington University in St. Louis) apresenta o Tinker como um pacote completo e geral para mecânica molecular e dinâmica, com ênfase em biopolímeros e suporte aos campos de força Amber, CHARMM, MM2/MM3, OPLS, MMFF94, AMOEBA, AMOEBA+ e HIPPO. É distribuído como Fortran 95 transportável com OpenMP, com binários pré-compilados, uma versão Tinker-GPU em C++/OpenACC/CUDA e a interface gráfica Tinker Studio.",
+    "resumo_en": "The Ponder Lab website (Washington University in St. Louis) presents Tinker as a complete and general package for molecular mechanics and dynamics, with emphasis on biopolymers and support for the Amber, CHARMM, MM2/MM3, OPLS, MMFF94, AMOEBA, AMOEBA+ and HIPPO force fields. It is distributed as portable Fortran 95 with OpenMP, with pre-compiled binaries, a Tinker-GPU version in C++/OpenACC/CUDA and the Tinker Studio graphical interface.",
     "recursos": [
       "Campos polarizáveis AMOEBA, AMOEBA+ e HIPPO",
       "Eletrostática de multipolos e GB/SA",
@@ -1425,12 +1951,20 @@
       "Paralelização OpenMP e versão Tinker-GPU",
       "Conjuntos de parâmetros e guia do usuário publicados"
     ],
+    "recursos_en": [
+      "AMOEBA, AMOEBA+ and HIPPO polarizable force fields",
+      "Multipole electrostatics and GB/SA",
+      "TNCG optimization and RESPA dynamics with PME",
+      "OpenMP parallelization and Tinker-GPU version",
+      "Published parameter sets and user guide"
+    ],
     "plataformas": [
       "Linux",
       "macOS",
       "Windows"
     ],
     "licenca": "Gratuito para grupos acadêmicos de pesquisa, laboratórios governamentais e organizações sem fins lucrativos; uso comercial exige licença",
+    "licenca_en": "Free for academic research groups, government laboratories and non-profit organizations; commercial use requires a license",
     "publicacao": null,
     "doi_url": null,
     "url_oficial_corrigida": null,
@@ -1446,6 +1980,7 @@
   },
   "52": {
     "resumo": "O MDAnalysis expõe as coordenadas atômicas como arrays NumPy, oferece uma linguagem de seleção de átomos e transformações de trajetória como o ajuste a uma estrutura de referência, e lê saídas de GROMACS, AMBER, NAMD, CHARMM, LAMMPS, HOOMD e DL_POLY. O projeto, com patrocínio fiscal da NumFOCUS, mantém o ecossistema de extensões MDAKits.",
+    "resumo_en": "MDAnalysis exposes the atomic coordinates as NumPy arrays, offers an atom selection language and trajectory transformations such as fitting to a reference structure, and reads output from GROMACS, AMBER, NAMD, CHARMM, LAMMPS, HOOMD and DL_POLY. The project, with fiscal sponsorship from NumFOCUS, maintains the MDAKits extension ecosystem.",
     "recursos": [
       "Leitura e escrita de múltiplos formatos de trajetória",
       "Coordenadas como arrays NumPy",
@@ -1453,8 +1988,16 @@
       "Transformações e ajuste a referência",
       "Extensões via MDAKits"
     ],
+    "recursos_en": [
+      "Reading and writing of multiple trajectory formats",
+      "Coordinates as NumPy arrays",
+      "Atom selection language",
+      "Transformations and fitting to a reference",
+      "Extensions via MDAKits"
+    ],
     "plataformas": [],
     "licenca": "GNU LGPL v3 ou posterior (alguns componentes LGPL v2.1+)",
+    "licenca_en": "GNU LGPL v3 or later (some components LGPL v2.1+)",
     "publicacao": "N. Michaud-Agrawal, E. J. Denning, T. B. Woolf, O. Beckstein, J. Comput. Chem. 32, 2319-2327 (2011).",
     "doi_url": "https://doi.org/10.1002/jcc.21787",
     "url_oficial_corrigida": null,
@@ -1470,6 +2013,7 @@
   },
   "53": {
     "resumo": "O MDTraj permite ler, escrever e analisar trajetórias de MD com poucas linhas de Python, suportando formatos como pdb, xtc, trr, dcd, netcdf, mdcrd, prmtop e gsd. Inclui RMSD acelerado (cerca de 4x o QCP original), análises de ligações, ângulos, diedros, ligações de hidrogênio, estrutura secundária e observáveis de RMN, e o conversor de linha de comando mdconvert.",
+    "resumo_en": "MDTraj allows reading, writing and analyzing MD trajectories with a few lines of Python, supporting formats such as pdb, xtc, trr, dcd, netcdf, mdcrd, prmtop and gsd. It includes accelerated RMSD (about 4x the original QCP), analyses of bonds, angles, dihedrals, hydrogen bonds, secondary structure and NMR observables, and the mdconvert command-line converter.",
     "recursos": [
       "Suporte amplo a formatos de trajetória",
       "RMSD acelerado",
@@ -1477,8 +2021,16 @@
       "Detectores de ligação de hidrogênio e estrutura secundária",
       "Comando mdconvert"
     ],
+    "recursos_en": [
+      "Broad support for trajectory formats",
+      "Accelerated RMSD",
+      "Bonds, angles and dihedrals",
+      "Hydrogen bond and secondary structure detectors",
+      "mdconvert command"
+    ],
     "plataformas": [],
     "licenca": "GNU LGPL v2.1 ou posterior",
+    "licenca_en": "GNU LGPL v2.1 or later",
     "publicacao": "R. T. McGibbon et al., Biophys. J. 109, 1528-1532 (2015).",
     "doi_url": "https://doi.org/10.1016/j.bpj.2015.08.015",
     "url_oficial_corrigida": null,
@@ -1494,6 +2046,7 @@
   },
   "54": {
     "resumo": "Desenvolvido no grupo M3G da Unicamp, o Packmol cria o ponto de partida de simulações de dinâmica molecular ao empacotar moléculas em regiões definidas do espaço, garantindo que interações repulsivas de curto alcance não quebrem a simulação. Aceita entradas PDB, TINKER e XYZ e permite montar sistemas ordenados, como camadas lamelares, esféricas ou tubulares de lipídios. Instala-se por pip, conda, fpm ou compilação.",
+    "resumo_en": "Developed in the M3G group at Unicamp, Packmol creates the starting point of molecular dynamics simulations by packing molecules into defined regions of space, ensuring that short-range repulsive interactions do not break the simulation. It accepts PDB, TINKER and XYZ inputs and allows building ordered systems, such as lamellar, spherical or tubular layers of lipids. It is installed via pip, conda, fpm or compilation.",
     "recursos": [
       "Restrições espaciais por molécula ou átomo",
       "Eliminação de sobreposições repulsivas",
@@ -1501,8 +2054,16 @@
       "Entradas PDB, TINKER e XYZ",
       "Instalação via pip, conda, fpm ou código-fonte"
     ],
+    "recursos_en": [
+      "Spatial constraints per molecule or atom",
+      "Removal of repulsive overlaps",
+      "Building of lamellae, spheres and tubes",
+      "PDB, TINKER and XYZ inputs",
+      "Installation via pip, conda, fpm or source code"
+    ],
     "plataformas": [],
     "licenca": "MIT",
+    "licenca_en": "MIT",
     "publicacao": "L. Martinez, R. Andrade, E. G. Birgin, J. M. Martinez, J. Comput. Chem. 30, 2157-2164 (2009).",
     "doi_url": "https://doi.org/10.1002/jcc.21224",
     "url_oficial_corrigida": null,
@@ -1518,6 +2079,7 @@
   },
   "55": {
     "resumo": "O ACPYPE usa o Antechamber para gerar topologias de compostos químicos: em um comando executa antechamber, parmchk2 e tleap e converte a saída para CNS/XPLOR, GROMACS, CHARMM e AMBER. Também converte prmtop/inpcrd para GROMACS sem AmberTools (amb2gmx) e oferece métodos de carga bcc, abcg2, gas e user.",
+    "resumo_en": "ACPYPE uses Antechamber to generate topologies of chemical compounds: in a single command it runs antechamber, parmchk2 and tleap and converts the output to CNS/XPLOR, GROMACS, CHARMM and AMBER. It also converts prmtop/inpcrd to GROMACS without AmberTools (amb2gmx) and offers the bcc, abcg2, gas and user charge methods.",
     "recursos": [
       "Fluxo único com antechamber, parmchk2 e tleap",
       "Saídas GROMACS, CNS/XPLOR, CHARMM e AMBER",
@@ -1525,11 +2087,19 @@
       "Métodos de carga bcc, abcg2, gas e user",
       "Instalação via conda-forge, pip e Docker"
     ],
+    "recursos_en": [
+      "Single flow with antechamber, parmchk2 and tleap",
+      "GROMACS, CNS/XPLOR, CHARMM and AMBER outputs",
+      "amb2gmx without AmberTools",
+      "bcc, abcg2, gas and user charge methods",
+      "Installation via conda-forge, pip and Docker"
+    ],
     "plataformas": [
       "Linux",
       "macOS"
     ],
     "licenca": "GNU GPL v3",
+    "licenca_en": "GNU GPL v3",
     "publicacao": "A. W. Sousa da Silva, W. F. Vranken, BMC Res. Notes 5, 367 (2012).",
     "doi_url": "https://doi.org/10.1186/1756-0500-5-367",
     "url_oficial_corrigida": null,
@@ -1545,6 +2115,7 @@
   },
   "56": {
     "resumo": "O Bonvin Lab (Universidade de Utrecht) apresenta o HADDOCK3 como uma reinvenção modular do HADDOCK usado há mais de vinte anos para modelagem integrativa de complexos biomoleculares, que explora as ambiguous interaction restraints (AIRs) para guiar o docking. Os fluxos são configurados em arquivos TOML e a instalação é por pip, Docker ou SBGrid; o servidor web HADDOCK 2.4 continua disponível para produção.",
+    "resumo_en": "The Bonvin Lab (Utrecht University) presents HADDOCK3 as a modular reinvention of the HADDOCK used for more than twenty years for integrative modeling of biomolecular complexes, which explores the ambiguous interaction restraints (AIRs) to guide docking. The flows are configured in TOML files and installation is by pip, Docker or SBGrid; the HADDOCK 2.4 web server remains available for production.",
     "recursos": [
       "Restrições ambíguas de interação (AIRs)",
       "Workflows modulares em TOML",
@@ -1553,8 +2124,17 @@
       "Manual do usuário com cenários de docking",
       "Servidor web HADDOCK 2.4 para produção"
     ],
+    "recursos_en": [
+      "Ambiguous interaction restraints (AIRs)",
+      "Modular workflows in TOML",
+      "Protein-protein, protein-peptide and protein-nucleic acid docking",
+      "Integration of experimental data and predictions",
+      "User manual with docking scenarios",
+      "HADDOCK 2.4 web server for production"
+    ],
     "plataformas": [],
     "licenca": "Apache-2.0",
+    "licenca_en": "Apache-2.0",
     "publicacao": "Giulini, M.; Reys, K. J.-P.; Teixeira, J. M. F. et al. HADDOCK3: A Modular and Versatile Platform for Integrative Modeling of Biomolecular Complexes. Journal of Chemical Information and Modeling, 2025, v. 65, p. 7315-7324.",
     "doi_url": "https://doi.org/10.1021/acs.jcim.5c00969",
     "url_oficial_corrigida": null,
@@ -1570,6 +2150,7 @@
   },
   "57": {
     "resumo": "O GOLD usa um algoritmo genético para posicionar ligandos flexíveis nos sítios de ligação de proteínas e pontua as poses com quatro funções (ChemPLP, ChemScore, GoldScore e ASP). Suporta docking covalente e de ensemble, flexibilidade de cadeias laterais e restrições configuráveis, sendo distribuído pela CCDC dentro das licenças do CSD.",
+    "resumo_en": "GOLD uses a genetic algorithm to place flexible ligands in the binding sites of proteins and scores the poses with four functions (ChemPLP, ChemScore, GoldScore and ASP). It supports covalent and ensemble docking, side-chain flexibility and configurable restraints, and is distributed by CCDC within the CSD licenses.",
     "recursos": [
       "Funções ChemPLP, ChemScore, GoldScore e ASP",
       "Docking covalente",
@@ -1578,8 +2159,17 @@
       "Triagem virtual em ambiente HPC",
       "API Python e componente KNIME"
     ],
+    "recursos_en": [
+      "ChemPLP, ChemScore, GoldScore and ASP functions",
+      "Covalent docking",
+      "Ensemble docking",
+      "Side-chain flexibility",
+      "Virtual screening in an HPC environment",
+      "Python API and KNIME component"
+    ],
     "plataformas": [],
     "licenca": "Comercial, incluído nas licenças CSD-Discovery e CSD-Enterprise; licenças acadêmicas pagas com desconto",
+    "licenca_en": "Commercial, included in the CSD-Discovery and CSD-Enterprise licenses; paid academic licenses at a discount",
     "publicacao": "Verdonk, M. L.; Cole, J. C.; Hartshorn, M. J. et al. Improved protein-ligand docking using GOLD. Proteins: Structure, Function, and Bioinformatics, 2003, v. 52, p. 609-623.",
     "doi_url": "https://doi.org/10.1002/prot.10465",
     "url_oficial_corrigida": null,
@@ -1595,6 +2185,7 @@
   },
   "58": {
     "resumo": "O rDock é um programa de docking escrito em C++ para docking de moléculas pequenas contra proteínas e ácidos nucleicos, otimizado para triagem virtual de alto rendimento e predição de modos de ligação. O pacote ocupa menos de 50 MB, inclui preparação e pós-processamento, roda em qualquer Linux e escala a clusters com número arbitrário de CPUs.",
+    "resumo_en": "rDock is a docking program written in C++ for docking small molecules against proteins and nucleic acids, optimized for high-throughput virtual screening and binding mode prediction. The package takes up less than 50 MB, includes preparation and post-processing, runs on any Linux and scales to clusters with an arbitrary number of CPUs.",
     "recursos": [
       "Docking de proteínas e ácidos nucleicos",
       "Otimização para HTVS",
@@ -1602,10 +2193,18 @@
       "Execução em cluster com escalonamento linear",
       "Scripts em Perl e Python"
     ],
+    "recursos_en": [
+      "Protein and nucleic acid docking",
+      "Optimized for HTVS",
+      "Preparation and post-processing included",
+      "Cluster execution with linear scaling",
+      "Perl and Python scripts"
+    ],
     "plataformas": [
       "Linux"
     ],
     "licenca": "GNU LGPL v3",
+    "licenca_en": "GNU LGPL v3",
     "publicacao": null,
     "doi_url": null,
     "url_oficial_corrigida": null,
@@ -1621,6 +2220,7 @@
   },
   "59": {
     "resumo": "O AutoDock-GPU é a implementação em GPU do motor de docking AutoDock4, mantendo o formato de entrada, as grades de potencial pré-computadas (.map.grd) e a função de pontuação da versão original. Combina o algoritmo de busca LGA com busca local acelerada em GPU e roda tanto em placas NVIDIA (CUDA) quanto em AMD (HIP/ROCm), sendo usado sobretudo em triagem virtual de grandes bibliotecas, em que o throughput por nó é o fator decisivo. O código é desenvolvido no Scripps Research e no grupo de Bioinformática Estrutural da USP, com releases publicados no GitHub.",
+    "resumo_en": "AutoDock-GPU is the GPU implementation of the AutoDock4 docking engine, keeping the input format, the pre-computed potential grids (.map.grd) and the scoring function of the original version. It combines the LGA search algorithm with GPU-accelerated local search and runs on both NVIDIA cards (CUDA) and AMD (HIP/ROCm), being used mainly in virtual screening of large libraries, where throughput per node is the decisive factor. The code is developed at Scripps Research and in the Structural Bioinformatics group at USP, with releases published on GitHub.",
     "recursos": [
       "Docking AutoDock4 acelerado em GPU",
       "Busca local por gradiente (L-GAPA e AD4-SO)",
@@ -1628,11 +2228,19 @@
       "Modo de triagem em lote para grandes bibliotecas",
       "Compatível com grades de potencial .map.grd"
     ],
+    "recursos_en": [
+      "GPU-accelerated AutoDock4 docking",
+      "Gradient local search (L-GAPA and AD4-SO)",
+      "Support for CUDA and for HIP/ROCm",
+      "Batch screening mode for large libraries",
+      "Compatible with .map.grd potential grids"
+    ],
     "plataformas": [
       "Linux",
       "macOS"
     ],
     "licenca": "GPL-2.0",
+    "licenca_en": "GPL-2.0",
     "publicacao": null,
     "doi_url": "https://doi.org/10.1021/acs.jctc.0c01006",
     "url_oficial_corrigida": null,
@@ -1648,6 +2256,7 @@
   },
   "60": {
     "resumo": "O Smina deriva do AutoDock Vina e reutiliza sua interface de linha de comando e seu algoritmo de busca, ampliando a função de pontuação: aceita termos de energia de força de campo (Amber e CHARMM), trata hidrogênios de forma mais explícita, permite receptor flexível e pode apenas pontuar poses já geradas. É distribuído no SourceForge como binários pré-compilados e código-fonte, e aparece com frequência em fluxos de triagem que usam o Vina com filtros adicionais.",
+    "resumo_en": "Smina derives from AutoDock Vina and reuses its command-line interface and its search algorithm, expanding the scoring function: it accepts force field energy terms (Amber and CHARMM), treats hydrogens in a more explicit way, allows a flexible receptor and can only score poses already generated. It is distributed on SourceForge as pre-compiled binaries and source code, and appears frequently in screening flows that use Vina with additional filters.",
     "recursos": [
       "Interface compatível com o AutoDock Vina",
       "Função de pontuação estendida",
@@ -1655,8 +2264,16 @@
       "Modo somente de pontuação (--score)",
       "Receptor flexível"
     ],
+    "recursos_en": [
+      "Interface compatible with AutoDock Vina",
+      "Extended scoring function",
+      "Amber and CHARMM force field energies",
+      "Scoring-only mode (--score)",
+      "Flexible receptor"
+    ],
     "plataformas": [],
     "licenca": "GPLv2",
+    "licenca_en": "GPLv2",
     "publicacao": null,
     "doi_url": null,
     "url_oficial_corrigida": null,
@@ -1672,6 +2289,7 @@
   },
   "61": {
     "resumo": "O GNINA substitui ou complementa a pontuação clássica do docking por redes neurais convolucionais 3D treinadas em dados de complexos proteína-ligante, mantendo uma interface de linha de comando no estilo do Vina. Além da pontuação, oferece minimização com força de campo, busca conformacional e, nas versões mais recentes, geração de poses por modelos de difusão. O uso de GPU requer CUDA; a distribuição é feita por binários e por pacotes Conda.",
+    "resumo_en": "GNINA replaces or complements the classical scoring of docking with 3D convolutional neural networks trained on data from protein-ligand complexes, keeping a command-line interface in the style of Vina. Beyond scoring, it offers minimization with a force field, conformational search and, in the most recent versions, pose generation by diffusion models. Use of GPU requires CUDA; distribution is done through binaries and Conda packages.",
     "recursos": [
       "Pontuação por CNN 3D treinada em dados experimentais",
       "Busca e minimização compatíveis com o AutoDock Vina",
@@ -1679,8 +2297,16 @@
       "Geração de poses com modelo de difusão",
       "Saída em SDF/PDB com análise de interações"
     ],
+    "recursos_en": [
+      "Scoring by a 3D CNN trained on experimental data",
+      "Search and minimization compatible with AutoDock Vina",
+      "GPU acceleration via CUDA",
+      "Pose generation with a diffusion model",
+      "Output in SDF/PDB with interaction analysis"
+    ],
     "plataformas": [],
     "licenca": "Apache-2.0 (código) e GPL-2.0 (componentes derivados do AutoDock)",
+    "licenca_en": "Apache-2.0 (code) and GPL-2.0 (components derived from AutoDock)",
     "publicacao": null,
     "doi_url": "https://doi.org/10.1186/s13321-025-00973-x",
     "url_oficial_corrigida": null,
@@ -1696,6 +2322,7 @@
   },
   "62": {
     "resumo": "O AlphaFold venceu o desafio CASP14 ao predizer estruturas proteicas com acurácia próxima à experimental, combinando alinhamentos múltiplos de sequência e templates com blocos de transformer (Evoformer) e reciclagem iterativa. O repositório oficial mantém os pipelines do AlphaFold 2 e do AlphaFold 3, que estende a predição a complexos, ligantes, íons e modificações; o AlphaFold DB distribui estruturas preditas para dezenas de milhões de sequências e o OpenFold é uma reimplementação aberta orientada a treinamento. A instalação local é feita em Linux com GPU NVIDIA.",
+    "resumo_en": "AlphaFold won the CASP14 challenge by predicting protein structures with accuracy close to experimental, combining multiple sequence alignments and templates with transformer blocks (Evoformer) and iterative recycling. The official repository maintains the AlphaFold 2 pipelines and the AlphaFold 3 pipelines, which extend prediction to complexes, ligands, ions and modifications; AlphaFold DB distributes predicted structures for tens of millions of sequences and OpenFold is an open reimplementation oriented to training. Local installation is done on Linux with an NVIDIA GPU.",
     "recursos": [
       "Predição de estrutura a partir da sequência",
       "AlphaFold 2 com MSA e templates",
@@ -1703,10 +2330,18 @@
       "Milhões de estruturas pré-computadas no AlphaFold DB",
       "Reimplementação aberta OpenFold"
     ],
+    "recursos_en": [
+      "Structure prediction from the sequence",
+      "AlphaFold 2 with MSA and templates",
+      "AlphaFold 3 for complexes, ligands and ions",
+      "Millions of pre-computed structures in AlphaFold DB",
+      "OpenFold open reimplementation"
+    ],
     "plataformas": [
       "Linux"
     ],
     "licenca": "Código sob Apache-2.0; parâmetros do AlphaFold 2 sob CC BY 4.0; AlphaFold 3 sob termos próprios da Google DeepMind; servidor web apenas para uso não comercial",
+    "licenca_en": "Code under Apache-2.0; AlphaFold 2 parameters under CC BY 4.0; AlphaFold 3 under its own Google DeepMind terms; web server for non-commercial use only",
     "publicacao": "Jumper, J. et al. Highly accurate protein structure prediction with AlphaFold. Nature, 2021, v. 596, p. 583-589.",
     "doi_url": "https://doi.org/10.1038/s41586-021-03819-2",
     "url_oficial_corrigida": null,
@@ -1722,6 +2357,7 @@
   },
   "63": {
     "resumo": "O MODELLER constrói modelos tridimensionais de proteínas e complexos a partir do alinhamento da sequência-alvo com moldes de estrutura conhecida, otimizando uma função objetivo de satisfação de restrições espaciais derivadas das estruturas homólogas e de potenciais estatísticos. Também atende a refinamento contra dados experimentais, modelagem de loops, montagem de complexos e modelos com simetria, e vem com biblioteca em Python para roteiros de modelagem em lote e avaliação por DOPE. É padrão em laboratórios que precisam modelar alvos sem estrutura resolvida.",
+    "resumo_en": "MODELLER builds three-dimensional models of proteins and complexes from the alignment of the target sequence with templates of known structure, optimizing an objective function of satisfaction of spatial restraints derived from the homologous structures and of statistical potentials. It also serves refinement against experimental data, loop modeling, assembly of complexes and models with symmetry, and comes with a Python library for batch modeling scripts and assessment by DOPE. It is standard in laboratories that need to model targets without a solved structure.",
     "recursos": [
       "Modelagem por homologia a partir de alinhamento sequência-estrutura",
       "Otimização por restrições espaciais",
@@ -1730,8 +2366,17 @@
       "Construção de complexos e modelos simétricos",
       "Interface em Python para automação"
     ],
+    "recursos_en": [
+      "Homology modeling from sequence-structure alignment",
+      "Optimization by spatial restraints",
+      "Statistical potentials for assessment (DOPE)",
+      "Loop modeling and local refinement",
+      "Construction of complexes and symmetric models",
+      "Python interface for automation"
+    ],
     "plataformas": [],
     "licenca": "Gratuito para uso acadêmico; uso comercial mediante licença",
+    "licenca_en": "Free for academic use; commercial use under a license",
     "publicacao": "Webb, B.; Sali, A. Protein Structure Modeling Using MODELLER. Current Protocols in Bioinformatics, 2016, v. 54, p. 5.6.1-5.6.37.",
     "doi_url": null,
     "url_oficial_corrigida": null,
@@ -1747,6 +2392,7 @@
   },
   "64": {
     "resumo": "O SWISS-MODEL é um servidor de modelagem comparativa de proteínas: o usuário fornece a sequência-alvo, o sistema busca moldes estruturais em bases anotadas e no SWISS-MODEL Repository, gera o alinhamento e devolve o modelo com estimativas de qualidade por região. A interface interativa permite editar o alinhamento antes do cálculo, e a workspace atende tarefas em lote. É a alternativa mais usada quando se quer um modelo razoável sem instalar software local.",
+    "resumo_en": "SWISS-MODEL is a comparative protein modeling server: the user provides the target sequence, the system searches for structural templates in annotated databases and in the SWISS-MODEL Repository, generates the alignment and returns the model with quality estimates per region. The interactive interface allows editing the alignment before the calculation, and the workspace serves batch tasks. It is the most used alternative when one wants a reasonable model without installing local software.",
     "recursos": [
       "Modelagem por homologia pelo navegador",
       "Busca automática de moldes estruturais",
@@ -1754,10 +2400,18 @@
       "Estimativas de qualidade do modelo",
       "SWISS-MODEL Repository com modelos publicados"
     ],
+    "recursos_en": [
+      "Homology modeling in the browser",
+      "Automatic search of structural templates",
+      "Editable interactive alignment",
+      "Model quality estimates",
+      "SWISS-MODEL Repository with published models"
+    ],
     "plataformas": [
       "Web"
     ],
     "licenca": "Gratuito (servidor mantido pelo SIB Swiss Institute of Bioinformatics)",
+    "licenca_en": "Free (server maintained by SIB Swiss Institute of Bioinformatics)",
     "publicacao": "Waterhouse, A. et al. SWISS-MODEL: homology modelling of protein structures and complexes. Nucleic Acids Research, 2018, v. 46, p. W296-W303.",
     "doi_url": "https://doi.org/10.1093/nar/gky427",
     "url_oficial_corrigida": null,
@@ -1773,6 +2427,7 @@
   },
   "65": {
     "resumo": "O ESMFold prediz a estrutura tridimensional diretamente da sequência, usando as representações do modelo de linguagem ESM-2 em lugar de alinhamentos múltiplos, o que torna a inferência muito mais rápida que os métodos dependentes de busca em bancos de sequências. O repositório da Meta reúne ESM-2, ESM-1b, ESMFold, o ESM Atlas (representações e estruturas de sequências de metagenomas) e o pacote esm. Convém registrar que esse repositório foi arquivado, de modo que manutenção e derivações recentes ficam com a comunidade.",
+    "resumo_en": "ESMFold predicts the three-dimensional structure directly from the sequence, using the representations of the ESM-2 language model instead of multiple alignments, which makes inference much faster than methods that rely on searching sequence databases. The Meta repository brings together ESM-2, ESM-1b, ESMFold, the ESM Atlas (representations and structures of metagenome sequences) and the esm package. It is worth noting that this repository has been archived, so recent maintenance and forks are left to the community.",
     "recursos": [
       "Predição de estrutura apenas com a sequência",
       "Modelos de linguagem ESM-2 e ESM-1b",
@@ -1780,8 +2435,16 @@
       "Inferência acelerada em GPU",
       "Biblioteca Python com pesos abertos"
     ],
+    "recursos_en": [
+      "Structure prediction from the sequence alone",
+      "ESM-2 and ESM-1b language models",
+      "ESM Atlas with structures of metagenome sequences",
+      "GPU-accelerated inference",
+      "Python library with open weights"
+    ],
     "plataformas": [],
     "licenca": "MIT (código e pesos abertos)",
+    "licenca_en": "MIT (open code and weights)",
     "publicacao": "Lin, Z.; Akin, R.; Rao, R. et al. Evolutionary-scale prediction of atomic-level protein structure with a language model. Science, 2023, v. 379, p. 1123-1130.",
     "doi_url": "https://doi.org/10.1126/science.ade2574",
     "url_oficial_corrigida": null,
@@ -1797,6 +2460,7 @@
   },
   "66": {
     "resumo": "O FreeSASA calcula áreas acessíveis a solvente de estruturas biomoleculares com implementações eficientes dos métodos clássicos, por pontos de sonda e por grade. É distribuído como biblioteca C, utilitário de linha de comando e módulo Python, lendo arquivos PDB e trajetórias de dinâmica molecular para produzir séries temporais de SASA, área de interface e exposição por resíduo. Por ser leve e com poucas dependências, aparece com frequência em roteiros de análise de simulações.",
+    "resumo_en": "FreeSASA calculates the solvent-accessible areas of biomolecular structures with efficient implementations of the classic methods, by probe points and by grid. It is distributed as a C library, a command-line utility and a Python module, reading PDB files and molecular dynamics trajectories to produce time series of SASA, interface area and exposure per residue. Because it is lightweight and has few dependencies, it often appears in simulation analysis scripts.",
     "recursos": [
       "Métodos Lee-Richards e Shrake-Rupley",
       "Cálculo por grade e por pontos de sonda",
@@ -1804,12 +2468,20 @@
       "Séries temporais a partir de trajetórias",
       "SASA por resíduo, grupo e cadeia"
     ],
+    "recursos_en": [
+      "Lee-Richards and Shrake-Rupley methods",
+      "Calculation by grid and by probe points",
+      "Use as a command line and as a Python module",
+      "Time series from trajectories",
+      "SASA per residue, group and chain"
+    ],
     "plataformas": [
       "Linux",
       "macOS",
       "Windows"
     ],
     "licenca": "MIT",
+    "licenca_en": "MIT",
     "publicacao": "Mitternacht, S. FreeSASA: An open source C library for solvent accessible surface area calculations. F1000Research, 2016, v. 5, p. 189.",
     "doi_url": "https://doi.org/10.12688/f1000research.7931.1",
     "url_oficial_corrigida": null,
@@ -1825,6 +2497,7 @@
   },
   "67": {
     "resumo": "O PLIP analisa complexos proteína-ligante e reconhece automaticamente pontes de hidrogênio polares e carregadas, interações hidrofóbicas, empilhamento aromático, interações de cátion-π e ânion-π, pontes salinas, contatos mediados por água, interações com metais e ligações covalentes. Está disponível como servidor web, pacote Python instalável por pip e ferramenta de linha de comando, com saída em texto, JSON e figura interativa, o que o tornou um passo comum para descrever e validar resultados de docking.",
+    "resumo_en": "PLIP analyzes protein-ligand complexes and automatically recognizes polar and charged hydrogen bonds, hydrophobic interactions, aromatic stacking, cation-pi and anion-pi interactions, salt bridges, water-mediated contacts, interactions with metals and covalent bonds. It is available as a web server, a pip-installable Python package and a command-line tool, with output as text, JSON and an interactive figure, which has made it a common step to describe and validate docking results.",
     "recursos": [
       "Detecção de pontes de hidrogênio e interações hidrofóbicas",
       "Empilhamento aromático e cátion-π/ânion-π",
@@ -1832,8 +2505,16 @@
       "Servidor web, pacote Python e linha de comando",
       "Saída estruturada para análise em lote"
     ],
+    "recursos_en": [
+      "Detection of hydrogen bonds and hydrophobic interactions",
+      "Aromatic stacking and cation-pi/anion-pi",
+      "Salt bridges, bridging water and metal contacts",
+      "Web server, Python package and command line",
+      "Structured output for batch analysis"
+    ],
     "plataformas": [],
     "licenca": "GPL-2.0",
+    "licenca_en": "GPL-2.0",
     "publicacao": null,
     "doi_url": "https://doi.org/10.1093/nar/gkab294",
     "url_oficial_corrigida": null,
@@ -1849,6 +2530,7 @@
   },
   "68": {
     "resumo": "O Biopython é o conjunto de bibliotecas Python consolidado para biologia molecular computacional, com módulos para leitura e manipulação de sequências, alinhamento, filogenia, entrada e saída dos formatos biológicos mais usados (FASTA, GenBank, PDB, mmCIF) e acesso a bancos como UniProt, NCBI e PDB. Em química e biofísica estrutural é a base de muitos scripts que preparam sistemas para dinâmica molecular ou extraem geometrias de arquivos de depósito, e é mantido por uma comunidade aberta com liberações frequentes.",
+    "resumo_en": "Biopython is the established set of Python libraries for computational molecular biology, with modules for reading and manipulating sequences, alignment, phylogenetics, input and output of the most used biological formats (FASTA, GenBank, PDB, mmCIF) and access to databases such as UniProt, NCBI and PDB. In structural chemistry and biophysics it is the basis of many scripts that prepare systems for molecular dynamics or extract geometries from deposition files, and it is maintained by an open community with frequent releases.",
     "recursos": [
       "Objetos de sequência e alinhamento",
       "Parser de PDB, mmCIF, FASTA e GenBank",
@@ -1856,12 +2538,20 @@
       "Acesso a UniProt, NCBI e outros bancos",
       "Ferramentas de estrutura para preparação de sistemas"
     ],
+    "recursos_en": [
+      "Sequence and alignment objects",
+      "Parser for PDB, mmCIF, FASTA and GenBank",
+      "Phylogenetics and trees",
+      "Access to UniProt, NCBI and other databases",
+      "Structure tools for system preparation"
+    ],
     "plataformas": [
       "Linux",
       "macOS",
       "Windows"
     ],
     "licenca": "Biopython License Agreement (livre, compatível com BSD-3 para parte dos módulos)",
+    "licenca_en": "Biopython License Agreement (free, compatible with BSD-3 for some of the modules)",
     "publicacao": "Cock, P. J. et al. Biopython: freely available Python tools for computational molecular biology and bioinformatics. Bioinformatics, 2009, v. 25, p. 1422-1423.",
     "doi_url": "https://doi.org/10.1093/bioinformatics/btp163",
     "url_oficial_corrigida": null,
@@ -1877,6 +2567,7 @@
   },
   "69": {
     "resumo": "O Ketcher é um editor de moléculas open source que roda no navegador, distribuído como aplicação standalone e como componentes para React e Angular. Além do desenho 2D com símbolos, cargas, radicais, R-grupos e polímeros, oferece visualização 3D, verificação de valência, geração de coordenadas e conversão entre os formatos de intercâmbio mais usados, servindo de interface de entrada para bases e serviços de quimioinformática. É mantido como projeto open source pela EPAM.",
+    "resumo_en": "Ketcher is an open source molecule editor that runs in the browser, distributed as a standalone application and as components for React and Angular. In addition to 2D drawing with symbols, charges, radicals, R-groups and polymers, it offers 3D visualization, valence checking, coordinate generation and conversion between the most used exchange formats, serving as an input interface for cheminformatics databases and services. It is maintained as an open source project by EPAM.",
     "recursos": [
       "Desenho de estruturas 2D no navegador",
       "Componentes React e Angular embutíveis",
@@ -1884,10 +2575,18 @@
       "R-grupos, mer e polímeros",
       "Conversão de formatos de intercâmbio"
     ],
+    "recursos_en": [
+      "2D structure drawing in the browser",
+      "Embeddable React and Angular components",
+      "3D visualization of the drawn structure",
+      "R-groups, mer and polymers",
+      "Conversion of exchange formats"
+    ],
     "plataformas": [
       "Web"
     ],
     "licenca": "Apache-2.0",
+    "licenca_en": "Apache-2.0",
     "publicacao": null,
     "doi_url": null,
     "url_oficial_corrigida": null,
@@ -1903,6 +2602,7 @@
   },
   "70": {
     "resumo": "O DeepChem reúne, em uma API Python única, o pré-processamento de dados químicos e a construção de modelos de aprendizado de máquina: descritores e fingerprints, featurizers baseados em grafo e em estrutura 3D, divisões de conjunto e modelos que vão de random forest e redes fully connected a GCN, MPNN e transformers, com integração a frameworks profundos. É muito usado em QSAR, predição de propriedades e triagem virtual, e traz um acervo de datasets de referência e scripts de exemplo que facilitam o aprendizado.",
+    "resumo_en": "DeepChem brings together, in a single Python API, the preprocessing of chemical data and the building of machine learning models: descriptors and fingerprints, featurizers based on graphs and 3D structure, dataset splits, and models ranging from random forest and fully connected networks to GCN, MPNN and transformers, with integration into deep learning frameworks. It is widely used in QSAR, property prediction and virtual screening, and includes a collection of reference datasets and example scripts that make it easier to learn.",
     "recursos": [
       "Descritores e fingerprints moleculares",
       "Featurizers 2D, 3D e de grafo",
@@ -1910,12 +2610,20 @@
       "Redes de grafo (GCN, MPNN) e transformers",
       "Datasets de referência e scripts de exemplo"
     ],
+    "recursos_en": [
+      "Molecular descriptors and fingerprints",
+      "2D, 3D and graph featurizers",
+      "Linear models, forests and neural networks",
+      "Graph networks (GCN, MPNN) and transformers",
+      "Reference datasets and example scripts"
+    ],
     "plataformas": [
       "Linux",
       "macOS",
       "Windows"
     ],
     "licenca": "MIT",
+    "licenca_en": "MIT",
     "publicacao": "Ramsundar, B.; et al. Deep Learning for the Life Sciences. O'Reilly Media, 2019.",
     "doi_url": null,
     "url_oficial_corrigida": null,
@@ -1931,6 +2639,7 @@
   },
   "71": {
     "resumo": "O CDK é uma biblioteca em Java de código aberto para quimioinformática, que cobre parse e escrita dos formatos moleculares correntes, percepção de aromatividade e tipos de átomo, geração de descritores e fingerprints, busca por subestrutura com SMARTS, desenho e layout de estruturas e cálculo de propriedades. Também fornece utilitários de linha de comando para converter e anotar arquivos, o que o torna opção frequente em aplicações corporativas e fluxos que precisam de uma toolkit madura em Java.",
+    "resumo_en": "CDK is an open source Java library for cheminformatics that covers parsing and writing of the current molecular formats, perception of aromaticity and atom types, generation of descriptors and fingerprints, substructure search with SMARTS, drawing and layout of structures, and calculation of properties. It also provides command-line utilities to convert and annotate files, which makes it a frequent option in enterprise applications and workflows that need a mature toolkit in Java.",
     "recursos": [
       "Leitura e escrita de formatos moleculares",
       "Atribuição de tipos de átomo e aromatividade",
@@ -1939,12 +2648,21 @@
       "Renderização e layout 2D",
       "Utilitários de linha de comando"
     ],
+    "recursos_en": [
+      "Reading and writing of molecular formats",
+      "Assignment of atom types and aromaticity",
+      "Molecular descriptors and fingerprints",
+      "Substructure search with SMARTS",
+      "2D rendering and layout",
+      "Command-line utilities"
+    ],
     "plataformas": [
       "Linux",
       "macOS",
       "Windows"
     ],
     "licenca": "LGPL-2.1-or-later",
+    "licenca_en": "LGPL-2.1-or-later",
     "publicacao": "Willighagen, E. L.; Mayfield, J. W.; Alvarsson, J. et al. The Chemistry Development Kit (CDK) v2.0: atom typing, depiction, molecular formulas, and substructure searching. Journal of Cheminformatics, 2017, v. 9, p. 33.",
     "doi_url": "https://doi.org/10.1186/s13321-017-0220-4",
     "url_oficial_corrigida": null,
@@ -1960,6 +2678,7 @@
   },
   "72": {
     "resumo": "O Jmol é um visualizador molecular multiplataforma escrito em Java, capaz de exibir estruturas de pequenas moléculas e macromoléculas em modos de bola-e-vareta, estilizado, superfície e malha, com script de automação e cálculo de superfícies. O JSmol é o mesmo motor empacotado em JavaScript/HTML5, o que permite embutir visualizações interativas em páginas sem plug-ins. Por isso os dois aparecem com frequência em materiais didáticos, periódicos e repositórios de dados que precisam de um applet de estrutura.",
+    "resumo_en": "Jmol is a cross-platform molecular viewer written in Java, able to display structures of small molecules and macromolecules in ball-and-stick, stylized, surface and mesh modes, with automation scripting and surface calculation. JSmol is the same engine packaged in JavaScript/HTML5, which allows embedding interactive visualizations in pages without plug-ins. For this reason both often appear in teaching materials, journals and data repositories that need a structure applet.",
     "recursos": [
       "Modos de exibição 3D para moléculas e proteínas",
       "Superfícies de van der Waals, solvente e potencial eletrostático",
@@ -1967,12 +2686,20 @@
       "JSmol em HTML5 para embutir na web",
       "Leitura de PDB, CIF, mol e muitos outros formatos"
     ],
+    "recursos_en": [
+      "3D display modes for molecules and proteins",
+      "van der Waals, solvent and electrostatic potential surfaces",
+      "Scripting language for animation and automation",
+      "JSmol in HTML5 to embed on the web",
+      "Reading of PDB, CIF, mol and many other formats"
+    ],
     "plataformas": [
       "Linux",
       "macOS",
       "Windows"
     ],
     "licenca": "LGPL",
+    "licenca_en": "LGPL",
     "publicacao": null,
     "doi_url": null,
     "url_oficial_corrigida": null,
@@ -1988,6 +2715,7 @@
   },
   "73": {
     "resumo": "O 3Dmol.js renderiza moléculas e biomoléculas no navegador com WebGL, sem dependências externas, e expõe uma API JavaScript para montar representações, estilos, superfícies, cores por propriedade, seleções, animação de trajetórias e scripts interativos. É usado em sites de repositórios de dados e em ferramentas de docking para mostrar resultados de forma rápida, e funciona embutido em qualquer página, inclusive em notebooks via widget.",
+    "resumo_en": "3Dmol.js renders molecules and biomolecules in the browser with WebGL, without external dependencies, and exposes a JavaScript API to build representations, styles, surfaces, colors by property, selections, trajectory animation and interactive scripts. It is used on data repository websites and in docking tools to show results quickly, and works embedded in any page, including in notebooks via a widget.",
     "recursos": [
       "Renderização WebGL sem plug-ins",
       "Estilos, cores por cadeia/resíduo e superfícies",
@@ -1995,10 +2723,18 @@
       "API JavaScript com seleções e eventos",
       "Documentação com exemplos embutíveis"
     ],
+    "recursos_en": [
+      "WebGL rendering without plug-ins",
+      "Styles, colors by chain/residue and surfaces",
+      "Support for trajectories and animation",
+      "JavaScript API with selections and events",
+      "Documentation with embeddable examples"
+    ],
     "plataformas": [
       "Web"
     ],
     "licenca": "BSD-3-Clause",
+    "licenca_en": "BSD-3-Clause",
     "publicacao": null,
     "doi_url": null,
     "url_oficial_corrigida": null,
@@ -2014,6 +2750,7 @@
   },
   "74": {
     "resumo": "O NGLview incorpora o visualizador WebGL NGLmol dentro de notebooks Jupyter e do JupyterLab, permitindo rodar trajetórias de dinâmica molecular, inspecionar estruturas e ajustar estilo, representação e cor de forma interativa. É instalável por pip e conda e se integra ao Biopython e a ferramentas de análise de simulação, o que o tornou a escolha comum para ensinar e relatar resultados de dinâmica molecular em cadernos executáveis.",
+    "resumo_en": "NGLview embeds the NGLmol WebGL viewer within Jupyter notebooks and JupyterLab, allowing you to play molecular dynamics trajectories, inspect structures and adjust style, representation and color interactively. It is installable via pip and conda and integrates with Biopython and simulation analysis tools, which has made it the common choice for teaching and reporting molecular dynamics results in executable notebooks.",
     "recursos": [
       "Widget de visualização para Jupyter e JupyterLab",
       "Carregamento de trajetórias de dinâmica molecular",
@@ -2021,12 +2758,20 @@
       "Integração com Biopython e ferramentas de análise",
       "Instalação por pip e conda"
     ],
+    "recursos_en": [
+      "Visualization widget for Jupyter and JupyterLab",
+      "Loading of molecular dynamics trajectories",
+      "Interactive representations, styles and selections",
+      "Integration with Biopython and analysis tools",
+      "Installation via pip and conda"
+    ],
     "plataformas": [
       "Linux",
       "macOS",
       "Windows"
     ],
     "licenca": "MIT",
+    "licenca_en": "MIT",
     "publicacao": null,
     "doi_url": null,
     "url_oficial_corrigida": null,
@@ -2042,6 +2787,7 @@
   },
   "75": {
     "resumo": "O OVITO é voltado à análise e ao render de simulações atomísticas em larga escala, lendo os formatos de trajetória mais usados e oferecendo um conjunto de modificadores de dados — análise de estrutura local, identificação de defeitos, vetor de deslocamento, seleção por propriedade, vínculo covalente e criação de superfícies — combináveis em pipeline executável sobre todos os quadros. A interface gráfica permite animar e renderizar, com motor embutido ou saída para POV-Ray; há também API Python e versão em linha de comando para scripts.",
+    "resumo_en": "OVITO is aimed at the analysis and rendering of large-scale atomistic simulations, reading the most used trajectory formats and offering a set of data modifiers — local structure analysis, defect identification, displacement vector, selection by property, covalent binding and surface creation — that can be combined into a pipeline run over all frames. The graphical interface allows animating and rendering, with a built-in engine or output to POV-Ray; there is also a Python API and a command-line version for scripts.",
     "recursos": [
       "Modificadores de análise e pipeline de dados",
       "Identificação de estrutura local e defeitos",
@@ -2049,12 +2795,20 @@
       "Animação e render de alta qualidade",
       "API Python e versão sem interface gráfica"
     ],
+    "recursos_en": [
+      "Analysis modifiers and data pipeline",
+      "Local structure and defect identification",
+      "Selection and coloring by atomic property",
+      "High-quality animation and rendering",
+      "Python API and version without a graphical interface"
+    ],
     "plataformas": [
       "Linux",
       "macOS",
       "Windows"
     ],
     "licenca": "OVITO Basic gratuito; OVITO Pro comercial (licença por assinatura)",
+    "licenca_en": "OVITO Basic free; OVITO Pro commercial (subscription license)",
     "publicacao": "Stukowski, A. Visualization and analysis of atomistic simulation data with OVITO: the Open Visualization Tool. Modelling and Simulation in Materials Science and Engineering, 2010, v. 18, p. 015012.",
     "doi_url": "https://doi.org/10.1088/0965-0393/18/1/015012",
     "url_oficial_corrigida": null,
@@ -2070,6 +2824,7 @@
   },
   "76": {
     "resumo": "O PubChem agrega compostos e substâncias com suas propriedades calculadas e experimentalmente relatadas, registros de bioensaios (BioAssay) com curadoria, e dados de patentes e literatura. É uma das principais fontes de estruturas para aprendizado de máquina químico e para triagem, e oferece PUG REST e PUG View para recuperação programática de JSON, XML, CSV e SDF. O identificador CID e a estrutura normalizada dele são usados como referência em muitos fluxos de anotação.",
+    "resumo_en": "PubChem aggregates compounds and substances with their calculated and experimentally reported properties, curated bioassay (BioAssay) records, and patent and literature data. It is one of the main sources of structures for chemical machine learning and for screening, and offers PUG REST and PUG View for programmatic retrieval of JSON, XML, CSV and SDF. The CID identifier and its normalized structure are used as a reference in many annotation workflows.",
     "recursos": [
       "Compostos (CID) e substâncias (SID) com propriedades",
       "Registros de bioensaios com dados dose-resposta",
@@ -2077,10 +2832,18 @@
       "Download em massa de arquivos SDF/CSV",
       "Fusão de dados de literatura e patentes"
     ],
+    "recursos_en": [
+      "Compounds (CID) and substances (SID) with properties",
+      "Bioassay records with dose-response data",
+      "PUG REST and PUG View APIs",
+      "Bulk download of SDF/CSV files",
+      "Merging of literature and patent data"
+    ],
     "plataformas": [
       "Web"
     ],
     "licenca": "Conteúdo do domínio público (governo dos EUA); uso sujeito às políticas do NCBI",
+    "licenca_en": "Public domain content (US government); use subject to NCBI policies",
     "publicacao": null,
     "doi_url": "https://doi.org/10.1093/nar/gkae1059",
     "url_oficial_corrigida": null,
@@ -2096,6 +2859,7 @@
   },
   "77": {
     "resumo": "O ChEMBL reúne, com curadoria manual de literatura e repositórios, dados de moléculas bioativas, seus alvos, experimentos e medidas de atividade (potência, seletividade, ADMET e ensaios funcionais). É a base de referência para modelagem QSAR, mineração de relação estrutura-atividade e construção de datasets de aprendizado de máquina, com busca por estrutura, sequência e alvo, API REST, ferramentas web e downloads completos e por liberações versionadas.",
+    "resumo_en": "ChEMBL brings together, with manual curation from the literature and repositories, data on bioactive molecules, their targets, experiments and activity measurements (potency, selectivity, ADMET and functional assays). It is the reference database for QSAR modeling, structure-activity relationship mining and building machine learning datasets, with search by structure, sequence and target, a REST API, web tools, and full downloads by versioned releases.",
     "recursos": [
       "Medidas de atividade curadas ligadas a alvos",
       "Busca por estrutura, similaridade e alvo",
@@ -2103,10 +2867,18 @@
       "Downloads completos em SDF/CSV por versão",
       "Dados de ADMET e ensaios funcionais"
     ],
+    "recursos_en": [
+      "Curated activity measurements linked to targets",
+      "Search by structure, similarity and target",
+      "REST API and web tools",
+      "Full downloads in SDF/CSV by version",
+      "ADMET and functional assay data"
+    ],
     "plataformas": [
       "Web"
     ],
     "licenca": "CC BY-SA 3.0",
+    "licenca_en": "CC BY-SA 3.0",
     "publicacao": null,
     "doi_url": "https://doi.org/10.1093/nar/gkad1004",
     "url_oficial_corrigida": null,
@@ -2122,6 +2894,7 @@
   },
   "78": {
     "resumo": "O ZINC20 organiza centenas de milhões de compostos comercialmente disponíveis, anotando-os por classes química e biológica, filtros de propriedade e blocos de montagem, e os oferece em formatos prontos para docking em 2D e conformeros 3D pré-feitos. A busca é por subestrutura, similaridade, texto e propriedades, com download em lote — o que o torna etapa inicial comum em campanhas de descoberta antes de qualquer cálculo.",
+    "resumo_en": "ZINC20 organizes hundreds of millions of commercially available compounds, annotating them by chemical and biological classes, property filters and building blocks, and offers them in formats ready for 2D docking and pre-built 3D conformers. Search is by substructure, similarity, text and properties, with batch download — which makes it a common initial step in discovery campaigns before any calculation.",
     "recursos": [
       "Bibliotecas de compostos disponíveis para compra",
       "Conformeros 3D preparados para docking",
@@ -2129,10 +2902,18 @@
       "Filtros de propriedade e de reagrupamento",
       "Download em lote por transação de compra"
     ],
+    "recursos_en": [
+      "Libraries of compounds available for purchase",
+      "3D conformers prepared for docking",
+      "Search by substructure and similarity",
+      "Property and regrouping filters",
+      "Batch download per purchase transaction"
+    ],
     "plataformas": [
       "Web"
     ],
     "licenca": "Gratuito para acesso e uso",
+    "licenca_en": "Free to access and use",
     "publicacao": "Irwin, J. J.; Tang, K. G.; Young, J. et al. ZINC20: A Free Ultralarge-Scale Chemical Database for Ligand Discovery. Journal of Chemical Information and Modeling, 2020, v. 60, p. 6065-6073.",
     "doi_url": "https://doi.org/10.1021/acs.jcim.0c00675",
     "url_oficial_corrigida": null,
@@ -2148,6 +2929,7 @@
   },
   "79": {
     "resumo": "O RCSB PDB é o nó americano da wwPDB e a interface mais usada para acessar estruturas biomoleculares determinadas por difração de raios X, RMN e criomicroscopia eletrônica. Além da busca por sequência, estrutura, ligante e entidade, oferece anotação de domínio, ligações, dados de validação, arquivos em mmCIF/PDB, superposição e ferramentas de análise, e serve de fonte para modelagem, docking e dinâmica molecular. O PDB-101 traz material didático para ensino de estrutura.",
+    "resumo_en": "RCSB PDB is the American node of the wwPDB and the most used interface to access biomolecular structures determined by X-ray diffraction, NMR and electron cryomicroscopy. In addition to search by sequence, structure, ligand and entity, it offers domain annotation, bindings, validation data, files in mmCIF/PDB, superposition and analysis tools, and serves as a source for modeling, docking and molecular dynamics. PDB-101 provides teaching materials for structure education.",
     "recursos": [
       "Busca por sequência, estrutura, ligante e metadados",
       "Arquivos em mmCIF, PDB e formatos derivados",
@@ -2155,10 +2937,18 @@
       "Ferramentas de superposição e comparação",
       "PDB-101 com material de ensino"
     ],
+    "recursos_en": [
+      "Search by sequence, structure, ligand and metadata",
+      "Files in mmCIF, PDB and derived formats",
+      "Annotation of sites, bindings and domains",
+      "Superposition and comparison tools",
+      "PDB-101 with teaching material"
+    ],
     "plataformas": [
       "Web"
     ],
     "licenca": "Dados em domínio público/CC0; software sob licenças abertas (MIT/Apache-2.0)",
+    "licenca_en": "Data in the public domain/CC0; software under open licenses (MIT/Apache-2.0)",
     "publicacao": "Berman, H. M.; Westbrook, J.; Feng, Z. et al. The Protein Data Bank. Nucleic Acids Research, 2000, v. 28, p. 235-242.",
     "doi_url": "https://doi.org/10.1093/nar/28.1.235",
     "url_oficial_corrigida": null,
@@ -2174,6 +2964,7 @@
   },
   "80": {
     "resumo": "O Materials Project publica, para dezenas de milhares de compostos inorgânicos, resultados de cálculos de estrutura eletrônica padronizados: estrutura, energia de formação e acima do convex hull, banda e gap, propriedades elásticas, dielétricas, termodinâmicas e de superfície, além de dados de inserção iônica para baterias. O acesso é feito pelo portal web, por downloads e pela API mp-api em Python, integrada ao pymatgen, o que permite filtrar candidatos por propriedade antes de refazer um cálculo.",
+    "resumo_en": "The Materials Project publishes, for tens of thousands of inorganic compounds, results of standardized electronic structure calculations: structure, formation energy and energy above the convex hull, bands and gap, elastic, dielectric, thermodynamic and surface properties, in addition to ion insertion data for batteries. Access is through the web portal, downloads and the mp-api API in Python, integrated with pymatgen, which allows filtering candidates by property before redoing a calculation.",
     "recursos": [
       "Propriedades estruturais e eletrônicas por DFT",
       "Estabilidade termodinâmica e convex hull",
@@ -2181,10 +2972,18 @@
       "API e pacote Python mp-api",
       "Integração com pymatgen para análise"
     ],
+    "recursos_en": [
+      "Structural and electronic properties by DFT",
+      "Thermodynamic stability and convex hull",
+      "Elastic, dielectric and surface properties",
+      "API and mp-api Python package",
+      "Integration with pymatgen for analysis"
+    ],
     "plataformas": [
       "Web"
     ],
     "licenca": "CC BY 4.0 (dados)",
+    "licenca_en": "CC BY 4.0 (data)",
     "publicacao": "Jain, A. et al. Commentary: The Materials Project: A materials genome approach to accelerating materials innovation. APL Materials, 2013, v. 1, p. 011002.",
     "doi_url": "https://doi.org/10.1063/1.4812323",
     "url_oficial_corrigida": null,
@@ -2200,6 +2999,7 @@
   },
   "81": {
     "resumo": "O NOMAD armazena entradas e saídas completas de cálculos de estrutura eletrônica e de dinâmica molecular, com um serviço de parse que extrai metadados padronizados de milhares de arquivos de VASP, Quantum ESPRESSO, CP2K, ORCA, Gaussian e outros. Isso viabiliza busca por material, método, funcional e propriedades em escala, publicação com DOI e reuso conforme os princípios FAIR; a plataforma também oferece notebooks, ferramentas de análise e APIs.",
+    "resumo_en": "NOMAD stores the complete inputs and outputs of electronic structure and molecular dynamics calculations, with a parsing service that extracts standardized metadata from thousands of files from VASP, Quantum ESPRESSO, CP2K, ORCA, Gaussian and others. This makes it possible to search by material, method, functional and properties at scale, publish with a DOI and reuse in line with the FAIR principles; the platform also offers notebooks, analysis tools and APIs.",
     "recursos": [
       "Parse automático de arquivos de saída de muitos códigos",
       "Metadados padronizados e buscáveis",
@@ -2207,10 +3007,18 @@
       "API e ferramentas de análise online",
       "Filtros por método, funcional e material"
     ],
+    "recursos_en": [
+      "Automatic parsing of output files from many codes",
+      "Standardized and searchable metadata",
+      "Publication with a DOI and the author's licenses",
+      "API and online analysis tools",
+      "Filters by method, functional and material"
+    ],
     "plataformas": [
       "Web"
     ],
     "licenca": "Plataforma open source; dados sob a licença escolhida pelo autor",
+    "licenca_en": "Open source platform; data under the license chosen by the author",
     "publicacao": null,
     "doi_url": "https://doi.org/10.21105/joss.05388",
     "url_oficial_corrigida": null,
@@ -2226,6 +3034,7 @@
   },
   "82": {
     "resumo": "A COD reúne estruturas determinadas por difração de raios X ou nêutrons — de moléculas orgânicas a materiais inorgânicos e metal-orgânicos — cujo depósito é feito por autores e periódicos sob dedicação ao domínio público. Cada entrada traz arquivo CIF, parâmetros de rede e referência, e o conjunto completo pode ser baixado para filtragem por subestrutura, comparação de célula ou validação de modelos; é a alternativa aberta à CSD para levantamentos cristalográficos.",
+    "resumo_en": "The COD gathers structures determined by X-ray or neutron diffraction — from organic molecules to inorganic and metal-organic materials — whose deposition is made by authors and journals under dedication to the public domain. Each entry provides a CIF file, lattice parameters and a reference, and the complete set can be downloaded for substructure filtering, cell comparison or model validation; it is the open alternative to the CSD for crystallographic surveys.",
     "recursos": [
       "Arquivos CIF completos e reutilizáveis",
       "Busca por fórmula, célula e subestrutura",
@@ -2233,10 +3042,18 @@
       "Dados derivados de difração de raios X e nêutrons",
       "Licença CC0, sem restrição de reuso"
     ],
+    "recursos_en": [
+      "Complete and reusable CIF files",
+      "Search by formula, cell and substructure",
+      "Download of the entire set",
+      "Data derived from X-ray and neutron diffraction",
+      "CC0 license, with no reuse restriction"
+    ],
     "plataformas": [
       "Web"
     ],
     "licenca": "CC0 (domínio público)",
+    "licenca_en": "CC0 (public domain)",
     "publicacao": "Gražulis, S. et al. Crystallography Open Database (COD): an open-access collection of crystal structures and platform for world-wide collaboration. Nucleic Acids Research, 2012, v. 40, p. D420-D427.",
     "doi_url": "https://doi.org/10.1093/nar/gkr900",
     "url_oficial_corrigida": null,
@@ -2252,6 +3069,7 @@
   },
   "83": {
     "resumo": "A CSD, mantida pelo Cambridge Crystallographic Data Centre, é a coleção de referência de estruturas de moléculas orgânicas e organometálicas determinadas por difração, com curadoria e validação. Além do acesso às entradas, o pacote oferece ferramentas de análise de geometria e de conformação, busca por subestrutura e ligações de hidrogênio, e dados usados como fonte de parâmetros e de validação em modelagem, cristalografia de pós e descoberta de sólidos; o acesso exige licença institucional.",
+    "resumo_en": "The CSD, maintained by the Cambridge Crystallographic Data Centre, is the reference collection of structures of organic and organometallic molecules determined by diffraction, with curation and validation. In addition to access to the entries, the package offers geometry and conformation analysis tools, search by substructure and hydrogen bonds, and data used as a source of parameters and of validation in modeling, powder crystallography and solid discovery; access requires an institutional license.",
     "recursos": [
       "Estruturas curadas de moléculas orgânicas e organometálicas",
       "Busca por subestrutura e por padrão de ligação de hidrogênio",
@@ -2259,10 +3077,18 @@
       "Dados de referência para parametrização e validação",
       "Pacote de software associado à consulta"
     ],
+    "recursos_en": [
+      "Curated structures of organic and organometallic molecules",
+      "Search by substructure and by hydrogen bond pattern",
+      "Conformational and packing analysis",
+      "Reference data for parameterization and validation",
+      "Software package associated with the query"
+    ],
     "plataformas": [
       "Web"
     ],
     "licenca": "Comercial; licenças institucionais e acadêmicas pela CCDC",
+    "licenca_en": "Commercial; institutional and academic licenses through CCDC",
     "publicacao": null,
     "doi_url": null,
     "url_oficial_corrigida": null,
@@ -2278,6 +3104,7 @@
   },
   "84": {
     "resumo": "O BindingDB cataloga constantes de ligação e inibição (Ki, IC50, Kd, eficiência de inibição) para interações proteína-ligante extraídas de literatura e de depósitos diretos de laboratórios, associando alvos, compostos e ensaios. É muito usado para calibrar e validar funções de pontuação de docking, montar séries SAR e definir pontos de corte em triagem virtual, com busca por composto, alvo ou faixa de atividade e download dos dados.",
+    "resumo_en": "BindingDB catalogs binding and inhibition constants (Ki, IC50, Kd, inhibition efficiency) for protein-ligand interactions extracted from the literature and from direct deposits by laboratories, linking targets, compounds and assays. It is widely used to calibrate and validate docking scoring functions, assemble SAR series and set cutoffs in virtual screening, with search by compound, target or activity range and download of the data.",
     "recursos": [
       "Medidas de afinidade Ki, IC50 e Kd anotadas",
       "Busca por composto, alvo e faixa de atividade",
@@ -2285,10 +3112,18 @@
       "Referência para calibração de pontuação de docking",
       "Curadoria a partir de literatura e depósitos"
     ],
+    "recursos_en": [
+      "Annotated Ki, IC50 and Kd affinity measurements",
+      "Search by compound, target and activity range",
+      "Download of subsets in a spreadsheet",
+      "Reference for docking scoring calibration",
+      "Curation from the literature and deposits"
+    ],
     "plataformas": [
       "Web"
     ],
     "licenca": "CC BY 3.0 (registros derivados de outras fontes seguem a licença original, como CC BY-SA do ChEMBL)",
+    "licenca_en": "CC BY 3.0 (records derived from other sources follow the original license, such as the CC BY-SA of ChEMBL)",
     "publicacao": null,
     "doi_url": "https://doi.org/10.1093/nar/gkae1075",
     "url_oficial_corrigida": null,
@@ -2304,6 +3139,7 @@
   },
   "85": {
     "resumo": "O DrugBank combina, em fichas anotadas, informações químicas de fármacos aprovados, experimentais e nutracêuticos com dados farmacológicos: alvos, enzimas, transportadores, interações, doses, vias de administração e propriedades ADME. As estruturas e anotações são usadas em descoberta de fármacos, repositcionamento, mineração de dados biomédicos e construção de conhecimento sobre polifarmacologia; o acesso acadêmico é gratuito e há download e API para assinantes.",
+    "resumo_en": "DrugBank combines, in annotated entries, chemical information on approved, experimental and nutraceutical drugs with pharmacological data: targets, enzymes, transporters, interactions, doses, routes of administration and ADME properties. The structures and annotations are used in drug discovery, repositioning, biomedical data mining and building knowledge about polypharmacology; academic access is free and there are download and an API for subscribers.",
     "recursos": [
       "Fichas de fármacos aprovados e experimentais",
       "Anotação de alvos, enzimas e transportadores",
@@ -2311,10 +3147,18 @@
       "Estruturas químicas e identificadores normalizados",
       "Busca integrada e conteúdo para mineração"
     ],
+    "recursos_en": [
+      "Entries for approved and experimental drugs",
+      "Annotation of targets, enzymes and transporters",
+      "Interaction and pharmacokinetics data",
+      "Chemical structures and normalized identifiers",
+      "Integrated search and content for mining"
+    ],
     "plataformas": [
       "Web"
     ],
     "licenca": "Gratuito para uso acadêmico; licença comercial para redistribuição e uso empresarial",
+    "licenca_en": "Free for academic use; commercial license for redistribution and business use",
     "publicacao": null,
     "doi_url": null,
     "url_oficial_corrigida": null,
@@ -2336,7 +3180,10 @@
       "recursos": "Recursos/métodos citados pelo site oficial",
       "plataformas": "Sistemas operacionais informados pelo site oficial",
       "url_oficial_corrigida": "Substitui o website do catálogo quando o URL antigo estava morto ou errado",
-      "links": "site, download, documentacao, tutorial, suporte, codigo, publicacao (null = sem página oficial verificada)"
+      "links": "site, download, documentacao, tutorial, suporte, codigo, publicacao (null = sem página oficial verificada)",
+      "resumo_en": "Versão em inglês de resumo (usada pelo botão de idioma)",
+      "recursos_en": "Lista em inglês, na mesma ordem e tamanho que recursos",
+      "licenca_en": "Versão em inglês de licenca"
     }
   }
 }

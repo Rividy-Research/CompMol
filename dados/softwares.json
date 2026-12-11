@@ -1,7 +1,7 @@
 {
   "_meta": {
     "descricao": "Dados base do catálogo. Cada entrada gera um card na home e uma página em softwares/.",
-    "campos": "id, name, area, applicability[], price, description, tags[], license, website"
+    "campos": "id, name, area, applicability[], price, description, description_en, tags[], license, website"
   },
   "softwares": [
     {
@@ -14,6 +14,7 @@
       ],
       "price": "paid",
       "description": "Pacote completo de química quântica para cálculos de estrutura eletrônica, amplamente usado em pesquisa acadêmica e industrial.",
+      "description_en": "Complete quantum chemistry package for electronic structure calculations, widely used in academic and industrial research.",
       "tags": [
         "DFT",
         "Hartree-Fock",
@@ -21,6 +22,7 @@
         "Estrutura Eletrônica"
       ],
       "license": "Comercial (Pago)",
+      "license_en": "Commercial (Paid)",
       "website": "https://gaussian.com"
     },
     {
@@ -33,12 +35,14 @@
       ],
       "price": "academic",
       "description": "Programa de química quântica moderno e eficiente, especializado em química computacional de moléculas e materiais.",
+      "description_en": "Modern and efficient quantum chemistry program, specialized in the computational chemistry of molecules and materials.",
       "tags": [
         "DFT",
         "Molecular Properties",
         "Spectroscopy"
       ],
       "license": "Grátis Acadêmico / Pago Comercial",
+      "license_en": "Free for Academics / Paid Commercial",
       "website": "https://www.faccts.de/orca/"
     },
     {
@@ -52,6 +56,7 @@
       ],
       "price": "free",
       "description": "Pacote de química quântica open source com foco em métodos de estrutura eletrônica ab initio e DFT.",
+      "description_en": "Open source quantum chemistry package focused on ab initio electronic structure methods and DFT.",
       "tags": [
         "Open Source",
         "Ab Initio",
@@ -70,12 +75,14 @@
       ],
       "price": "academic",
       "description": "General Atomic and Molecular Electronic Structure System, usado para cálculos de estrutura eletrônica ab initio.",
+      "description_en": "General Atomic and Molecular Electronic Structure System, used for ab initio electronic structure calculations.",
       "tags": [
         "Ab Initio",
         "DFT",
         "Semiempirical"
       ],
       "license": "Grátis Acadêmico",
+      "license_en": "Free for Academics",
       "website": "https://www.msg.chem.iastate.edu/gamess"
     },
     {
@@ -88,6 +95,7 @@
       ],
       "price": "paid",
       "description": "Pacote de química quântica comercial de alta performance para cálculos de moléculas e materiais.",
+      "description_en": "High-performance commercial quantum chemistry package for calculations on molecules and materials.",
       "tags": [
         "DFT",
         "CC",
@@ -95,6 +103,7 @@
         "Excited States"
       ],
       "license": "Comercial",
+      "license_en": "Commercial",
       "website": "https://q-chem.com"
     },
     {
@@ -106,6 +115,7 @@
       ],
       "price": "paid",
       "description": "Vienna Ab initio Simulation Package para cálculos de DFT de sólidos, superfícies e materiais cristalinos.",
+      "description_en": "Vienna Ab initio Simulation Package for DFT calculations of solids, surfaces and crystalline materials.",
       "tags": [
         "DFT",
         "Sólidos",
@@ -113,6 +123,7 @@
         "Materiais"
       ],
       "license": "Comercial",
+      "license_en": "Commercial",
       "website": "https://www.vasp.at"
     },
     {
@@ -125,6 +136,7 @@
       ],
       "price": "free",
       "description": "Suíte open source de códigos para simulações de estrutura eletrônica de materiais usando DFT e planos de onda.",
+      "description_en": "Open source suite of codes for electronic structure simulations of materials using DFT and plane waves.",
       "tags": [
         "Open Source",
         "DFT",
@@ -144,6 +156,7 @@
       ],
       "price": "free",
       "description": "Programa para simulações de estado sólido, líquido e molecular usando DFT e métodos de força.",
+      "description_en": "Program for solid-state, liquid and molecular simulations using DFT and force methods.",
       "tags": [
         "DFT",
         "Mixed Quantum-Classical",
@@ -161,6 +174,7 @@
       ],
       "price": "free",
       "description": "Spanish Initiative for Electronic Simulations with Thousands of Atoms, método DFT com orbitals de base local.",
+      "description_en": "Spanish Initiative for Electronic Simulations with Thousands of Atoms, a DFT method with local basis orbitals.",
       "tags": [
         "DFT",
         "Orbitais Locais",
@@ -178,12 +192,14 @@
       ],
       "price": "academic",
       "description": "Código de DFT para simulações de estrutura eletrônica de materiais periódicos usando planos de onda.",
+      "description_en": "DFT code for electronic structure simulations of periodic materials using plane waves.",
       "tags": [
         "DFT",
         "Planos de Onda",
         "Sólidos Periódicos"
       ],
       "license": "Gratuito para acadêmicos (STFC) / Comercial via BIOVIA",
+      "license_en": "Free for academics (STFC) / Commercial via BIOVIA",
       "website": "https://www.castep.org"
     },
     {
@@ -197,6 +213,7 @@
       ],
       "price": "free",
       "description": "Pacote de dinâmica molecular de alta performance para simulações de proteínas, lipídios e moléculas.",
+      "description_en": "High-performance molecular dynamics package for simulations of proteins, lipids and molecules.",
       "tags": [
         "MD",
         "Proteínas",
@@ -216,12 +233,14 @@
       ],
       "price": "academic",
       "description": "Suite de simulação de dinâmica molecular de biomoléculas com campos de força bem estabelecidos.",
+      "description_en": "Suite of molecular dynamics simulations of biomolecules with well-established force fields.",
       "tags": [
         "MD",
         "Proteínas",
         "Campos de Força"
       ],
       "license": "Grátis Acadêmico / Pago Comercial",
+      "license_en": "Free for Academics / Paid Commercial",
       "website": "https://ambermd.org"
     },
     {
@@ -234,6 +253,7 @@
       ],
       "price": "free",
       "description": "Programa de dinâmica molecular paralelo para simulações de grandes sistemas biomoleculares.",
+      "description_en": "Parallel molecular dynamics program for simulations of large biomolecular systems.",
       "tags": [
         "MD",
         "Paralelo",
@@ -241,6 +261,7 @@
         "NAMD"
       ],
       "license": "Grátis",
+      "license_en": "Free",
       "website": "https://www.ks.uiuc.edu/Research/namd"
     },
     {
@@ -253,6 +274,7 @@
       ],
       "price": "free",
       "description": "Large-scale Atomic/Molecular Massively Parallel Simulator para simulações de materiais e partículas.",
+      "description_en": "Large-scale Atomic/Molecular Massively Parallel Simulator for simulations of materials and particles.",
       "tags": [
         "MD",
         "Materiais",
@@ -272,6 +294,7 @@
       ],
       "price": "free",
       "description": "Biblioteca Python para simulações de dinâmica molecular com aceleração por GPU.",
+      "description_en": "Python library for molecular dynamics simulations with GPU acceleration.",
       "tags": [
         "Python",
         "GPU",
@@ -291,6 +314,7 @@
       ],
       "price": "free",
       "description": "Biblioteca open source de quimioinformática para processamento de moléculas, fingerprinting e similaridade.",
+      "description_en": "Open source chemoinformatics library for molecular processing, fingerprinting and similarity.",
       "tags": [
         "Python",
         "SMILES",
@@ -310,6 +334,7 @@
       ],
       "price": "free",
       "description": "Ferramenta de linha de comando e biblioteca para conversão de formatos químicos e manipulação de estruturas moleculares.",
+      "description_en": "Command-line tool and library for converting chemical formats and manipulating molecular structures.",
       "tags": [
         "CLI",
         "Conversão de Formato",
@@ -328,12 +353,14 @@
       ],
       "price": "paid",
       "description": "Software comercial para desenho de estruturas químicas e reações, amplamente usado em publicações acadêmicas.",
+      "description_en": "Commercial software for drawing chemical structures and reactions, widely used in academic publications.",
       "tags": [
         "Desenho Químico",
         "Reações",
         "Publicações"
       ],
       "license": "Comercial",
+      "license_en": "Commercial",
       "website": "https://revvitysignals.com/products/research/chemdraw"
     },
     {
@@ -346,12 +373,14 @@
       ],
       "price": "academic",
       "description": "Ferramenta de desenho de estruturas químicas com versão gratuita para uso acadêmico.",
+      "description_en": "Chemical structure drawing tool with a free version for academic use.",
       "tags": [
         "Desenho",
         "Quimioinformática",
         "Web"
       ],
       "license": "Comercial (gratuito para acadêmicos)",
+      "license_en": "Commercial (free for academics)",
       "website": "https://www.certara.com/marvin/"
     },
     {
@@ -364,6 +393,7 @@
       ],
       "price": "free",
       "description": "Programa de docking molecular para predição de ligação de ligantes a proteínas e descoberta de fármacos.",
+      "description_en": "Molecular docking program for the prediction of ligand binding to proteins and for drug discovery.",
       "tags": [
         "Docking",
         "Descoberta de Fármacos",
@@ -382,12 +412,14 @@
       ],
       "price": "paid",
       "description": "Suíte comercial completa para descoberta de fármacos, modelagem molecular e simulações avançadas.",
+      "description_en": "Complete commercial suite for drug discovery, molecular modeling and advanced simulations.",
       "tags": [
         "Fármacos",
         "Modelagem",
         "Comercial"
       ],
       "license": "Comercial",
+      "license_en": "Commercial",
       "website": "https://www.schrodinger.com"
     },
     {
@@ -399,12 +431,14 @@
       ],
       "price": "paid",
       "description": "Plataforma comercial para simulações moleculares e descoberta de fármacos com interface gráfica avançada.",
+      "description_en": "Commercial platform for molecular simulations and drug discovery with an advanced graphical interface.",
       "tags": [
         "Simulação Molecular",
         "Fármacos",
         "Interface Gráfica"
       ],
       "license": "Comercial",
+      "license_en": "Commercial",
       "website": "https://www.3ds.com/products/biovia/discovery-studio"
     },
     {
@@ -416,12 +450,14 @@
       ],
       "price": "academic",
       "description": "Sistema de visualização de estruturas moleculares 3D, amplamente usado para proteínas e moléculas pequenas.",
+      "description_en": "System for visualizing 3D molecular structures, widely used for proteins and small molecules.",
       "tags": [
         "Visualização 3D",
         "Proteínas",
         "Rendering"
       ],
       "license": "Open Source (Educação) / Pago",
+      "license_en": "Open Source (Education) / Paid",
       "website": "https://pymol.org"
     },
     {
@@ -433,6 +469,7 @@
       ],
       "price": "free",
       "description": "Visual Molecular Dynamics para visualização e animação de simulações de dinâmica molecular e biomoléculas.",
+      "description_en": "Visual Molecular Dynamics for visualizing and animating molecular dynamics simulations and biomolecules.",
       "tags": [
         "Visualização",
         "MD",
@@ -440,6 +477,7 @@
         "Biomoléculas"
       ],
       "license": "Grátis",
+      "license_en": "Free",
       "website": "https://www.ks.uiuc.edu/Research/vmd"
     },
     {
@@ -451,12 +489,14 @@
       ],
       "price": "academic",
       "description": "Programa de visualização de estruturas moleculares para pesquisa, com suporte a grandes estruturas.",
+      "description_en": "Molecular structure visualization program for research, with support for large structures.",
       "tags": [
         "Visualização",
         "Proteínas",
         "Estruturas Grandes"
       ],
       "license": "Grátis Acadêmico",
+      "license_en": "Free for Academics",
       "website": "https://www.rbvi.ucsf.edu/chimeraX"
     },
     {
@@ -469,12 +509,14 @@
       ],
       "price": "academic",
       "description": "Suíte de software para predição de estrutura e design de proteínas e macromoléculas.",
+      "description_en": "Software suite for predicting structure and designing proteins and macromolecules.",
       "tags": [
         "Proteínas",
         "Design de Proteínas",
         "Dobramento"
       ],
       "license": "Grátis Acadêmico",
+      "license_en": "Free for Academics",
       "website": "https://www.rosettacommons.org"
     },
     {
@@ -486,12 +528,14 @@
       ],
       "price": "paid",
       "description": "Pacote de química quântica ab initio focado em métodos de alta precisão para moléculas pequenas e médias.",
+      "description_en": "Ab initio quantum chemistry package focused on high-precision methods for small and medium molecules.",
       "tags": [
         "Ab Initio",
         "CCSD(T)",
         "Alta Precisão"
       ],
       "license": "Comercial",
+      "license_en": "Commercial",
       "website": "https://www.molpro.net"
     },
     {
@@ -503,12 +547,14 @@
       ],
       "price": "paid",
       "description": "Suíte comercial para simulação de materiais, catálise e nanotecnologia com interface gráfica integrada.",
+      "description_en": "Commercial suite for simulating materials, catalysis, and nanotechnology with an integrated graphical interface.",
       "tags": [
         "Materiais",
         "Catálise",
         "Nanotecnologia"
       ],
       "license": "Comercial",
+      "license_en": "Commercial",
       "website": "https://www.3ds.com/products/biovia/materials-studio"
     },
     {
@@ -521,6 +567,7 @@
       ],
       "price": "free",
       "description": "Código de química computacional open source para simulações de escala molecular e de materiais.",
+      "description_en": "Open source computational chemistry code for molecular and materials-scale simulations.",
       "tags": [
         "Open Source",
         "HPC",
@@ -539,6 +586,7 @@
       ],
       "price": "free",
       "description": "Programa de química quântica ab initio para propriedades moleculares e espectroscopia.",
+      "description_en": "Ab initio quantum chemistry program for molecular properties and spectroscopy.",
       "tags": [
         "Ab Initio",
         "Propriedades Moleculares",
@@ -558,6 +606,7 @@
       ],
       "price": "free",
       "description": "Pacote aberto de química quântica escrito em Python, para moléculas e sólidos periódicos.",
+      "description_en": "Open quantum chemistry package written in Python, for molecules and periodic solids.",
       "tags": [
         "Python",
         "DFT",
@@ -579,6 +628,7 @@
       ],
       "price": "free",
       "description": "Programa semiempirico de extended tight-binding (GFN-xTB) e campo de força GFN-FF do grupo Grimme.",
+      "description_en": "Semiempirical program of extended tight-binding (GFN-xTB) and the GFN-FF force field from the Grimme group.",
       "tags": [
         "GFN-xTB",
         "Semiempírico",
@@ -600,6 +650,7 @@
       ],
       "price": "paid",
       "description": "Pacote ab initio comercial para moléculas, clusters e sistemas periódicos, desenvolvido pela TURBOMOLE GmbH.",
+      "description_en": "Commercial ab initio package for molecules, clusters, and periodic systems, developed by TURBOMOLE GmbH.",
       "tags": [
         "DFT",
         "Coupled Cluster",
@@ -608,6 +659,7 @@
         "RI"
       ],
       "license": "Comercial; licenças perpétuas para academias, organizações sem fins lucrativos e indústria, e licença educacional gratuita para estudantes",
+      "license_en": "Commercial; perpetual licenses for academia, non-profit organizations and industry, plus a free educational license for students",
       "website": "https://www.turbomole.org/"
     },
     {
@@ -621,6 +673,7 @@
       ],
       "price": "paid",
       "description": "Suíte comercial da SCM cujo núcleo é o ADF, código DFT molecular com base de orbitais atômicos.",
+      "description_en": "Commercial suite from SCM whose core is ADF, a molecular DFT code with an atomic orbital basis.",
       "tags": [
         "DFT",
         "Orbitais Locais",
@@ -629,6 +682,7 @@
         "BAND"
       ],
       "license": "Comercial; licenças acadêmicas anuais pagas e avaliação gratuita",
+      "license_en": "Commercial; paid annual academic licenses and a free evaluation copy",
       "website": "https://www.scm.com/"
     },
     {
@@ -641,6 +695,7 @@
       ],
       "price": "academic",
       "description": "Suíte ab initio e DFT de alta acurácia do grupo de M. Kállay, conhecida pelos métodos CC e CI de alto nível.",
+      "description_en": "High-accuracy ab initio and DFT suite from the group of M. Kállay, known for its high-level CC and CI methods.",
       "tags": [
         "Coupled Cluster",
         "Multirreferência",
@@ -649,6 +704,7 @@
         "Correlação Local"
       ],
       "license": "Gratuito para uso acadêmico mediante registro com e-mail institucional e aceite do acordo de licença; uso comercial sob termos próprios",
+      "license_en": "Free for academic use after registering with an institutional e-mail and accepting the license agreement; commercial use under separate terms",
       "website": "https://www.mrcc.hu/"
     },
     {
@@ -662,6 +718,7 @@
       ],
       "price": "paid",
       "description": "Pacote de estrutura eletrônica e dinâmica ab initio projetado para GPUs NVIDIA, desenvolvido pelo grupo Martínez.",
+      "description_en": "Electronic structure and ab initio dynamics package designed for NVIDIA GPUs, developed by the Martínez group.",
       "tags": [
         "GPU",
         "CUDA",
@@ -670,6 +727,7 @@
         "DFT"
       ],
       "license": "Proprietário, licença anual por máquina (valores acadêmicos e industriais publicados na página de preços)",
+      "license_en": "Proprietary, annual per-machine license (academic and industry rates published on the pricing page)",
       "website": "http://www.petachem.com/"
     },
     {
@@ -683,6 +741,7 @@
       ],
       "price": "free",
       "description": "Pacote semiempírico histórico (AM1, PM6, PM7), hoje distribuído como projeto open source.",
+      "description_en": "Historical semiempirical package (AM1, PM6, PM7), now distributed as an open source project.",
       "tags": [
         "Semiempírico",
         "PM7",
@@ -691,6 +750,7 @@
         "MOZYME"
       ],
       "license": "Apache-2.0 (versão open source atual, mantida com o MolSSI)",
+      "license_en": "Apache-2.0 (current open source version, maintained with MolSSI)",
       "website": "https://openmopac.net/"
     },
     {
@@ -704,6 +764,7 @@
       ],
       "price": "free",
       "description": "Suíte de DFT com pseudopotenciais/PAW e ondas planas para moléculas, nanoestruturas e sólidos.",
+      "description_en": "DFT suite with pseudopotentials/PAW and plane waves for molecules, nanostructures, and solids.",
       "tags": [
         "DFT",
         "Ondas Planas",
@@ -725,6 +786,7 @@
       ],
       "price": "paid",
       "description": "Pacote all-electron de estrutura eletrônica de sólidos pelo método FP-(L)APW mais orbitais locais.",
+      "description_en": "All-electron electronic structure package for solids by the FP-(L)APW plus local orbitals method.",
       "tags": [
         "FP-LAPW",
         "All-electron",
@@ -733,6 +795,7 @@
         "Estrutura de Bandas"
       ],
       "license": "Software não gratuito, disponível por taxa única de licença de grupo (valores distintos para academia, laboratório governamental e indústria), com código-fonte e atualizações",
+      "license_en": "Not free: available through a one-time group license fee (different rates for academia, government laboratory and industry), with source code and updates",
       "website": "http://susi.theochem.tuwien.ac.at/"
     },
     {
@@ -745,6 +808,7 @@
       ],
       "price": "free",
       "description": "Código FP-LAPW all-electron de estrutura eletrônica de sólidos, distribuído livremente sob a GPL.",
+      "description_en": "FP-LAPW all-electron electronic structure code for solids, distributed freely under the GPL.",
       "tags": [
         "FP-LAPW",
         "All-electron",
@@ -754,6 +818,7 @@
         "DFPT"
       ],
       "license": "GNU GPL v3 ou posterior",
+      "license_en": "GNU GPL v3 or later",
       "website": "https://elk.sourceforge.io/"
     },
     {
@@ -766,6 +831,7 @@
       ],
       "price": "free",
       "description": "Pacote de DFT e TDDFT em malha no espaço real para sistemas finitos e periódicos sob campos dependentes do tempo.",
+      "description_en": "DFT and TDDFT package on a real-space grid for finite and periodic systems under time-dependent fields.",
       "tags": [
         "TDDFT",
         "Espaço Real",
@@ -775,6 +841,7 @@
         "Ondas Planas"
       ],
       "license": "GNU GPL v3 com exceções para bibliotecas externas",
+      "license_en": "GNU GPL v3 with exceptions for external libraries",
       "website": "https://www.octopus-code.org/"
     },
     {
@@ -787,6 +854,7 @@
       ],
       "price": "free",
       "description": "Pacote open source de cálculos de primeira princípio com pseudopotenciais de conservação de norma e bases pseudo-atômicas.",
+      "description_en": "Open source first-principles calculation package with norm-conserving pseudopotentials and pseudo-atomic basis functions.",
       "tags": [
         "DFT",
         "Bases Locais",
@@ -809,6 +877,7 @@
       ],
       "price": "free",
       "description": "Código Python de DFT baseado no método projector-augmented wave e no ambiente de simulação ASE.",
+      "description_en": "Python DFT code based on the projector-augmented wave method and the ASE simulation environment.",
       "tags": [
         "PAW",
         "DFT",
@@ -818,6 +887,7 @@
         "TDDFT"
       ],
       "license": "GNU GPL v3 ou posterior",
+      "license_en": "GNU GPL v3 or later",
       "website": "https://gpaw.readthedocs.io/"
     },
     {
@@ -830,6 +900,7 @@
       ],
       "price": "free",
       "description": "Programa aberto para gerar funções de Wannier maximamente localizadas e interpolar propriedades eletrônicas.",
+      "description_en": "Open program to generate maximally-localised Wannier functions and interpolate electronic properties.",
       "tags": [
         "MLWF",
         "Funções de Wannier",
@@ -838,6 +909,7 @@
         "Pós-processamento"
       ],
       "license": "GNU LGPL v2.1 ou posterior (versões até 3.1.0 sob GNU GPL v2)",
+      "license_en": "GNU LGPL v2.1 or later (versions up to 3.1.0 under GNU GPL v2)",
       "website": "https://wannier.org/"
     },
     {
@@ -850,6 +922,7 @@
       ],
       "price": "free",
       "description": "Código de ondas planas para estados excitados de sólidos em many-body perturbation theory (GW, BSE) e TDDFT.",
+      "description_en": "Plane-wave code for excited states of solids in many-body perturbation theory (GW, BSE) and TDDFT.",
       "tags": [
         "GW",
         "BSE",
@@ -859,6 +932,7 @@
         "Elétron-Fônon"
       ],
       "license": "Código aberto sob GNU GPL",
+      "license_en": "Open source under GNU GPL",
       "website": "https://www.yambo-code.eu/"
     },
     {
@@ -871,6 +945,7 @@
       ],
       "price": "free",
       "description": "Ambiente Python para configurar, executar, visualizar e analisar simulações atomísticas com múltiplos calculadores.",
+      "description_en": "Python environment to set up, run, visualize and analyze atomistic simulations with multiple calculators.",
       "tags": [
         "Python",
         "DFT",
@@ -879,6 +954,7 @@
         "Fônons"
       ],
       "license": "GNU LGPL v2.1 ou posterior",
+      "license_en": "GNU LGPL v2.1 or later",
       "website": "https://ase-lib.org/"
     },
     {
@@ -891,6 +967,7 @@
       ],
       "price": "free",
       "description": "Biblioteca Python para análise de materiais: estruturas cristalinas, diagramas de fase, defects e interface com o Materials Project.",
+      "description_en": "Python library for materials analysis: crystal structures, phase diagrams, defects and interface with the Materials Project.",
       "tags": [
         "Python",
         "Cristais",
@@ -912,6 +989,7 @@
       ],
       "price": "free",
       "description": "Pacote Python de dinâmica molecular e Monte Carlo de partículas rígidas executado em CPU e GPU.",
+      "description_en": "Python package for molecular dynamics and rigid-particle Monte Carlo running on CPU and GPU.",
       "tags": [
         "MD",
         "GPU",
@@ -932,6 +1010,7 @@
       ],
       "price": "academic",
       "description": "Código Fortran/MPI de dinâmica molecular clássica paralela desenvolvido no Daresbury Laboratory.",
+      "description_en": "Fortran/MPI code for parallel classical molecular dynamics developed at Daresbury Laboratory.",
       "tags": [
         "MD",
         "MPI",
@@ -940,6 +1019,7 @@
         "Sólidos"
       ],
       "license": "Gratuito para uso acadêmico e em pesquisa, distribuído como código-fonte pelo STFC Daresbury Laboratory mediante cadastro",
+      "license_en": "Free for academic and research use, distributed as source code by STFC Daresbury Laboratory upon registration",
       "website": "https://dl-sdg.github.io/"
     },
     {
@@ -953,6 +1033,7 @@
       ],
       "price": "academic",
       "description": "Programa de simulação molecular para sistemas de muitas partículas, com foco em biomoléculas e métodos multinível.",
+      "description_en": "Molecular simulation program for many-particle systems, focused on biomolecules and multilevel methods.",
       "tags": [
         "MD",
         "QM/MM",
@@ -961,6 +1042,7 @@
         "GPU"
       ],
       "license": "Versão acadêmica gratuita para instituições de ensino, governo e sem fins lucrativos; uso comercial pela versão CHARMm licenciada",
+      "license_en": "Free academic version for teaching institutions, government and non-profits; commercial use through the licensed CHARMm version",
       "website": "https://academiccharmm.org/"
     },
     {
@@ -974,6 +1056,7 @@
       ],
       "price": "academic",
       "description": "Pacote de mecânica molecular e dinâmica com múltiplos campos de força, incluindo os polarizáveis AMOEBA e HIPPO.",
+      "description_en": "Molecular mechanics and dynamics package with multiple force fields, including the polarizable AMOEBA and HIPPO.",
       "tags": [
         "Campos de Força",
         "AMOEBA",
@@ -982,6 +1065,7 @@
         "Fortran"
       ],
       "license": "Gratuito para grupos acadêmicos de pesquisa, laboratórios governamentais e organizações sem fins lucrativos; uso comercial exige licença",
+      "license_en": "Free for academic research groups, government laboratories and non-profit organizations; commercial use requires a license",
       "website": "https://dasher.wustl.edu/tinker/"
     },
     {
@@ -993,6 +1077,7 @@
       ],
       "price": "free",
       "description": "Biblioteca Python para analisar trajetórias de simulações de dinâmica molecular em vários formatos.",
+      "description_en": "Python library to analyze molecular dynamics simulation trajectories in several formats.",
       "tags": [
         "Análise de Trajetórias",
         "Python",
@@ -1000,6 +1085,7 @@
         "Seleção de Átomos"
       ],
       "license": "GNU LGPL v3 ou posterior (alguns componentes LGPL v2.1+)",
+      "license_en": "GNU LGPL v3 or later (some components LGPL v2.1+)",
       "website": "https://www.mdanalysis.org/"
     },
     {
@@ -1012,6 +1098,7 @@
       ],
       "price": "free",
       "description": "Ferramentas Python para ler, escrever e analisar trajetórias de dinâmica molecular.",
+      "description_en": "Python tools to read, write and analyze molecular dynamics trajectories.",
       "tags": [
         "Análise de Trajetórias",
         "Python",
@@ -1019,6 +1106,7 @@
         "Estrutura Secundária"
       ],
       "license": "GNU LGPL v2.1 ou posterior",
+      "license_en": "GNU LGPL v2.1 or later",
       "website": "https://github.com/mdtraj/mdtraj"
     },
     {
@@ -1031,6 +1119,7 @@
       ],
       "price": "free",
       "description": "Programa que gera configurações iniciais para dinâmica molecular empacotando moléculas em regiões do espaço.",
+      "description_en": "Program that generates initial configurations for molecular dynamics by packing molecules into regions of space.",
       "tags": [
         "Configuração Inicial",
         "Empacotamento",
@@ -1050,6 +1139,7 @@
       ],
       "price": "free",
       "description": "Interface Python do Antechamber para gerar topologias de ligantes e convertê-las entre pacotes de MD.",
+      "description_en": "Python interface to Antechamber to generate ligand topologies and convert them between MD packages.",
       "tags": [
         "Antechamber",
         "GAFF",
@@ -1071,6 +1161,7 @@
       ],
       "price": "free",
       "description": "Suíte modular de modelagem integrativa de complexos biomoleculares guiada por restrições ambíguas de interação.",
+      "description_en": "Modular suite for integrative modeling of biomolecular complexes guided by ambiguous interaction restraints.",
       "tags": [
         "Docking",
         "Modelagem Integrativa",
@@ -1090,6 +1181,7 @@
       ],
       "price": "paid",
       "description": "Programa de docking proteína-ligante da CCDC baseado em algoritmo genético.",
+      "description_en": "CCDC protein-ligand docking program based on a genetic algorithm.",
       "tags": [
         "Docking",
         "Algoritmo Genético",
@@ -1098,6 +1190,7 @@
         "CCDC"
       ],
       "license": "Comercial, incluído nas licenças CSD-Discovery e CSD-Enterprise; licenças acadêmicas pagas com desconto",
+      "license_en": "Commercial, included in the CSD-Discovery and CSD-Enterprise licenses; paid academic licenses at a discount",
       "website": "https://www.ccdc.cam.ac.uk/solutions/software/gold/"
     },
     {
@@ -1110,6 +1203,7 @@
       ],
       "price": "free",
       "description": "Plataforma open source de docking rápida para triagem virtual de alto rendimento.",
+      "description_en": "Open source fast docking platform for high-throughput virtual screening.",
       "tags": [
         "Docking",
         "HTVS",
@@ -1129,6 +1223,7 @@
       ],
       "price": "free",
       "description": "Versão do AutoDock4 otimizada para GPUs, voltada a triagem virtual de alto rendimento.",
+      "description_en": "GPU-optimized version of AutoDock4, intended for high-throughput virtual screening.",
       "tags": [
         "GPU",
         "AutoDock4",
@@ -1148,6 +1243,7 @@
       ],
       "price": "free",
       "description": "Fork do AutoDock Vina com função de pontuação ampliada e opções extras de docking.",
+      "description_en": "Fork of AutoDock Vina with an expanded scoring function and extra docking options.",
       "tags": [
         "Vina",
         "Docking",
@@ -1168,6 +1264,7 @@
       ],
       "price": "free",
       "description": "Suíte de docking com pontuação por redes neurais convolucionais, compatível com o Vina.",
+      "description_en": "Docking suite with scoring by convolutional neural networks, compatible with Vina.",
       "tags": [
         "Deep Learning",
         "CNN",
@@ -1176,6 +1273,7 @@
         "Open Source"
       ],
       "license": "Apache-2.0 (código) e GPL-2.0 (componentes derivados do AutoDock)",
+      "license_en": "Apache-2.0 (code) and GPL-2.0 (components derived from AutoDock)",
       "website": "https://github.com/gnina/gnina"
     },
     {
@@ -1188,6 +1286,7 @@
       ],
       "price": "free",
       "description": "Sistema de predição de estrutura proteica por aprendizado profundo desenvolvido pela DeepMind.",
+      "description_en": "Deep learning protein structure prediction system developed by DeepMind.",
       "tags": [
         "Predição de estrutura",
         "Deep Learning",
@@ -1196,6 +1295,7 @@
         "GPU"
       ],
       "license": "Código sob Apache-2.0; parâmetros do AlphaFold 2 sob CC BY 4.0; AlphaFold 3 sob termos próprios da Google DeepMind; servidor web apenas para uso não comercial",
+      "license_en": "Code under Apache-2.0; AlphaFold 2 parameters under CC BY 4.0; AlphaFold 3 under Google DeepMind own terms; web server for non-commercial use only",
       "website": "https://deepmind.google/science/alphafold/"
     },
     {
@@ -1208,6 +1308,7 @@
       ],
       "price": "academic",
       "description": "Programa clássico de modelagem por homologia por satisfação de restrições espaciais.",
+      "description_en": "Classic homology modeling program based on satisfaction of spatial restraints.",
       "tags": [
         "Modelagem por homologia",
         "Restrições espaciais",
@@ -1216,6 +1317,7 @@
         "Python"
       ],
       "license": "Gratuito para uso acadêmico; uso comercial mediante licença",
+      "license_en": "Free for academic use; commercial use under a license",
       "website": "https://salilab.org/modeller/"
     },
     {
@@ -1227,6 +1329,7 @@
       ],
       "price": "free",
       "description": "Servidor web de modelagem por homologia mantido pelo SIB/Expasy, com banco de moldes.",
+      "description_en": "Web server for homology modeling maintained by SIB/Expasy, with a template database.",
       "tags": [
         "Modelagem por homologia",
         "Servidor web",
@@ -1234,6 +1337,7 @@
         "SWISS-MODEL Repository"
       ],
       "license": "Gratuito (servidor mantido pelo SIB Swiss Institute of Bioinformatics)",
+      "license_en": "Free (server maintained by the SIB Swiss Institute of Bioinformatics)",
       "website": "https://swissmodel.expasy.org/"
     },
     {
@@ -1246,6 +1350,7 @@
       ],
       "price": "free",
       "description": "Predição de estrutura proteica por modelo de linguagem de proteínas (ESM-2), sem alinhamento.",
+      "description_en": "Protein structure prediction using a protein language model (ESM-2), without alignment.",
       "tags": [
         "Modelo de linguagem",
         "Predição de estrutura",
@@ -1253,6 +1358,7 @@
         "GPU"
       ],
       "license": "MIT (código e pesos abertos)",
+      "license_en": "MIT (open code and weights)",
       "website": "https://github.com/facebookresearch/esm"
     },
     {
@@ -1265,6 +1371,7 @@
       ],
       "price": "free",
       "description": "Biblioteca em C e utilitário de linha de comando para áreas acessíveis a solvente.",
+      "description_en": "C library and command-line utility for solvent-accessible areas.",
       "tags": [
         "SASA",
         "Biofísica",
@@ -1286,6 +1393,7 @@
       ],
       "price": "free",
       "description": "Detector automático de interações não covalentes em complexos proteína-ligante.",
+      "description_en": "Automatic detector of non-covalent interactions in protein-ligand complexes.",
       "tags": [
         "Interações moleculares",
         "Ponte de hidrogênio",
@@ -1304,6 +1412,7 @@
       ],
       "price": "free",
       "description": "Conjunto de módulos Python para biologia computacional: sequências, estruturas e bancos de dados.",
+      "description_en": "Set of Python modules for computational biology: sequences, structures and databases.",
       "tags": [
         "Python",
         "Genômica",
@@ -1312,6 +1421,7 @@
         "Bioinformática"
       ],
       "license": "Biopython License Agreement (livre, compatível com BSD-3 para parte dos módulos)",
+      "license_en": "Biopython License Agreement (free, BSD-3 compatible for part of the modules)",
       "website": "https://biopython.org/"
     },
     {
@@ -1323,6 +1433,7 @@
       ],
       "price": "free",
       "description": "Editor de estruturas químicas em JavaScript para embutir em páginas e aplicações web.",
+      "description_en": "JavaScript chemical structure editor to embed in web pages and applications.",
       "tags": [
         "Editor 2D",
         "SMILES",
@@ -1342,6 +1453,7 @@
       ],
       "price": "free",
       "description": "Biblioteca Python de aprendizado de máquina para moléculas, materiais e biologia.",
+      "description_en": "Python machine learning library for molecules, materials and biology.",
       "tags": [
         "Machine Learning",
         "QSAR",
@@ -1361,6 +1473,7 @@
       ],
       "price": "free",
       "description": "Biblioteca Java para leitura, manipulação, descrição e desenho de moléculas.",
+      "description_en": "Java library to read, manipulate, describe and draw molecules.",
       "tags": [
         "Java",
         "SMILES",
@@ -1381,6 +1494,7 @@
       ],
       "price": "free",
       "description": "Visualizador molecular de código aberto, em Java (Jmol) e em JavaScript (JSmol).",
+      "description_en": "Open source molecular viewer, in Java (Jmol) and in JavaScript (JSmol).",
       "tags": [
         "Visualização",
         "Java",
@@ -1400,6 +1514,7 @@
       ],
       "price": "free",
       "description": "Biblioteca JavaScript de visualização molecular acelerada por WebGL, para páginas web.",
+      "description_en": "JavaScript library for WebGL-accelerated molecular visualization, for web pages.",
       "tags": [
         "WebGL",
         "JavaScript",
@@ -1420,6 +1535,7 @@
       ],
       "price": "free",
       "description": "Widget interativo de visualização molecular para notebooks Jupyter, baseado na engine NGL.",
+      "description_en": "Interactive molecular visualization widget for Jupyter notebooks, based on the NGL engine.",
       "tags": [
         "Jupyter",
         "Widget",
@@ -1440,6 +1556,7 @@
       ],
       "price": "freemium",
       "description": "Programa de visualização e análise de dados de simulações atomísticas.",
+      "description_en": "Program to visualize and analyze data from atomistic simulations.",
       "tags": [
         "Dinâmica Molecular",
         "Análise",
@@ -1448,6 +1565,7 @@
         "Renderização"
       ],
       "license": "OVITO Basic gratuito; OVITO Pro comercial (licença por assinatura)",
+      "license_en": "OVITO Basic free; OVITO Pro commercial (subscription license)",
       "website": "https://www.ovito.org/"
     },
     {
@@ -1459,6 +1577,7 @@
       ],
       "price": "free",
       "description": "Repositório público do NIH com compostos, substâncias, bioensaios e propriedades calculadas.",
+      "description_en": "Public NIH repository with compounds, substances, bioassays and calculated properties.",
       "tags": [
         "Banco de dados",
         "Bioensayo",
@@ -1467,6 +1586,7 @@
         "NCBI"
       ],
       "license": "Conteúdo do domínio público (governo dos EUA); uso sujeito às políticas do NCBI",
+      "license_en": "Public domain content (US government); use subject to NCBI policies",
       "website": "https://pubchem.ncbi.nlm.nih.gov/"
     },
     {
@@ -1478,6 +1598,7 @@
       ],
       "price": "free",
       "description": "Banco curado de atividades bioquímicas de fármacos e moléculas bioativas, mantido pelo EMBL-EBI.",
+      "description_en": "Curated database of biochemical activities of drugs and bioactive molecules, maintained by EMBL-EBI.",
       "tags": [
         "Banco de dados",
         "SAR",
@@ -1497,6 +1618,7 @@
       ],
       "price": "free",
       "description": "Biblioteca ultragrande de compostos prontos para docking e triagem virtual.",
+      "description_en": "Ultralarge library of compounds ready for docking and virtual screening.",
       "tags": [
         "Banco de dados",
         "Docking",
@@ -1505,6 +1627,7 @@
         "3D"
       ],
       "license": "Gratuito para acesso e uso",
+      "license_en": "Free to access and use",
       "website": "https://zinc20.docking.org/"
     },
     {
@@ -1516,6 +1639,7 @@
       ],
       "price": "free",
       "description": "Repositório internacional de estruturas 3D de biomoléculas determinadas experimentalmente.",
+      "description_en": "International repository of experimentally determined 3D structures of biomolecules.",
       "tags": [
         "Banco de dados",
         "PDB",
@@ -1524,6 +1648,7 @@
         "Criomicroscopia"
       ],
       "license": "Dados em domínio público/CC0; software sob licenças abertas (MIT/Apache-2.0)",
+      "license_en": "Data in the public domain/CC0; software under open licenses (MIT/Apache-2.0)",
       "website": "https://www.rcsb.org/"
     },
     {
@@ -1536,6 +1661,7 @@
       ],
       "price": "free",
       "description": "Banco aberto de propriedades de materiais calculadas por DFT, com API em Python.",
+      "description_en": "Open database of material properties calculated by DFT, with a Python API.",
       "tags": [
         "Banco de dados",
         "DFT",
@@ -1544,6 +1670,7 @@
         "pymatgen"
       ],
       "license": "CC BY 4.0 (dados)",
+      "license_en": "CC BY 4.0 (data)",
       "website": "https://materialsproject.org/"
     },
     {
@@ -1555,6 +1682,7 @@
       ],
       "price": "free",
       "description": "Repositório FAIR de dados de simulações em ciência dos materiais e química.",
+      "description_en": "FAIR repository of simulation data in materials science and chemistry.",
       "tags": [
         "Banco de dados",
         "FAIR",
@@ -1563,6 +1691,7 @@
         "Parse"
       ],
       "license": "Plataforma open source; dados sob a licença escolhida pelo autor",
+      "license_en": "Open source platform; data under the license chosen by the author",
       "website": "https://nomad-lab.eu/"
     },
     {
@@ -1574,6 +1703,7 @@
       ],
       "price": "free",
       "description": "Coletivo aberto de estruturas cristalográficas moleculares e inorgânicas em domínio público.",
+      "description_en": "Open collection of molecular and inorganic crystallographic structures in the public domain.",
       "tags": [
         "Banco de dados",
         "Cristalografia",
@@ -1582,6 +1712,7 @@
         "Pó"
       ],
       "license": "CC0 (domínio público)",
+      "license_en": "CC0 (public domain)",
       "website": "https://www.crystallography.net/cod/"
     },
     {
@@ -1593,6 +1724,7 @@
       ],
       "price": "academic",
       "description": "Base paga da CCDC com estruturas de moléculas orgânicas e organometálicas, e software de análise.",
+      "description_en": "Paid CCDC database with structures of organic and organometallic molecules, and analysis software.",
       "tags": [
         "Banco de dados",
         "Cristalografia",
@@ -1601,6 +1733,7 @@
         "Análise de empirismo"
       ],
       "license": "Comercial; licenças institucionais e acadêmicas pela CCDC",
+      "license_en": "Commercial; institutional and academic licenses through CCDC",
       "website": "https://www.ccdc.cam.ac.uk/"
     },
     {
@@ -1612,6 +1745,7 @@
       ],
       "price": "free",
       "description": "Base de dados de afinidades de ligação proteína-ligante medida experimentalmente.",
+      "description_en": "Database of experimentally measured protein-ligand binding affinities.",
       "tags": [
         "Banco de dados",
         "Ki",
@@ -1620,6 +1754,7 @@
         "Docking"
       ],
       "license": "CC BY 3.0 (registros derivados de outras fontes seguem a licença original, como CC BY-SA do ChEMBL)",
+      "license_en": "CC BY 3.0 (records derived from other sources keep the original license, such as ChEMBL CC BY-SA)",
       "website": "https://www.bindingdb.org/"
     },
     {
@@ -1631,6 +1766,7 @@
       ],
       "price": "academic",
       "description": "Recurso integrado de fármacos, seus alvos e dados químicos e farmacológicos.",
+      "description_en": "Integrated resource on drugs, their targets and chemical and pharmacological data.",
       "tags": [
         "Banco de dados",
         "Fármacos",
@@ -1639,6 +1775,7 @@
         "Interações"
       ],
       "license": "Gratuito para uso acadêmico; licença comercial para redistribuição e uso empresarial",
+      "license_en": "Free for academic use; commercial license for redistribution and business use",
       "website": "https://go.drugbank.com/"
     }
   ]
