@@ -60,72 +60,83 @@
         .aviso { margin-top: 1.5rem; font-size: 0.85rem; color: #777; background: #f0f4ff; border: 1px solid #e1e8ff; border-radius: 8px; padding: 0.9rem 1.1rem; }
         .website-link { display: inline-flex; align-items: center; gap: 0.5rem; background: #1a2a6c; color: white; padding: 0.8rem 1.5rem; border-radius: 6px; text-decoration: none; font-weight: 600; transition: background 0.2s; }
         .website-link:hover { background: #1a2a6c; }
+        html[lang="en"] .tr-pt { display: none; }
+        html:not([lang="en"]) .tr-en { display: none; }
         @media (max-width: 768px) { .container { padding: 1rem; } header h1 { font-size: 1.8rem; } .detail-body { padding: 1.25rem; } .recursos { grid-template-columns: 1fr; } }
         .site-footer { width: 100%; margin: 0 auto; padding: 0 clamp(1rem, 2.5vw, 3rem) 2.5rem; display: flex; flex-direction: column; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: #1a2a6c; text-align: center; }
     </style>
 </head>
 <body>
     <header>
-        <h1><a href="../index.html" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;">CompMol</a></h1>
-        <p>Portal de Aplicações Computacionais Moleculares</p>
+        <h1><a href="../index.html" data-i18n-aria-label="marca.voltarAria" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;"><span data-i18n="marca.nome">CompMol</span></a></h1>
+        <p data-i18n="marca.tagline">Portal de Aplicações Computacionais Moleculares</p>
     </header>
 
     <div class="container">
         <div class="nav-back">
-            <a href="../index.html">← Voltar à lista de softwares</a>
+            <a href="../index.html" data-i18n-text="acao.voltar">← Voltar à lista de softwares</a>
         </div>
 
         <div class="software-detail">
             <div class="detail-header">
                 <h2>ASE</h2>
-                <p class="detail-subtitle">Ambiente Python para configurar, executar, visualizar e analisar simulações atomísticas com múltiplos calculadores.</p>
+                <p class="detail-subtitle tr-pt" lang="pt-BR">Ambiente Python para configurar, executar, visualizar e analisar simulações atomísticas com múltiplos calculadores.</p>
+                    <p class="detail-subtitle tr-en" lang="en">Python environment to set up, run, visualize and analyze atomistic simulations with multiple calculators.</p>
                 <div class="detail-meta">
-                    <span class="badge badge-area">DFT e Sólidos</span>
-                    <span class="badge badge-price price-free">Gratuito / Open Source</span>
-                    <span class="badge badge-applicability app-python">Python / Biblioteca</span>
-                    <span class="badge badge-applicability app-cli">CLI / Linha de Comando</span>
+                    <span class="badge badge-area" data-i18n-text="area.dft-solidos">DFT e Sólidos</span>
+                    <span class="badge badge-price price-free" data-i18n-text="preco.free">Gratuito / Open Source</span>
+                    <span class="badge badge-applicability app-python" data-i18n-text="app.python">Python / Biblioteca</span>
+                    <span class="badge badge-applicability app-cli" data-i18n-text="app.cli">CLI / Linha de Comando</span>
                 </div>
             </div>
 
             <div class="detail-body">
                 <div class="grid-info">
                     <div class="info-card">
-                        <h4>Área de Estudo</h4>
-                        <p>DFT e Sólidos</p>
+                        <h4 data-i18n-text="detalhe.secao.area">Área de Estudo</h4>
+                        <p data-i18n-text="area.dft-solidos">DFT e Sólidos</p>
                     </div>
                     <div class="info-card">
-                        <h4>Licença</h4>
-                        <p>GNU LGPL v2.1 ou posterior</p>
+                        <h4 data-i18n-text="detalhe.secao.licenca">Licença</h4>
+                        <p class="tr-pt" lang="pt-BR">GNU LGPL v2.1 ou posterior</p>
+                    <p class="tr-en" lang="en">GNU LGPL v2.1 or later</p>
                     </div>
                     <div class="info-card">
-                        <h4>Preço para Uso</h4>
-                        <p>Gratuito / Open Source</p>
+                        <h4 data-i18n-text="detalhe.secao.preco">Preço para Uso</h4>
+                        <p data-i18n-text="preco.free">Gratuito / Open Source</p>
                     </div>
                     <div class="info-card">
-                        <h4>Plataformas</h4>
+                        <h4 data-i18n-text="detalhe.secao.plataformas">Plataformas</h4>
                         <p>Linux, macOS</p>
                     </div>
                 </div>
 
                 <div class="info-section">
-                    <h3>Visão Geral</h3>
-                    <p>O Atomic Simulation Environment representa sistemas com o objeto Atoms e os conecta a uma longa lista de calculadoras externas (VASP, Quantum ESPRESSO, GPAW, LAMMPS e potentials empíricos) ou internas. A documentação traz tutoriais de optimização, structures and calculators, NEB, estruturas de banda, fônons e catálogos de estruturas, e o projeto é governado por um Steering Committee.</p>
+                    <h3 data-i18n-text="detalhe.secao.visao">Visão Geral</h3>
+                    <p class="tr-pt" lang="pt-BR">O Atomic Simulation Environment representa sistemas com o objeto Atoms e os conecta a uma longa lista de calculadoras externas (VASP, Quantum ESPRESSO, GPAW, LAMMPS e potentials empíricos) ou internas. A documentação traz tutoriais de optimização, structures and calculators, NEB, estruturas de banda, fônons e catálogos de estruturas, e o projeto é governado por um Steering Committee.</p>
+                    <p class="tr-en" lang="en">The Atomic Simulation Environment represents systems with the Atoms object and connects them to a long list of external (VASP, Quantum ESPRESSO, GPAW, LAMMPS and empirical potentials) or internal calculators. The documentation provides tutorials on optimization, structures and calculators, NEB, band structures, phonons and structure catalogs, and the project is governed by a Steering Committee.</p>
                 </div>
 
                 <div class="info-section">
-                    <h3>Principais Recursos</h3>
+                    <h3 data-i18n-text="detalhe.secao.recursos">Principais Recursos</h3>
                     <ul class="recursos">
-                        <li>Objeto Atoms para construir e manipular sistemas</li>
-                        <li>Interface com dezenas de calculadoras externas</li>
-                        <li>Cadeias de NEB, bandas e fônons</li>
-                        <li>Otimizadores e dinâmica molecular</li>
-                        <li>Visualização e leitura/escrita de trajetórias</li>
-                        <li>Catálogo de estruturas e bibliotecas de potenciais</li>
+                        <li class="tr-pt" lang="pt-BR">Objeto Atoms para construir e manipular sistemas</li>
+                    <li class="tr-en" lang="en">Atoms object to build and manipulate systems</li>
+                        <li class="tr-pt" lang="pt-BR">Interface com dezenas de calculadoras externas</li>
+                    <li class="tr-en" lang="en">Interface with dozens of external calculators</li>
+                        <li class="tr-pt" lang="pt-BR">Cadeias de NEB, bandas e fônons</li>
+                    <li class="tr-en" lang="en">NEB, band and phonon chains</li>
+                        <li class="tr-pt" lang="pt-BR">Otimizadores e dinâmica molecular</li>
+                    <li class="tr-en" lang="en">Optimizers and molecular dynamics</li>
+                        <li class="tr-pt" lang="pt-BR">Visualização e leitura/escrita de trajetórias</li>
+                    <li class="tr-en" lang="en">Visualization and reading/writing of trajectories</li>
+                        <li class="tr-pt" lang="pt-BR">Catálogo de estruturas e bibliotecas de potenciais</li>
+                    <li class="tr-en" lang="en">Structure catalog and potential libraries</li>
                     </ul>
                 </div>
 
                 <div class="info-section">
-                    <h3>Tags</h3>
+                    <h3 data-i18n-text="detalhe.secao.tags">Tags</h3>
                     <div class="tags">
                         <span class="tag">Python</span>
                         <span class="tag">DFT</span>
@@ -136,40 +147,42 @@
                 </div>
 
                 <div class="info-section">
-                    <h3>Como citar</h3>
+                    <h3 data-i18n-text="detalhe.secao.citar">Como Citar</h3>
                     <div class="citacao">
                         <p>A. H. Larsen et al., J. Phys.: Condens. Matter 29, 273002 (2017). &nbsp;<a href="https://doi.org/10.1088/1361-648X/aa680e" target="_blank" rel="noopener noreferrer">DOI</a></p>
                     </div>
                 </div>
                 <div class="info-section">
-                    <h3>Links Úteis</h3>
+                    <h3 data-i18n-text="detalhe.secao.links">Links Úteis</h3>
                     <div class="links-grid">
                     <a class="link-card" href="https://ase-lib.org/" target="_blank" rel="noopener noreferrer">
-                        <span>🔗 Site Oficial</span>
+                        <span data-i18n-text="detalhe.link.site">🔗 Site Oficial</span>
                         <span class="domain">ase-lib.org</span>
                     </a>
                     <a class="link-card" href="https://docs.ase-lib.org/" target="_blank" rel="noopener noreferrer">
-                        <span>📖 Documentação</span>
+                        <span data-i18n-text="detalhe.link.documentacao">📖 Documentação</span>
                         <span class="domain">docs.ase-lib.org</span>
                     </a>
                     <a class="link-card" href="https://gitlab.com/ase/ase" target="_blank" rel="noopener noreferrer">
-                        <span>🧩 Código-fonte</span>
+                        <span data-i18n-text="detalhe.link.codigo">🧩 Código-fonte</span>
                         <span class="domain">gitlab.com</span>
                     </a>
                     <a class="link-card" href="https://doi.org/10.1088/1361-648X/aa680e" target="_blank" rel="noopener noreferrer">
-                        <span>📄 Publicação / Citação</span>
+                        <span data-i18n-text="detalhe.link.publicacao">📄 Publicação / Citação</span>
                         <span class="domain">doi.org</span>
                     </a>
                     </div>
                 </div>
 
-                <p class="aviso">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
+                <p class="aviso" data-i18n="detalhe.verificado">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
             </div>
         </div>
     </div>
 <footer class="site-footer">
-                    <span>Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
-                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;">Desenvolvido pelo Pople Computational Chemistry</div>
+                    <span data-i18n="rodape.sugerirSub">Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
+                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;"><span data-i18n-text="rodape.credito">Desenvolvido pelo Pople Computational Chemistry Laboratory</span></div>
                 </footer>
+<script src="../i18n.js"></script>
+<script>I18N.init();</script>
 </body>
 </html>

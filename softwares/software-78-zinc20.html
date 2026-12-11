@@ -60,70 +60,80 @@
         .aviso { margin-top: 1.5rem; font-size: 0.85rem; color: #777; background: #f0f4ff; border: 1px solid #e1e8ff; border-radius: 8px; padding: 0.9rem 1.1rem; }
         .website-link { display: inline-flex; align-items: center; gap: 0.5rem; background: #1a2a6c; color: white; padding: 0.8rem 1.5rem; border-radius: 6px; text-decoration: none; font-weight: 600; transition: background 0.2s; }
         .website-link:hover { background: #1a2a6c; }
+        html[lang="en"] .tr-pt { display: none; }
+        html:not([lang="en"]) .tr-en { display: none; }
         @media (max-width: 768px) { .container { padding: 1rem; } header h1 { font-size: 1.8rem; } .detail-body { padding: 1.25rem; } .recursos { grid-template-columns: 1fr; } }
         .site-footer { width: 100%; margin: 0 auto; padding: 0 clamp(1rem, 2.5vw, 3rem) 2.5rem; display: flex; flex-direction: column; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: #1a2a6c; text-align: center; }
     </style>
 </head>
 <body>
     <header>
-        <h1><a href="../index.html" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;">CompMol</a></h1>
-        <p>Portal de Aplicações Computacionais Moleculares</p>
+        <h1><a href="../index.html" data-i18n-aria-label="marca.voltarAria" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;"><span data-i18n="marca.nome">CompMol</span></a></h1>
+        <p data-i18n="marca.tagline">Portal de Aplicações Computacionais Moleculares</p>
     </header>
 
     <div class="container">
         <div class="nav-back">
-            <a href="../index.html">← Voltar à lista de softwares</a>
+            <a href="../index.html" data-i18n-text="acao.voltar">← Voltar à lista de softwares</a>
         </div>
 
         <div class="software-detail">
             <div class="detail-header">
                 <h2>ZINC20</h2>
-                <p class="detail-subtitle">Biblioteca ultragrande de compostos prontos para docking e triagem virtual.</p>
+                <p class="detail-subtitle tr-pt" lang="pt-BR">Biblioteca ultragrande de compostos prontos para docking e triagem virtual.</p>
+                    <p class="detail-subtitle tr-en" lang="en">Ultralarge library of compounds ready for docking and virtual screening.</p>
                 <div class="detail-meta">
-                    <span class="badge badge-area">Bases de Dados e Portais</span>
-                    <span class="badge badge-price price-free">Gratuito / Open Source</span>
-                    <span class="badge badge-applicability app-web">Web / Nuvem</span>
+                    <span class="badge badge-area" data-i18n-text="area.bases-dados">Bases de Dados e Portais</span>
+                    <span class="badge badge-price price-free" data-i18n-text="preco.free">Gratuito / Open Source</span>
+                    <span class="badge badge-applicability app-web" data-i18n-text="app.web">Web / Nuvem</span>
                 </div>
             </div>
 
             <div class="detail-body">
                 <div class="grid-info">
                     <div class="info-card">
-                        <h4>Área de Estudo</h4>
-                        <p>Bases de Dados e Portais</p>
+                        <h4 data-i18n-text="detalhe.secao.area">Área de Estudo</h4>
+                        <p data-i18n-text="area.bases-dados">Bases de Dados e Portais</p>
                     </div>
                     <div class="info-card">
-                        <h4>Licença</h4>
-                        <p>Gratuito para acesso e uso</p>
+                        <h4 data-i18n-text="detalhe.secao.licenca">Licença</h4>
+                        <p class="tr-pt" lang="pt-BR">Gratuito para acesso e uso</p>
+                    <p class="tr-en" lang="en">Free to access and use</p>
                     </div>
                     <div class="info-card">
-                        <h4>Preço para Uso</h4>
-                        <p>Gratuito / Open Source</p>
+                        <h4 data-i18n-text="detalhe.secao.preco">Preço para Uso</h4>
+                        <p data-i18n-text="preco.free">Gratuito / Open Source</p>
                     </div>
                     <div class="info-card">
-                        <h4>Plataformas</h4>
+                        <h4 data-i18n-text="detalhe.secao.plataformas">Plataformas</h4>
                         <p>Web</p>
                     </div>
                 </div>
 
                 <div class="info-section">
-                    <h3>Visão Geral</h3>
-                    <p>O ZINC20 organiza centenas de milhões de compostos comercialmente disponíveis, anotando-os por classes química e biológica, filtros de propriedade e blocos de montagem, e os oferece em formatos prontos para docking em 2D e conformeros 3D pré-feitos. A busca é por subestrutura, similaridade, texto e propriedades, com download em lote — o que o torna etapa inicial comum em campanhas de descoberta antes de qualquer cálculo.</p>
+                    <h3 data-i18n-text="detalhe.secao.visao">Visão Geral</h3>
+                    <p class="tr-pt" lang="pt-BR">O ZINC20 organiza centenas de milhões de compostos comercialmente disponíveis, anotando-os por classes química e biológica, filtros de propriedade e blocos de montagem, e os oferece em formatos prontos para docking em 2D e conformeros 3D pré-feitos. A busca é por subestrutura, similaridade, texto e propriedades, com download em lote — o que o torna etapa inicial comum em campanhas de descoberta antes de qualquer cálculo.</p>
+                    <p class="tr-en" lang="en">ZINC20 organizes hundreds of millions of commercially available compounds, annotating them by chemical and biological classes, property filters and building blocks, and offers them in formats ready for 2D docking and pre-built 3D conformers. Search is by substructure, similarity, text and properties, with batch download — which makes it a common initial step in discovery campaigns before any calculation.</p>
                 </div>
 
                 <div class="info-section">
-                    <h3>Principais Recursos</h3>
+                    <h3 data-i18n-text="detalhe.secao.recursos">Principais Recursos</h3>
                     <ul class="recursos">
-                        <li>Bibliotecas de compostos disponíveis para compra</li>
-                        <li>Conformeros 3D preparados para docking</li>
-                        <li>Busca por subestrutura e similaridade</li>
-                        <li>Filtros de propriedade e de reagrupamento</li>
-                        <li>Download em lote por transação de compra</li>
+                        <li class="tr-pt" lang="pt-BR">Bibliotecas de compostos disponíveis para compra</li>
+                    <li class="tr-en" lang="en">Libraries of compounds available for purchase</li>
+                        <li class="tr-pt" lang="pt-BR">Conformeros 3D preparados para docking</li>
+                    <li class="tr-en" lang="en">3D conformers prepared for docking</li>
+                        <li class="tr-pt" lang="pt-BR">Busca por subestrutura e similaridade</li>
+                    <li class="tr-en" lang="en">Search by substructure and similarity</li>
+                        <li class="tr-pt" lang="pt-BR">Filtros de propriedade e de reagrupamento</li>
+                    <li class="tr-en" lang="en">Property and regrouping filters</li>
+                        <li class="tr-pt" lang="pt-BR">Download em lote por transação de compra</li>
+                    <li class="tr-en" lang="en">Batch download per purchase transaction</li>
                     </ul>
                 </div>
 
                 <div class="info-section">
-                    <h3>Tags</h3>
+                    <h3 data-i18n-text="detalhe.secao.tags">Tags</h3>
                     <div class="tags">
                         <span class="tag">Banco de dados</span>
                         <span class="tag">Docking</span>
@@ -134,32 +144,34 @@
                 </div>
 
                 <div class="info-section">
-                    <h3>Como citar</h3>
+                    <h3 data-i18n-text="detalhe.secao.citar">Como Citar</h3>
                     <div class="citacao">
                         <p>Irwin, J. J.; Tang, K. G.; Young, J. et al. ZINC20: A Free Ultralarge-Scale Chemical Database for Ligand Discovery. Journal of Chemical Information and Modeling, 2020, v. 60, p. 6065-6073. &nbsp;<a href="https://doi.org/10.1021/acs.jcim.0c00675" target="_blank" rel="noopener noreferrer">DOI</a></p>
                     </div>
                 </div>
                 <div class="info-section">
-                    <h3>Links Úteis</h3>
+                    <h3 data-i18n-text="detalhe.secao.links">Links Úteis</h3>
                     <div class="links-grid">
                     <a class="link-card" href="https://zinc20.docking.org/" target="_blank" rel="noopener noreferrer">
-                        <span>🔗 Site Oficial</span>
+                        <span data-i18n-text="detalhe.link.site">🔗 Site Oficial</span>
                         <span class="domain">zinc20.docking.org</span>
                     </a>
                     <a class="link-card" href="https://doi.org/10.1021/acs.jcim.0c00675" target="_blank" rel="noopener noreferrer">
-                        <span>📄 Publicação / Citação</span>
+                        <span data-i18n-text="detalhe.link.publicacao">📄 Publicação / Citação</span>
                         <span class="domain">doi.org</span>
                     </a>
                     </div>
                 </div>
 
-                <p class="aviso">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
+                <p class="aviso" data-i18n="detalhe.verificado">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
             </div>
         </div>
     </div>
 <footer class="site-footer">
-                    <span>Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
-                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;">Desenvolvido pelo Pople Computational Chemistry</div>
+                    <span data-i18n="rodape.sugerirSub">Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
+                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;"><span data-i18n-text="rodape.credito">Desenvolvido pelo Pople Computational Chemistry Laboratory</span></div>
                 </footer>
+<script src="../i18n.js"></script>
+<script>I18N.init();</script>
 </body>
 </html>

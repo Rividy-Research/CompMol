@@ -60,73 +60,85 @@
         .aviso { margin-top: 1.5rem; font-size: 0.85rem; color: #777; background: #f0f4ff; border: 1px solid #e1e8ff; border-radius: 8px; padding: 0.9rem 1.1rem; }
         .website-link { display: inline-flex; align-items: center; gap: 0.5rem; background: #1a2a6c; color: white; padding: 0.8rem 1.5rem; border-radius: 6px; text-decoration: none; font-weight: 600; transition: background 0.2s; }
         .website-link:hover { background: #1a2a6c; }
+        html[lang="en"] .tr-pt { display: none; }
+        html:not([lang="en"]) .tr-en { display: none; }
         @media (max-width: 768px) { .container { padding: 1rem; } header h1 { font-size: 1.8rem; } .detail-body { padding: 1.25rem; } .recursos { grid-template-columns: 1fr; } }
         .site-footer { width: 100%; margin: 0 auto; padding: 0 clamp(1rem, 2.5vw, 3rem) 2.5rem; display: flex; flex-direction: column; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: #1a2a6c; text-align: center; }
     </style>
 </head>
 <body>
     <header>
-        <h1><a href="../index.html" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;">CompMol</a></h1>
-        <p>Portal de Aplicações Computacionais Moleculares</p>
+        <h1><a href="../index.html" data-i18n-aria-label="marca.voltarAria" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;"><span data-i18n="marca.nome">CompMol</span></a></h1>
+        <p data-i18n="marca.tagline">Portal de Aplicações Computacionais Moleculares</p>
     </header>
 
     <div class="container">
         <div class="nav-back">
-            <a href="../index.html">← Voltar à lista de softwares</a>
+            <a href="../index.html" data-i18n-text="acao.voltar">← Voltar à lista de softwares</a>
         </div>
 
         <div class="software-detail">
             <div class="detail-header">
                 <h2>ChemDraw</h2>
-                <p class="detail-subtitle">Software comercial para desenho de estruturas químicas e reações, amplamente usado em publicações acadêmicas.</p>
+                <p class="detail-subtitle tr-pt" lang="pt-BR">Software comercial para desenho de estruturas químicas e reações, amplamente usado em publicações acadêmicas.</p>
+                    <p class="detail-subtitle tr-en" lang="en">Commercial software for drawing chemical structures and reactions, widely used in academic publications.</p>
                 <div class="detail-meta">
-                    <span class="badge badge-area">Quimioinformática</span>
-                    <span class="badge badge-price price-paid">Pago / Comercial</span>
-                    <span class="badge badge-applicability app-desktop">Desktop (Win/Mac/Linux)</span>
-                    <span class="badge badge-applicability app-web">Web / Nuvem</span>
+                    <span class="badge badge-area" data-i18n-text="area.quimioinformatica">Quimioinformática</span>
+                    <span class="badge badge-price price-paid" data-i18n-text="preco.paid">Pago / Comercial</span>
+                    <span class="badge badge-applicability app-desktop" data-i18n-text="app.desktop">Desktop</span>
+                    <span class="badge badge-applicability app-web" data-i18n-text="app.web">Web / Nuvem</span>
                 </div>
             </div>
 
             <div class="detail-body">
                 <div class="grid-info">
                     <div class="info-card">
-                        <h4>Área de Estudo</h4>
-                        <p>Quimioinformática</p>
+                        <h4 data-i18n-text="detalhe.secao.area">Área de Estudo</h4>
+                        <p data-i18n-text="area.quimioinformatica">Quimioinformática</p>
                     </div>
                     <div class="info-card">
-                        <h4>Licença</h4>
-                        <p>Comercial</p>
+                        <h4 data-i18n-text="detalhe.secao.licenca">Licença</h4>
+                        <p class="tr-pt" lang="pt-BR">Comercial</p>
+                    <p class="tr-en" lang="en">Commercial</p>
                     </div>
                     <div class="info-card">
-                        <h4>Preço para Uso</h4>
-                        <p>Pago / Comercial</p>
+                        <h4 data-i18n-text="detalhe.secao.preco">Preço para Uso</h4>
+                        <p data-i18n-text="preco.paid">Pago / Comercial</p>
                     </div>
                     <div class="info-card">
-                        <h4>Plataformas</h4>
+                        <h4 data-i18n-text="detalhe.secao.plataformas">Plataformas</h4>
                         <p>Windows, macOS</p>
                     </div>
                 </div>
 
                 <div class="info-section">
-                    <h3>Visão Geral</h3>
-                    <p>Software comercial de desenho químico da Revvity Signals Software: a URL antiga da PerkinElmer retorna 404 e o produto hoje pertence à Revvity. Reúne ferramentas de desenho e edição para criar estruturas e reações, com opções desktop e em nuvem, destinado a químicos que produzem figuras e esquemas reacionais para publicação.</p>
+                    <h3 data-i18n-text="detalhe.secao.visao">Visão Geral</h3>
+                    <p class="tr-pt" lang="pt-BR">Software comercial de desenho químico da Revvity Signals Software: a URL antiga da PerkinElmer retorna 404 e o produto hoje pertence à Revvity. Reúne ferramentas de desenho e edição para criar estruturas e reações, com opções desktop e em nuvem, destinado a químicos que produzem figuras e esquemas reacionais para publicação.</p>
+                    <p class="tr-en" lang="en">Commercial chemical drawing software from Revvity Signals Software: the old PerkinElmer URL returns 404 and the product today belongs to Revvity. It gathers drawing and editing tools to create structures and reactions, with desktop and cloud options, aimed at chemists who produce figures and reaction schemes for publication.</p>
                 </div>
 
                 <div class="info-section">
-                    <h3>Principais Recursos</h3>
+                    <h3 data-i18n-text="detalhe.secao.recursos">Principais Recursos</h3>
                     <ul class="recursos">
-                        <li>Ferramentas de desenho e edição de estruturas e reações</li>
-                        <li>Name-to-Structure e Structure-to-Name</li>
-                        <li>Previsão de RMN de 1H e 13C e de pKa (edições Professional)</li>
-                        <li>Análise e checagem de estruturas com percepção estereoquímica</li>
-                        <li>Ferramentas de fragmentação por massas</li>
-                        <li>Coleções de moléculas e reações na nuvem</li>
-                        <li>Conexão do canvas a bases científicas como SciFinder e Reaxys</li>
+                        <li class="tr-pt" lang="pt-BR">Ferramentas de desenho e edição de estruturas e reações</li>
+                    <li class="tr-en" lang="en">Drawing and editing tools for structures and reactions</li>
+                        <li class="tr-pt" lang="pt-BR">Name-to-Structure e Structure-to-Name</li>
+                    <li class="tr-en" lang="en">Name-to-Structure and Structure-to-Name</li>
+                        <li class="tr-pt" lang="pt-BR">Previsão de RMN de 1H e 13C e de pKa (edições Professional)</li>
+                    <li class="tr-en" lang="en">Prediction of 1H and 13C NMR and of pKa (Professional editions)</li>
+                        <li class="tr-pt" lang="pt-BR">Análise e checagem de estruturas com percepção estereoquímica</li>
+                    <li class="tr-en" lang="en">Structure analysis and checking with stereochemical perception</li>
+                        <li class="tr-pt" lang="pt-BR">Ferramentas de fragmentação por massas</li>
+                    <li class="tr-en" lang="en">Fragmentation tools by masses</li>
+                        <li class="tr-pt" lang="pt-BR">Coleções de moléculas e reações na nuvem</li>
+                    <li class="tr-en" lang="en">Cloud collections of molecules and reactions</li>
+                        <li class="tr-pt" lang="pt-BR">Conexão do canvas a bases científicas como SciFinder e Reaxys</li>
+                    <li class="tr-en" lang="en">Connection of the canvas to scientific databases such as SciFinder and Reaxys</li>
                     </ul>
                 </div>
 
                 <div class="info-section">
-                    <h3>Tags</h3>
+                    <h3 data-i18n-text="detalhe.secao.tags">Tags</h3>
                     <div class="tags">
                         <span class="tag">Desenho Químico</span>
                         <span class="tag">Reações</span>
@@ -135,38 +147,40 @@
                 </div>
 
                 <div class="info-section">
-                    <h3>Links Úteis</h3>
+                    <h3 data-i18n-text="detalhe.secao.links">Links Úteis</h3>
                     <div class="links-grid">
                     <a class="link-card" href="https://revvitysignals.com/products/research/chemdraw" target="_blank" rel="noopener noreferrer">
-                        <span>🔗 Site Oficial</span>
+                        <span data-i18n-text="detalhe.link.site">🔗 Site Oficial</span>
                         <span class="domain">revvitysignals.com</span>
                     </a>
                     <a class="link-card" href="https://connect.revvitysignals.com/sitesubscription/" target="_blank" rel="noopener noreferrer">
-                        <span>⬇️ Download / Instalação</span>
+                        <span data-i18n-text="detalhe.link.download">⬇️ Download / Instalação</span>
                         <span class="domain">connect.revvitysignals.com</span>
                     </a>
                     <a class="link-card" href="https://support.revvitysignals.com/hc/en-us/articles/9130327027220-ChemDraw-Where-can-I-find-the-User-Guide-for-ChemDraw" target="_blank" rel="noopener noreferrer">
-                        <span>📖 Documentação</span>
+                        <span data-i18n-text="detalhe.link.documentacao">📖 Documentação</span>
                         <span class="domain">support.revvitysignals.com</span>
                     </a>
                     <a class="link-card" href="https://support.revvitysignals.com/hc/en-us/articles/39632645717396-How-to-get-started-with-ChemDraw-as-a-University-Student" target="_blank" rel="noopener noreferrer">
-                        <span>🎓 Tutoriais</span>
+                        <span data-i18n-text="detalhe.link.tutorial">🎓 Tutoriais</span>
                         <span class="domain">support.revvitysignals.com</span>
                     </a>
                     <a class="link-card" href="https://support.revvitysignals.com/hc/en-us/sections/360010804431-ChemDraw-ChemOffice-Products" target="_blank" rel="noopener noreferrer">
-                        <span>💬 Suporte / Comunidade</span>
+                        <span data-i18n-text="detalhe.link.suporte">💬 Suporte / Comunidade</span>
                         <span class="domain">support.revvitysignals.com</span>
                     </a>
                     </div>
                 </div>
 
-                <p class="aviso">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
+                <p class="aviso" data-i18n="detalhe.verificado">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
             </div>
         </div>
     </div>
 <footer class="site-footer">
-                    <span>Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
-                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;">Desenvolvido pelo Pople Computational Chemistry</div>
+                    <span data-i18n="rodape.sugerirSub">Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
+                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;"><span data-i18n-text="rodape.credito">Desenvolvido pelo Pople Computational Chemistry Laboratory</span></div>
                 </footer>
+<script src="../i18n.js"></script>
+<script>I18N.init();</script>
 </body>
 </html>

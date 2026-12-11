@@ -60,70 +60,80 @@
         .aviso { margin-top: 1.5rem; font-size: 0.85rem; color: #777; background: #f0f4ff; border: 1px solid #e1e8ff; border-radius: 8px; padding: 0.9rem 1.1rem; }
         .website-link { display: inline-flex; align-items: center; gap: 0.5rem; background: #1a2a6c; color: white; padding: 0.8rem 1.5rem; border-radius: 6px; text-decoration: none; font-weight: 600; transition: background 0.2s; }
         .website-link:hover { background: #1a2a6c; }
+        html[lang="en"] .tr-pt { display: none; }
+        html:not([lang="en"]) .tr-en { display: none; }
         @media (max-width: 768px) { .container { padding: 1rem; } header h1 { font-size: 1.8rem; } .detail-body { padding: 1.25rem; } .recursos { grid-template-columns: 1fr; } }
         .site-footer { width: 100%; margin: 0 auto; padding: 0 clamp(1rem, 2.5vw, 3rem) 2.5rem; display: flex; flex-direction: column; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: #1a2a6c; text-align: center; }
     </style>
 </head>
 <body>
     <header>
-        <h1><a href="../index.html" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;">CompMol</a></h1>
-        <p>Portal de Aplicações Computacionais Moleculares</p>
+        <h1><a href="../index.html" data-i18n-aria-label="marca.voltarAria" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;"><span data-i18n="marca.nome">CompMol</span></a></h1>
+        <p data-i18n="marca.tagline">Portal de Aplicações Computacionais Moleculares</p>
     </header>
 
     <div class="container">
         <div class="nav-back">
-            <a href="../index.html">← Voltar à lista de softwares</a>
+            <a href="../index.html" data-i18n-text="acao.voltar">← Voltar à lista de softwares</a>
         </div>
 
         <div class="software-detail">
             <div class="detail-header">
                 <h2>BindingDB</h2>
-                <p class="detail-subtitle">Base de dados de afinidades de ligação proteína-ligante medida experimentalmente.</p>
+                <p class="detail-subtitle tr-pt" lang="pt-BR">Base de dados de afinidades de ligação proteína-ligante medida experimentalmente.</p>
+                    <p class="detail-subtitle tr-en" lang="en">Database of experimentally measured protein-ligand binding affinities.</p>
                 <div class="detail-meta">
-                    <span class="badge badge-area">Bases de Dados e Portais</span>
-                    <span class="badge badge-price price-free">Gratuito / Open Source</span>
-                    <span class="badge badge-applicability app-web">Web / Nuvem</span>
+                    <span class="badge badge-area" data-i18n-text="area.bases-dados">Bases de Dados e Portais</span>
+                    <span class="badge badge-price price-free" data-i18n-text="preco.free">Gratuito / Open Source</span>
+                    <span class="badge badge-applicability app-web" data-i18n-text="app.web">Web / Nuvem</span>
                 </div>
             </div>
 
             <div class="detail-body">
                 <div class="grid-info">
                     <div class="info-card">
-                        <h4>Área de Estudo</h4>
-                        <p>Bases de Dados e Portais</p>
+                        <h4 data-i18n-text="detalhe.secao.area">Área de Estudo</h4>
+                        <p data-i18n-text="area.bases-dados">Bases de Dados e Portais</p>
                     </div>
                     <div class="info-card">
-                        <h4>Licença</h4>
-                        <p>CC BY 3.0 (registros derivados de outras fontes seguem a licença original, como CC BY-SA do ChEMBL)</p>
+                        <h4 data-i18n-text="detalhe.secao.licenca">Licença</h4>
+                        <p class="tr-pt" lang="pt-BR">CC BY 3.0 (registros derivados de outras fontes seguem a licença original, como CC BY-SA do ChEMBL)</p>
+                    <p class="tr-en" lang="en">CC BY 3.0 (records derived from other sources follow the original license, such as the CC BY-SA of ChEMBL)</p>
                     </div>
                     <div class="info-card">
-                        <h4>Preço para Uso</h4>
-                        <p>Gratuito / Open Source</p>
+                        <h4 data-i18n-text="detalhe.secao.preco">Preço para Uso</h4>
+                        <p data-i18n-text="preco.free">Gratuito / Open Source</p>
                     </div>
                     <div class="info-card">
-                        <h4>Plataformas</h4>
+                        <h4 data-i18n-text="detalhe.secao.plataformas">Plataformas</h4>
                         <p>Web</p>
                     </div>
                 </div>
 
                 <div class="info-section">
-                    <h3>Visão Geral</h3>
-                    <p>O BindingDB cataloga constantes de ligação e inibição (Ki, IC50, Kd, eficiência de inibição) para interações proteína-ligante extraídas de literatura e de depósitos diretos de laboratórios, associando alvos, compostos e ensaios. É muito usado para calibrar e validar funções de pontuação de docking, montar séries SAR e definir pontos de corte em triagem virtual, com busca por composto, alvo ou faixa de atividade e download dos dados.</p>
+                    <h3 data-i18n-text="detalhe.secao.visao">Visão Geral</h3>
+                    <p class="tr-pt" lang="pt-BR">O BindingDB cataloga constantes de ligação e inibição (Ki, IC50, Kd, eficiência de inibição) para interações proteína-ligante extraídas de literatura e de depósitos diretos de laboratórios, associando alvos, compostos e ensaios. É muito usado para calibrar e validar funções de pontuação de docking, montar séries SAR e definir pontos de corte em triagem virtual, com busca por composto, alvo ou faixa de atividade e download dos dados.</p>
+                    <p class="tr-en" lang="en">BindingDB catalogs binding and inhibition constants (Ki, IC50, Kd, inhibition efficiency) for protein-ligand interactions extracted from the literature and from direct deposits by laboratories, linking targets, compounds and assays. It is widely used to calibrate and validate docking scoring functions, assemble SAR series and set cutoffs in virtual screening, with search by compound, target or activity range and download of the data.</p>
                 </div>
 
                 <div class="info-section">
-                    <h3>Principais Recursos</h3>
+                    <h3 data-i18n-text="detalhe.secao.recursos">Principais Recursos</h3>
                     <ul class="recursos">
-                        <li>Medidas de afinidade Ki, IC50 e Kd anotadas</li>
-                        <li>Busca por composto, alvo e faixa de atividade</li>
-                        <li>Download de subconjuntos em planilha</li>
-                        <li>Referência para calibração de pontuação de docking</li>
-                        <li>Curadoria a partir de literatura e depósitos</li>
+                        <li class="tr-pt" lang="pt-BR">Medidas de afinidade Ki, IC50 e Kd anotadas</li>
+                    <li class="tr-en" lang="en">Annotated Ki, IC50 and Kd affinity measurements</li>
+                        <li class="tr-pt" lang="pt-BR">Busca por composto, alvo e faixa de atividade</li>
+                    <li class="tr-en" lang="en">Search by compound, target and activity range</li>
+                        <li class="tr-pt" lang="pt-BR">Download de subconjuntos em planilha</li>
+                    <li class="tr-en" lang="en">Download of subsets in a spreadsheet</li>
+                        <li class="tr-pt" lang="pt-BR">Referência para calibração de pontuação de docking</li>
+                    <li class="tr-en" lang="en">Reference for docking scoring calibration</li>
+                        <li class="tr-pt" lang="pt-BR">Curadoria a partir de literatura e depósitos</li>
+                    <li class="tr-en" lang="en">Curation from the literature and deposits</li>
                     </ul>
                 </div>
 
                 <div class="info-section">
-                    <h3>Tags</h3>
+                    <h3 data-i18n-text="detalhe.secao.tags">Tags</h3>
                     <div class="tags">
                         <span class="tag">Banco de dados</span>
                         <span class="tag">Ki</span>
@@ -134,30 +144,32 @@
                 </div>
 
                 <div class="info-section">
-                    <h3>Links Úteis</h3>
+                    <h3 data-i18n-text="detalhe.secao.links">Links Úteis</h3>
                     <div class="links-grid">
                     <a class="link-card" href="https://www.bindingdb.org/" target="_blank" rel="noopener noreferrer">
-                        <span>🔗 Site Oficial</span>
+                        <span data-i18n-text="detalhe.link.site">🔗 Site Oficial</span>
                         <span class="domain">bindingdb.org</span>
                     </a>
                     <a class="link-card" href="https://www.bindingdb.org/rwd/bind/info.jsp" target="_blank" rel="noopener noreferrer">
-                        <span>📖 Documentação</span>
+                        <span data-i18n-text="detalhe.link.documentacao">📖 Documentação</span>
                         <span class="domain">bindingdb.org</span>
                     </a>
                     <a class="link-card" href="https://doi.org/10.1093/nar/gkae1075" target="_blank" rel="noopener noreferrer">
-                        <span>📄 Publicação / Citação</span>
+                        <span data-i18n-text="detalhe.link.publicacao">📄 Publicação / Citação</span>
                         <span class="domain">doi.org</span>
                     </a>
                     </div>
                 </div>
 
-                <p class="aviso">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
+                <p class="aviso" data-i18n="detalhe.verificado">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
             </div>
         </div>
     </div>
 <footer class="site-footer">
-                    <span>Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
-                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;">Desenvolvido pelo Pople Computational Chemistry</div>
+                    <span data-i18n="rodape.sugerirSub">Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
+                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;"><span data-i18n-text="rodape.credito">Desenvolvido pelo Pople Computational Chemistry Laboratory</span></div>
                 </footer>
+<script src="../i18n.js"></script>
+<script>I18N.init();</script>
 </body>
 </html>

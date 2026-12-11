@@ -60,72 +60,83 @@
         .aviso { margin-top: 1.5rem; font-size: 0.85rem; color: #777; background: #f0f4ff; border: 1px solid #e1e8ff; border-radius: 8px; padding: 0.9rem 1.1rem; }
         .website-link { display: inline-flex; align-items: center; gap: 0.5rem; background: #1a2a6c; color: white; padding: 0.8rem 1.5rem; border-radius: 6px; text-decoration: none; font-weight: 600; transition: background 0.2s; }
         .website-link:hover { background: #1a2a6c; }
+        html[lang="en"] .tr-pt { display: none; }
+        html:not([lang="en"]) .tr-en { display: none; }
         @media (max-width: 768px) { .container { padding: 1rem; } header h1 { font-size: 1.8rem; } .detail-body { padding: 1.25rem; } .recursos { grid-template-columns: 1fr; } }
         .site-footer { width: 100%; margin: 0 auto; padding: 0 clamp(1rem, 2.5vw, 3rem) 2.5rem; display: flex; flex-direction: column; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: #1a2a6c; text-align: center; }
     </style>
 </head>
 <body>
     <header>
-        <h1><a href="../index.html" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;">CompMol</a></h1>
-        <p>Portal de Aplicações Computacionais Moleculares</p>
+        <h1><a href="../index.html" data-i18n-aria-label="marca.voltarAria" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;"><span data-i18n="marca.nome">CompMol</span></a></h1>
+        <p data-i18n="marca.tagline">Portal de Aplicações Computacionais Moleculares</p>
     </header>
 
     <div class="container">
         <div class="nav-back">
-            <a href="../index.html">← Voltar à lista de softwares</a>
+            <a href="../index.html" data-i18n-text="acao.voltar">← Voltar à lista de softwares</a>
         </div>
 
         <div class="software-detail">
             <div class="detail-header">
                 <h2>OpenMM</h2>
-                <p class="detail-subtitle">Biblioteca Python para simulações de dinâmica molecular com aceleração por GPU.</p>
+                <p class="detail-subtitle tr-pt" lang="pt-BR">Biblioteca Python para simulações de dinâmica molecular com aceleração por GPU.</p>
+                    <p class="detail-subtitle tr-en" lang="en">Python library for molecular dynamics simulations with GPU acceleration.</p>
                 <div class="detail-meta">
-                    <span class="badge badge-area">Dinâmica Molecular</span>
-                    <span class="badge badge-price price-free">Gratuito / Open Source</span>
-                    <span class="badge badge-applicability app-python">Python / Biblioteca</span>
-                    <span class="badge badge-applicability app-desktop">Desktop (Win/Mac/Linux)</span>
+                    <span class="badge badge-area" data-i18n-text="area.dinamica-molecular">Dinâmica Molecular</span>
+                    <span class="badge badge-price price-free" data-i18n-text="preco.free">Gratuito / Open Source</span>
+                    <span class="badge badge-applicability app-python" data-i18n-text="app.python">Python / Biblioteca</span>
+                    <span class="badge badge-applicability app-desktop" data-i18n-text="app.desktop">Desktop</span>
                 </div>
             </div>
 
             <div class="detail-body">
                 <div class="grid-info">
                     <div class="info-card">
-                        <h4>Área de Estudo</h4>
-                        <p>Dinâmica Molecular</p>
+                        <h4 data-i18n-text="detalhe.secao.area">Área de Estudo</h4>
+                        <p data-i18n-text="area.dinamica-molecular">Dinâmica Molecular</p>
                     </div>
                     <div class="info-card">
-                        <h4>Licença</h4>
-                        <p>MIT ou GNU LGPL (maior parte do código)</p>
+                        <h4 data-i18n-text="detalhe.secao.licenca">Licença</h4>
+                        <p class="tr-pt" lang="pt-BR">MIT ou GNU LGPL (maior parte do código)</p>
+                    <p class="tr-en" lang="en">MIT or GNU LGPL (most of the code)</p>
                     </div>
                     <div class="info-card">
-                        <h4>Preço para Uso</h4>
-                        <p>Gratuito / Open Source</p>
+                        <h4 data-i18n-text="detalhe.secao.preco">Preço para Uso</h4>
+                        <p data-i18n-text="preco.free">Gratuito / Open Source</p>
                     </div>
                     <div class="info-card">
-                        <h4>Plataformas</h4>
+                        <h4 data-i18n-text="detalhe.secao.plataformas">Plataformas</h4>
                         <p>Linux, macOS, Windows</p>
                     </div>
                 </div>
 
                 <div class="info-section">
-                    <h3>Visão Geral</h3>
-                    <p>Ferramenta de simulação molecular de alta performance e personalizável, que pode ser usada como aplicação autônoma ou como biblioteca embutida em outros programas. Oferece flexibilidade extrema, abertura e alto desempenho, especialmente em GPUs recentes.</p>
+                    <h3 data-i18n-text="detalhe.secao.visao">Visão Geral</h3>
+                    <p class="tr-pt" lang="pt-BR">Ferramenta de simulação molecular de alta performance e personalizável, que pode ser usada como aplicação autônoma ou como biblioteca embutida em outros programas. Oferece flexibilidade extrema, abertura e alto desempenho, especialmente em GPUs recentes.</p>
+                    <p class="tr-en" lang="en">High-performance and customizable molecular simulation tool, which can be used as a standalone application or as a library embedded in other programs. It offers extreme flexibility, openness and high performance, especially on recent GPUs.</p>
                 </div>
 
                 <div class="info-section">
-                    <h3>Principais Recursos</h3>
+                    <h3 data-i18n-text="detalhe.secao.recursos">Principais Recursos</h3>
                     <ul class="recursos">
-                        <li>Dinâmica molecular de alta performance, especialmente em GPU</li>
-                        <li>Plataformas CUDA, OpenCL, HIP, CPU e Reference</li>
-                        <li>Forças e integradores customizáveis</li>
-                        <li>Camada de aplicação e biblioteca de APIs</li>
-                        <li>APIs em Python, C++ e Fortran</li>
-                        <li>Potenciais de machine learning (OpenMM 8) e forças polarizáveis AMOEBA</li>
+                        <li class="tr-pt" lang="pt-BR">Dinâmica molecular de alta performance, especialmente em GPU</li>
+                    <li class="tr-en" lang="en">High-performance molecular dynamics, especially on GPU</li>
+                        <li class="tr-pt" lang="pt-BR">Plataformas CUDA, OpenCL, HIP, CPU e Reference</li>
+                    <li class="tr-en" lang="en">CUDA, OpenCL, HIP, CPU and Reference platforms</li>
+                        <li class="tr-pt" lang="pt-BR">Forças e integradores customizáveis</li>
+                    <li class="tr-en" lang="en">Customizable forces and integrators</li>
+                        <li class="tr-pt" lang="pt-BR">Camada de aplicação e biblioteca de APIs</li>
+                    <li class="tr-en" lang="en">Application layer and library of APIs</li>
+                        <li class="tr-pt" lang="pt-BR">APIs em Python, C++ e Fortran</li>
+                    <li class="tr-en" lang="en">APIs in Python, C++ and Fortran</li>
+                        <li class="tr-pt" lang="pt-BR">Potenciais de machine learning (OpenMM 8) e forças polarizáveis AMOEBA</li>
+                    <li class="tr-en" lang="en">Machine learning potentials (OpenMM 8) and polarizable AMOEBA forces</li>
                     </ul>
                 </div>
 
                 <div class="info-section">
-                    <h3>Tags</h3>
+                    <h3 data-i18n-text="detalhe.secao.tags">Tags</h3>
                     <div class="tags">
                         <span class="tag">Python</span>
                         <span class="tag">GPU</span>
@@ -134,52 +145,54 @@
                 </div>
 
                 <div class="info-section">
-                    <h3>Como citar</h3>
+                    <h3 data-i18n-text="detalhe.secao.citar">Como Citar</h3>
                     <div class="citacao">
                         <p>P. Eastman, R. Galvelis, R. P. Peláez et al. e T. E. Markland, OpenMM 8: Molecular Dynamics Simulation with Machine Learning Potentials, J. Phys. Chem. B 128(1), 109-116 (2024). &nbsp;<a href="https://doi.org/10.1021/acs.jpcb.3c06662" target="_blank" rel="noopener noreferrer">DOI</a></p>
                     </div>
                 </div>
                 <div class="info-section">
-                    <h3>Links Úteis</h3>
+                    <h3 data-i18n-text="detalhe.secao.links">Links Úteis</h3>
                     <div class="links-grid">
                     <a class="link-card" href="https://openmm.org" target="_blank" rel="noopener noreferrer">
-                        <span>🔗 Site Oficial</span>
+                        <span data-i18n-text="detalhe.link.site">🔗 Site Oficial</span>
                         <span class="domain">openmm.org</span>
                     </a>
                     <a class="link-card" href="https://docs.openmm.org/latest/userguide/application/01_getting_started.html" target="_blank" rel="noopener noreferrer">
-                        <span>⬇️ Download / Instalação</span>
+                        <span data-i18n-text="detalhe.link.download">⬇️ Download / Instalação</span>
                         <span class="domain">docs.openmm.org</span>
                     </a>
                     <a class="link-card" href="https://docs.openmm.org/latest/userguide/" target="_blank" rel="noopener noreferrer">
-                        <span>📖 Documentação</span>
+                        <span data-i18n-text="detalhe.link.documentacao">📖 Documentação</span>
                         <span class="domain">docs.openmm.org</span>
                     </a>
                     <a class="link-card" href="https://openmm.github.io/openmm-cookbook/" target="_blank" rel="noopener noreferrer">
-                        <span>🎓 Tutoriais</span>
+                        <span data-i18n-text="detalhe.link.tutorial">🎓 Tutoriais</span>
                         <span class="domain">openmm.github.io</span>
                     </a>
                     <a class="link-card" href="https://github.com/openmm/openmm/discussions" target="_blank" rel="noopener noreferrer">
-                        <span>💬 Suporte / Comunidade</span>
+                        <span data-i18n-text="detalhe.link.suporte">💬 Suporte / Comunidade</span>
                         <span class="domain">github.com</span>
                     </a>
                     <a class="link-card" href="https://github.com/openmm/openmm" target="_blank" rel="noopener noreferrer">
-                        <span>🧩 Código-fonte</span>
+                        <span data-i18n-text="detalhe.link.codigo">🧩 Código-fonte</span>
                         <span class="domain">github.com</span>
                     </a>
                     <a class="link-card" href="https://doi.org/10.1021/acs.jpcb.3c06662" target="_blank" rel="noopener noreferrer">
-                        <span>📄 Publicação / Citação</span>
+                        <span data-i18n-text="detalhe.link.publicacao">📄 Publicação / Citação</span>
                         <span class="domain">doi.org</span>
                     </a>
                     </div>
                 </div>
 
-                <p class="aviso">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
+                <p class="aviso" data-i18n="detalhe.verificado">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
             </div>
         </div>
     </div>
 <footer class="site-footer">
-                    <span>Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
-                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;">Desenvolvido pelo Pople Computational Chemistry</div>
+                    <span data-i18n="rodape.sugerirSub">Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
+                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;"><span data-i18n-text="rodape.credito">Desenvolvido pelo Pople Computational Chemistry Laboratory</span></div>
                 </footer>
+<script src="../i18n.js"></script>
+<script>I18N.init();</script>
 </body>
 </html>

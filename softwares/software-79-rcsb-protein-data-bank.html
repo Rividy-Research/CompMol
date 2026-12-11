@@ -60,70 +60,80 @@
         .aviso { margin-top: 1.5rem; font-size: 0.85rem; color: #777; background: #f0f4ff; border: 1px solid #e1e8ff; border-radius: 8px; padding: 0.9rem 1.1rem; }
         .website-link { display: inline-flex; align-items: center; gap: 0.5rem; background: #1a2a6c; color: white; padding: 0.8rem 1.5rem; border-radius: 6px; text-decoration: none; font-weight: 600; transition: background 0.2s; }
         .website-link:hover { background: #1a2a6c; }
+        html[lang="en"] .tr-pt { display: none; }
+        html:not([lang="en"]) .tr-en { display: none; }
         @media (max-width: 768px) { .container { padding: 1rem; } header h1 { font-size: 1.8rem; } .detail-body { padding: 1.25rem; } .recursos { grid-template-columns: 1fr; } }
         .site-footer { width: 100%; margin: 0 auto; padding: 0 clamp(1rem, 2.5vw, 3rem) 2.5rem; display: flex; flex-direction: column; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: #1a2a6c; text-align: center; }
     </style>
 </head>
 <body>
     <header>
-        <h1><a href="../index.html" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;">CompMol</a></h1>
-        <p>Portal de Aplicações Computacionais Moleculares</p>
+        <h1><a href="../index.html" data-i18n-aria-label="marca.voltarAria" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;"><span data-i18n="marca.nome">CompMol</span></a></h1>
+        <p data-i18n="marca.tagline">Portal de Aplicações Computacionais Moleculares</p>
     </header>
 
     <div class="container">
         <div class="nav-back">
-            <a href="../index.html">← Voltar à lista de softwares</a>
+            <a href="../index.html" data-i18n-text="acao.voltar">← Voltar à lista de softwares</a>
         </div>
 
         <div class="software-detail">
             <div class="detail-header">
                 <h2>RCSB Protein Data Bank</h2>
-                <p class="detail-subtitle">Repositório internacional de estruturas 3D de biomoléculas determinadas experimentalmente.</p>
+                <p class="detail-subtitle tr-pt" lang="pt-BR">Repositório internacional de estruturas 3D de biomoléculas determinadas experimentalmente.</p>
+                    <p class="detail-subtitle tr-en" lang="en">International repository of experimentally determined 3D structures of biomolecules.</p>
                 <div class="detail-meta">
-                    <span class="badge badge-area">Bases de Dados e Portais</span>
-                    <span class="badge badge-price price-free">Gratuito / Open Source</span>
-                    <span class="badge badge-applicability app-web">Web / Nuvem</span>
+                    <span class="badge badge-area" data-i18n-text="area.bases-dados">Bases de Dados e Portais</span>
+                    <span class="badge badge-price price-free" data-i18n-text="preco.free">Gratuito / Open Source</span>
+                    <span class="badge badge-applicability app-web" data-i18n-text="app.web">Web / Nuvem</span>
                 </div>
             </div>
 
             <div class="detail-body">
                 <div class="grid-info">
                     <div class="info-card">
-                        <h4>Área de Estudo</h4>
-                        <p>Bases de Dados e Portais</p>
+                        <h4 data-i18n-text="detalhe.secao.area">Área de Estudo</h4>
+                        <p data-i18n-text="area.bases-dados">Bases de Dados e Portais</p>
                     </div>
                     <div class="info-card">
-                        <h4>Licença</h4>
-                        <p>Dados em domínio público/CC0; software sob licenças abertas (MIT/Apache-2.0)</p>
+                        <h4 data-i18n-text="detalhe.secao.licenca">Licença</h4>
+                        <p class="tr-pt" lang="pt-BR">Dados em domínio público/CC0; software sob licenças abertas (MIT/Apache-2.0)</p>
+                    <p class="tr-en" lang="en">Data in the public domain/CC0; software under open licenses (MIT/Apache-2.0)</p>
                     </div>
                     <div class="info-card">
-                        <h4>Preço para Uso</h4>
-                        <p>Gratuito / Open Source</p>
+                        <h4 data-i18n-text="detalhe.secao.preco">Preço para Uso</h4>
+                        <p data-i18n-text="preco.free">Gratuito / Open Source</p>
                     </div>
                     <div class="info-card">
-                        <h4>Plataformas</h4>
+                        <h4 data-i18n-text="detalhe.secao.plataformas">Plataformas</h4>
                         <p>Web</p>
                     </div>
                 </div>
 
                 <div class="info-section">
-                    <h3>Visão Geral</h3>
-                    <p>O RCSB PDB é o nó americano da wwPDB e a interface mais usada para acessar estruturas biomoleculares determinadas por difração de raios X, RMN e criomicroscopia eletrônica. Além da busca por sequência, estrutura, ligante e entidade, oferece anotação de domínio, ligações, dados de validação, arquivos em mmCIF/PDB, superposição e ferramentas de análise, e serve de fonte para modelagem, docking e dinâmica molecular. O PDB-101 traz material didático para ensino de estrutura.</p>
+                    <h3 data-i18n-text="detalhe.secao.visao">Visão Geral</h3>
+                    <p class="tr-pt" lang="pt-BR">O RCSB PDB é o nó americano da wwPDB e a interface mais usada para acessar estruturas biomoleculares determinadas por difração de raios X, RMN e criomicroscopia eletrônica. Além da busca por sequência, estrutura, ligante e entidade, oferece anotação de domínio, ligações, dados de validação, arquivos em mmCIF/PDB, superposição e ferramentas de análise, e serve de fonte para modelagem, docking e dinâmica molecular. O PDB-101 traz material didático para ensino de estrutura.</p>
+                    <p class="tr-en" lang="en">RCSB PDB is the American node of the wwPDB and the most used interface to access biomolecular structures determined by X-ray diffraction, NMR and electron cryomicroscopy. In addition to search by sequence, structure, ligand and entity, it offers domain annotation, bindings, validation data, files in mmCIF/PDB, superposition and analysis tools, and serves as a source for modeling, docking and molecular dynamics. PDB-101 provides teaching materials for structure education.</p>
                 </div>
 
                 <div class="info-section">
-                    <h3>Principais Recursos</h3>
+                    <h3 data-i18n-text="detalhe.secao.recursos">Principais Recursos</h3>
                     <ul class="recursos">
-                        <li>Busca por sequência, estrutura, ligante e metadados</li>
-                        <li>Arquivos em mmCIF, PDB e formatos derivados</li>
-                        <li>Anotação de sítios, ligações e domínios</li>
-                        <li>Ferramentas de superposição e comparação</li>
-                        <li>PDB-101 com material de ensino</li>
+                        <li class="tr-pt" lang="pt-BR">Busca por sequência, estrutura, ligante e metadados</li>
+                    <li class="tr-en" lang="en">Search by sequence, structure, ligand and metadata</li>
+                        <li class="tr-pt" lang="pt-BR">Arquivos em mmCIF, PDB e formatos derivados</li>
+                    <li class="tr-en" lang="en">Files in mmCIF, PDB and derived formats</li>
+                        <li class="tr-pt" lang="pt-BR">Anotação de sítios, ligações e domínios</li>
+                    <li class="tr-en" lang="en">Annotation of sites, bindings and domains</li>
+                        <li class="tr-pt" lang="pt-BR">Ferramentas de superposição e comparação</li>
+                    <li class="tr-en" lang="en">Superposition and comparison tools</li>
+                        <li class="tr-pt" lang="pt-BR">PDB-101 com material de ensino</li>
+                    <li class="tr-en" lang="en">PDB-101 with teaching material</li>
                     </ul>
                 </div>
 
                 <div class="info-section">
-                    <h3>Tags</h3>
+                    <h3 data-i18n-text="detalhe.secao.tags">Tags</h3>
                     <div class="tags">
                         <span class="tag">Banco de dados</span>
                         <span class="tag">PDB</span>
@@ -134,40 +144,42 @@
                 </div>
 
                 <div class="info-section">
-                    <h3>Como citar</h3>
+                    <h3 data-i18n-text="detalhe.secao.citar">Como Citar</h3>
                     <div class="citacao">
                         <p>Berman, H. M.; Westbrook, J.; Feng, Z. et al. The Protein Data Bank. Nucleic Acids Research, 2000, v. 28, p. 235-242. &nbsp;<a href="https://doi.org/10.1093/nar/28.1.235" target="_blank" rel="noopener noreferrer">DOI</a></p>
                     </div>
                 </div>
                 <div class="info-section">
-                    <h3>Links Úteis</h3>
+                    <h3 data-i18n-text="detalhe.secao.links">Links Úteis</h3>
                     <div class="links-grid">
                     <a class="link-card" href="https://www.rcsb.org/" target="_blank" rel="noopener noreferrer">
-                        <span>🔗 Site Oficial</span>
+                        <span data-i18n-text="detalhe.link.site">🔗 Site Oficial</span>
                         <span class="domain">rcsb.org</span>
                     </a>
                     <a class="link-card" href="https://www.rcsb.org/pages/policies" target="_blank" rel="noopener noreferrer">
-                        <span>📖 Documentação</span>
+                        <span data-i18n-text="detalhe.link.documentacao">📖 Documentação</span>
                         <span class="domain">rcsb.org</span>
                     </a>
                     <a class="link-card" href="https://pdb101.rcsb.org/" target="_blank" rel="noopener noreferrer">
-                        <span>🎓 Tutoriais</span>
+                        <span data-i18n-text="detalhe.link.tutorial">🎓 Tutoriais</span>
                         <span class="domain">pdb101.rcsb.org</span>
                     </a>
                     <a class="link-card" href="https://doi.org/10.1093/nar/28.1.235" target="_blank" rel="noopener noreferrer">
-                        <span>📄 Publicação / Citação</span>
+                        <span data-i18n-text="detalhe.link.publicacao">📄 Publicação / Citação</span>
                         <span class="domain">doi.org</span>
                     </a>
                     </div>
                 </div>
 
-                <p class="aviso">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
+                <p class="aviso" data-i18n="detalhe.verificado">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
             </div>
         </div>
     </div>
 <footer class="site-footer">
-                    <span>Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
-                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;">Desenvolvido pelo Pople Computational Chemistry</div>
+                    <span data-i18n="rodape.sugerirSub">Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
+                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;"><span data-i18n-text="rodape.credito">Desenvolvido pelo Pople Computational Chemistry Laboratory</span></div>
                 </footer>
+<script src="../i18n.js"></script>
+<script>I18N.init();</script>
 </body>
 </html>

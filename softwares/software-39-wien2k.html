@@ -60,71 +60,81 @@
         .aviso { margin-top: 1.5rem; font-size: 0.85rem; color: #777; background: #f0f4ff; border: 1px solid #e1e8ff; border-radius: 8px; padding: 0.9rem 1.1rem; }
         .website-link { display: inline-flex; align-items: center; gap: 0.5rem; background: #1a2a6c; color: white; padding: 0.8rem 1.5rem; border-radius: 6px; text-decoration: none; font-weight: 600; transition: background 0.2s; }
         .website-link:hover { background: #1a2a6c; }
+        html[lang="en"] .tr-pt { display: none; }
+        html:not([lang="en"]) .tr-en { display: none; }
         @media (max-width: 768px) { .container { padding: 1rem; } header h1 { font-size: 1.8rem; } .detail-body { padding: 1.25rem; } .recursos { grid-template-columns: 1fr; } }
         .site-footer { width: 100%; margin: 0 auto; padding: 0 clamp(1rem, 2.5vw, 3rem) 2.5rem; display: flex; flex-direction: column; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: #1a2a6c; text-align: center; }
     </style>
 </head>
 <body>
     <header>
-        <h1><a href="../index.html" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;">CompMol</a></h1>
-        <p>Portal de Aplicações Computacionais Moleculares</p>
+        <h1><a href="../index.html" data-i18n-aria-label="marca.voltarAria" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;"><span data-i18n="marca.nome">CompMol</span></a></h1>
+        <p data-i18n="marca.tagline">Portal de Aplicações Computacionais Moleculares</p>
     </header>
 
     <div class="container">
         <div class="nav-back">
-            <a href="../index.html">← Voltar à lista de softwares</a>
+            <a href="../index.html" data-i18n-text="acao.voltar">← Voltar à lista de softwares</a>
         </div>
 
         <div class="software-detail">
             <div class="detail-header">
                 <h2>WIEN2k</h2>
-                <p class="detail-subtitle">Pacote all-electron de estrutura eletrônica de sólidos pelo método FP-(L)APW mais orbitais locais.</p>
+                <p class="detail-subtitle tr-pt" lang="pt-BR">Pacote all-electron de estrutura eletrônica de sólidos pelo método FP-(L)APW mais orbitais locais.</p>
+                    <p class="detail-subtitle tr-en" lang="en">All-electron electronic structure package for solids by the FP-(L)APW plus local orbitals method.</p>
                 <div class="detail-meta">
-                    <span class="badge badge-area">DFT e Sólidos</span>
-                    <span class="badge badge-price price-paid">Pago / Comercial</span>
-                    <span class="badge badge-applicability app-cli">CLI / Linha de Comando</span>
-                    <span class="badge badge-applicability app-hpc">HPC / Supercomputadores</span>
+                    <span class="badge badge-area" data-i18n-text="area.dft-solidos">DFT e Sólidos</span>
+                    <span class="badge badge-price price-paid" data-i18n-text="preco.paid">Pago / Comercial</span>
+                    <span class="badge badge-applicability app-cli" data-i18n-text="app.cli">CLI / Linha de Comando</span>
+                    <span class="badge badge-applicability app-hpc" data-i18n-text="app.hpc">HPC / Supercomputadores</span>
                 </div>
             </div>
 
             <div class="detail-body">
                 <div class="grid-info">
                     <div class="info-card">
-                        <h4>Área de Estudo</h4>
-                        <p>DFT e Sólidos</p>
+                        <h4 data-i18n-text="detalhe.secao.area">Área de Estudo</h4>
+                        <p data-i18n-text="area.dft-solidos">DFT e Sólidos</p>
                     </div>
                     <div class="info-card">
-                        <h4>Licença</h4>
-                        <p>Software não gratuito, disponível por taxa única de licença de grupo (valores distintos para academia, laboratório governamental e indústria), com código-fonte e atualizações</p>
+                        <h4 data-i18n-text="detalhe.secao.licenca">Licença</h4>
+                        <p class="tr-pt" lang="pt-BR">Software não gratuito, disponível por taxa única de licença de grupo (valores distintos para academia, laboratório governamental e indústria), com código-fonte e atualizações</p>
+                    <p class="tr-en" lang="en">Non-free software, available through a one-time group license fee (different prices for academia, government laboratory, and industry), with source code and updates</p>
                     </div>
                     <div class="info-card">
-                        <h4>Preço para Uso</h4>
-                        <p>Pago / Comercial</p>
+                        <h4 data-i18n-text="detalhe.secao.preco">Preço para Uso</h4>
+                        <p data-i18n-text="preco.paid">Pago / Comercial</p>
                     </div>
                     <div class="info-card">
-                        <h4>Plataformas</h4>
+                        <h4 data-i18n-text="detalhe.secao.plataformas">Plataformas</h4>
                         <p>Linux</p>
                     </div>
                 </div>
 
                 <div class="info-section">
-                    <h3>Visão Geral</h3>
-                    <p>Mantido no Institute of Materials Chemistry da TU Wien, o WIEN2k é um dos esquemas mais precisos de cálculo de estrutura de bandas: full-potential (linearized) augmented plane-wave mais local orbitals, com tratamento all-electron inclusive dos efeitos relativísticos. O acesso é solicitado on-line e liberado por userid e senha após o pagamento da licença de grupo. Escrito em Fortran 90, roda de um único PC a clusters, com paralelização por k-ponto e por núcleo.</p>
+                    <h3 data-i18n-text="detalhe.secao.visao">Visão Geral</h3>
+                    <p class="tr-pt" lang="pt-BR">Mantido no Institute of Materials Chemistry da TU Wien, o WIEN2k é um dos esquemas mais precisos de cálculo de estrutura de bandas: full-potential (linearized) augmented plane-wave mais local orbitals, com tratamento all-electron inclusive dos efeitos relativísticos. O acesso é solicitado on-line e liberado por userid e senha após o pagamento da licença de grupo. Escrito em Fortran 90, roda de um único PC a clusters, com paralelização por k-ponto e por núcleo.</p>
+                    <p class="tr-en" lang="en">Maintained at the Institute of Materials Chemistry of TU Wien, WIEN2k is one of the most accurate band structure calculation schemes: full-potential (linearized) augmented plane-wave plus local orbitals, with all-electron treatment including relativistic effects. Access is requested online and granted with a userid and password after payment of the group license. Written in Fortran 90, it runs from a single PC to clusters, with parallelization by k-point and by core.</p>
                 </div>
 
                 <div class="info-section">
-                    <h3>Principais Recursos</h3>
+                    <h3 data-i18n-text="detalhe.secao.recursos">Principais Recursos</h3>
                     <ul class="recursos">
-                        <li>Método FP-(L)APW com local orbitals</li>
-                        <li>Tratamento all-electron e relativístico</li>
-                        <li>Estruturas de bandas e densidade de estados</li>
-                        <li>Paralelização por k-ponto, MPI e OpenMP</li>
-                        <li>Licença de grupo com código-fonte</li>
+                        <li class="tr-pt" lang="pt-BR">Método FP-(L)APW com local orbitals</li>
+                    <li class="tr-en" lang="en">FP-(L)APW method with local orbitals</li>
+                        <li class="tr-pt" lang="pt-BR">Tratamento all-electron e relativístico</li>
+                    <li class="tr-en" lang="en">All-electron and relativistic treatment</li>
+                        <li class="tr-pt" lang="pt-BR">Estruturas de bandas e densidade de estados</li>
+                    <li class="tr-en" lang="en">Band structures and density of states</li>
+                        <li class="tr-pt" lang="pt-BR">Paralelização por k-ponto, MPI e OpenMP</li>
+                    <li class="tr-en" lang="en">Parallelization by k-point, MPI, and OpenMP</li>
+                        <li class="tr-pt" lang="pt-BR">Licença de grupo com código-fonte</li>
+                    <li class="tr-en" lang="en">Group license with source code</li>
                     </ul>
                 </div>
 
                 <div class="info-section">
-                    <h3>Tags</h3>
+                    <h3 data-i18n-text="detalhe.secao.tags">Tags</h3>
                     <div class="tags">
                         <span class="tag">FP-LAPW</span>
                         <span class="tag">All-electron</span>
@@ -135,36 +145,38 @@
                 </div>
 
                 <div class="info-section">
-                    <h3>Como citar</h3>
+                    <h3 data-i18n-text="detalhe.secao.citar">Como Citar</h3>
                     <div class="citacao">
                         <p>P. Blaha, K. Schwarz, F. Tran, R. Laskowski, G. K. H. Madsen, L. D. Marks, J. Chem. Phys. 152, 074101 (2020). &nbsp;<a href="https://doi.org/10.1063/1.5143061" target="_blank" rel="noopener noreferrer">DOI</a></p>
                     </div>
                 </div>
                 <div class="info-section">
-                    <h3>Links Úteis</h3>
+                    <h3 data-i18n-text="detalhe.secao.links">Links Úteis</h3>
                     <div class="links-grid">
                     <a class="link-card" href="http://susi.theochem.tuwien.ac.at/" target="_blank" rel="noopener noreferrer">
-                        <span>🔗 Site Oficial</span>
+                        <span data-i18n-text="detalhe.link.site">🔗 Site Oficial</span>
                         <span class="domain">susi.theochem.tuwien.ac.at</span>
                     </a>
                     <a class="link-card" href="https://susi.theochem.tuwien.ac.at/order/index.html" target="_blank" rel="noopener noreferrer">
-                        <span>⬇️ Download / Instalação</span>
+                        <span data-i18n-text="detalhe.link.download">⬇️ Download / Instalação</span>
                         <span class="domain">susi.theochem.tuwien.ac.at</span>
                     </a>
                     <a class="link-card" href="https://susi.theochem.tuwien.ac.at/papers/index.html" target="_blank" rel="noopener noreferrer">
-                        <span>📄 Publicação / Citação</span>
+                        <span data-i18n-text="detalhe.link.publicacao">📄 Publicação / Citação</span>
                         <span class="domain">susi.theochem.tuwien.ac.at</span>
                     </a>
                     </div>
                 </div>
 
-                <p class="aviso">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
+                <p class="aviso" data-i18n="detalhe.verificado">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
             </div>
         </div>
     </div>
 <footer class="site-footer">
-                    <span>Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
-                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;">Desenvolvido pelo Pople Computational Chemistry</div>
+                    <span data-i18n="rodape.sugerirSub">Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
+                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;"><span data-i18n-text="rodape.credito">Desenvolvido pelo Pople Computational Chemistry Laboratory</span></div>
                 </footer>
+<script src="../i18n.js"></script>
+<script>I18N.init();</script>
 </body>
 </html>

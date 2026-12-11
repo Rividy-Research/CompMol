@@ -60,70 +60,80 @@
         .aviso { margin-top: 1.5rem; font-size: 0.85rem; color: #777; background: #f0f4ff; border: 1px solid #e1e8ff; border-radius: 8px; padding: 0.9rem 1.1rem; }
         .website-link { display: inline-flex; align-items: center; gap: 0.5rem; background: #1a2a6c; color: white; padding: 0.8rem 1.5rem; border-radius: 6px; text-decoration: none; font-weight: 600; transition: background 0.2s; }
         .website-link:hover { background: #1a2a6c; }
+        html[lang="en"] .tr-pt { display: none; }
+        html:not([lang="en"]) .tr-en { display: none; }
         @media (max-width: 768px) { .container { padding: 1rem; } header h1 { font-size: 1.8rem; } .detail-body { padding: 1.25rem; } .recursos { grid-template-columns: 1fr; } }
         .site-footer { width: 100%; margin: 0 auto; padding: 0 clamp(1rem, 2.5vw, 3rem) 2.5rem; display: flex; flex-direction: column; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: #1a2a6c; text-align: center; }
     </style>
 </head>
 <body>
     <header>
-        <h1><a href="../index.html" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;">CompMol</a></h1>
-        <p>Portal de Aplicações Computacionais Moleculares</p>
+        <h1><a href="../index.html" data-i18n-aria-label="marca.voltarAria" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;"><span data-i18n="marca.nome">CompMol</span></a></h1>
+        <p data-i18n="marca.tagline">Portal de Aplicações Computacionais Moleculares</p>
     </header>
 
     <div class="container">
         <div class="nav-back">
-            <a href="../index.html">← Voltar à lista de softwares</a>
+            <a href="../index.html" data-i18n-text="acao.voltar">← Voltar à lista de softwares</a>
         </div>
 
         <div class="software-detail">
             <div class="detail-header">
                 <h2>Cambridge Structural Database</h2>
-                <p class="detail-subtitle">Base paga da CCDC com estruturas de moléculas orgânicas e organometálicas, e software de análise.</p>
+                <p class="detail-subtitle tr-pt" lang="pt-BR">Base paga da CCDC com estruturas de moléculas orgânicas e organometálicas, e software de análise.</p>
+                    <p class="detail-subtitle tr-en" lang="en">Paid CCDC database with structures of organic and organometallic molecules, and analysis software.</p>
                 <div class="detail-meta">
-                    <span class="badge badge-area">Bases de Dados e Portais</span>
-                    <span class="badge badge-price price-academic">Grátis Acadêmico / Pago Comercial</span>
-                    <span class="badge badge-applicability app-web">Web / Nuvem</span>
+                    <span class="badge badge-area" data-i18n-text="area.bases-dados">Bases de Dados e Portais</span>
+                    <span class="badge badge-price price-academic" data-i18n-text="preco.academic">Grátis Acadêmico / Pago Comercial</span>
+                    <span class="badge badge-applicability app-web" data-i18n-text="app.web">Web / Nuvem</span>
                 </div>
             </div>
 
             <div class="detail-body">
                 <div class="grid-info">
                     <div class="info-card">
-                        <h4>Área de Estudo</h4>
-                        <p>Bases de Dados e Portais</p>
+                        <h4 data-i18n-text="detalhe.secao.area">Área de Estudo</h4>
+                        <p data-i18n-text="area.bases-dados">Bases de Dados e Portais</p>
                     </div>
                     <div class="info-card">
-                        <h4>Licença</h4>
-                        <p>Comercial; licenças institucionais e acadêmicas pela CCDC</p>
+                        <h4 data-i18n-text="detalhe.secao.licenca">Licença</h4>
+                        <p class="tr-pt" lang="pt-BR">Comercial; licenças institucionais e acadêmicas pela CCDC</p>
+                    <p class="tr-en" lang="en">Commercial; institutional and academic licenses through CCDC</p>
                     </div>
                     <div class="info-card">
-                        <h4>Preço para Uso</h4>
-                        <p>Grátis Acadêmico / Pago Comercial</p>
+                        <h4 data-i18n-text="detalhe.secao.preco">Preço para Uso</h4>
+                        <p data-i18n-text="preco.academic">Grátis Acadêmico / Pago Comercial</p>
                     </div>
                     <div class="info-card">
-                        <h4>Plataformas</h4>
+                        <h4 data-i18n-text="detalhe.secao.plataformas">Plataformas</h4>
                         <p>Web</p>
                     </div>
                 </div>
 
                 <div class="info-section">
-                    <h3>Visão Geral</h3>
-                    <p>A CSD, mantida pelo Cambridge Crystallographic Data Centre, é a coleção de referência de estruturas de moléculas orgânicas e organometálicas determinadas por difração, com curadoria e validação. Além do acesso às entradas, o pacote oferece ferramentas de análise de geometria e de conformação, busca por subestrutura e ligações de hidrogênio, e dados usados como fonte de parâmetros e de validação em modelagem, cristalografia de pós e descoberta de sólidos; o acesso exige licença institucional.</p>
+                    <h3 data-i18n-text="detalhe.secao.visao">Visão Geral</h3>
+                    <p class="tr-pt" lang="pt-BR">A CSD, mantida pelo Cambridge Crystallographic Data Centre, é a coleção de referência de estruturas de moléculas orgânicas e organometálicas determinadas por difração, com curadoria e validação. Além do acesso às entradas, o pacote oferece ferramentas de análise de geometria e de conformação, busca por subestrutura e ligações de hidrogênio, e dados usados como fonte de parâmetros e de validação em modelagem, cristalografia de pós e descoberta de sólidos; o acesso exige licença institucional.</p>
+                    <p class="tr-en" lang="en">The CSD, maintained by the Cambridge Crystallographic Data Centre, is the reference collection of structures of organic and organometallic molecules determined by diffraction, with curation and validation. In addition to access to the entries, the package offers geometry and conformation analysis tools, search by substructure and hydrogen bonds, and data used as a source of parameters and of validation in modeling, powder crystallography and solid discovery; access requires an institutional license.</p>
                 </div>
 
                 <div class="info-section">
-                    <h3>Principais Recursos</h3>
+                    <h3 data-i18n-text="detalhe.secao.recursos">Principais Recursos</h3>
                     <ul class="recursos">
-                        <li>Estruturas curadas de moléculas orgânicas e organometálicas</li>
-                        <li>Busca por subestrutura e por padrão de ligação de hidrogênio</li>
-                        <li>Análise conformacional e de empacotamento</li>
-                        <li>Dados de referência para parametrização e validação</li>
-                        <li>Pacote de software associado à consulta</li>
+                        <li class="tr-pt" lang="pt-BR">Estruturas curadas de moléculas orgânicas e organometálicas</li>
+                    <li class="tr-en" lang="en">Curated structures of organic and organometallic molecules</li>
+                        <li class="tr-pt" lang="pt-BR">Busca por subestrutura e por padrão de ligação de hidrogênio</li>
+                    <li class="tr-en" lang="en">Search by substructure and by hydrogen bond pattern</li>
+                        <li class="tr-pt" lang="pt-BR">Análise conformacional e de empacotamento</li>
+                    <li class="tr-en" lang="en">Conformational and packing analysis</li>
+                        <li class="tr-pt" lang="pt-BR">Dados de referência para parametrização e validação</li>
+                    <li class="tr-en" lang="en">Reference data for parameterization and validation</li>
+                        <li class="tr-pt" lang="pt-BR">Pacote de software associado à consulta</li>
+                    <li class="tr-en" lang="en">Software package associated with the query</li>
                     </ul>
                 </div>
 
                 <div class="info-section">
-                    <h3>Tags</h3>
+                    <h3 data-i18n-text="detalhe.secao.tags">Tags</h3>
                     <div class="tags">
                         <span class="tag">Banco de dados</span>
                         <span class="tag">Cristalografia</span>
@@ -134,22 +144,24 @@
                 </div>
 
                 <div class="info-section">
-                    <h3>Links Úteis</h3>
+                    <h3 data-i18n-text="detalhe.secao.links">Links Úteis</h3>
                     <div class="links-grid">
                     <a class="link-card" href="https://www.ccdc.cam.ac.uk/" target="_blank" rel="noopener noreferrer">
-                        <span>🔗 Site Oficial</span>
+                        <span data-i18n-text="detalhe.link.site">🔗 Site Oficial</span>
                         <span class="domain">ccdc.cam.ac.uk</span>
                     </a>
                     </div>
                 </div>
 
-                <p class="aviso">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
+                <p class="aviso" data-i18n="detalhe.verificado">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
             </div>
         </div>
     </div>
 <footer class="site-footer">
-                    <span>Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
-                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;">Desenvolvido pelo Pople Computational Chemistry</div>
+                    <span data-i18n="rodape.sugerirSub">Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
+                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;"><span data-i18n-text="rodape.credito">Desenvolvido pelo Pople Computational Chemistry Laboratory</span></div>
                 </footer>
+<script src="../i18n.js"></script>
+<script>I18N.init();</script>
 </body>
 </html>

@@ -60,71 +60,81 @@
         .aviso { margin-top: 1.5rem; font-size: 0.85rem; color: #777; background: #f0f4ff; border: 1px solid #e1e8ff; border-radius: 8px; padding: 0.9rem 1.1rem; }
         .website-link { display: inline-flex; align-items: center; gap: 0.5rem; background: #1a2a6c; color: white; padding: 0.8rem 1.5rem; border-radius: 6px; text-decoration: none; font-weight: 600; transition: background 0.2s; }
         .website-link:hover { background: #1a2a6c; }
+        html[lang="en"] .tr-pt { display: none; }
+        html:not([lang="en"]) .tr-en { display: none; }
         @media (max-width: 768px) { .container { padding: 1rem; } header h1 { font-size: 1.8rem; } .detail-body { padding: 1.25rem; } .recursos { grid-template-columns: 1fr; } }
         .site-footer { width: 100%; margin: 0 auto; padding: 0 clamp(1rem, 2.5vw, 3rem) 2.5rem; display: flex; flex-direction: column; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: #1a2a6c; text-align: center; }
     </style>
 </head>
 <body>
     <header>
-        <h1><a href="../index.html" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;">CompMol</a></h1>
-        <p>Portal de Aplicações Computacionais Moleculares</p>
+        <h1><a href="../index.html" data-i18n-aria-label="marca.voltarAria" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;"><span data-i18n="marca.nome">CompMol</span></a></h1>
+        <p data-i18n="marca.tagline">Portal de Aplicações Computacionais Moleculares</p>
     </header>
 
     <div class="container">
         <div class="nav-back">
-            <a href="../index.html">← Voltar à lista de softwares</a>
+            <a href="../index.html" data-i18n-text="acao.voltar">← Voltar à lista de softwares</a>
         </div>
 
         <div class="software-detail">
             <div class="detail-header">
                 <h2>GNINA</h2>
-                <p class="detail-subtitle">Suíte de docking com pontuação por redes neurais convolucionais, compatível com o Vina.</p>
+                <p class="detail-subtitle tr-pt" lang="pt-BR">Suíte de docking com pontuação por redes neurais convolucionais, compatível com o Vina.</p>
+                    <p class="detail-subtitle tr-en" lang="en">Docking suite with scoring by convolutional neural networks, compatible with Vina.</p>
                 <div class="detail-meta">
-                    <span class="badge badge-area">Docking e Descoberta de Fármacos</span>
-                    <span class="badge badge-price price-free">Gratuito / Open Source</span>
-                    <span class="badge badge-applicability app-cli">CLI / Linha de Comando</span>
-                    <span class="badge badge-applicability app-hpc">HPC / Supercomputadores</span>
+                    <span class="badge badge-area" data-i18n-text="area.docking">Docking e Descoberta de Fármacos</span>
+                    <span class="badge badge-price price-free" data-i18n-text="preco.free">Gratuito / Open Source</span>
+                    <span class="badge badge-applicability app-cli" data-i18n-text="app.cli">CLI / Linha de Comando</span>
+                    <span class="badge badge-applicability app-hpc" data-i18n-text="app.hpc">HPC / Supercomputadores</span>
                 </div>
             </div>
 
             <div class="detail-body">
                 <div class="grid-info">
                     <div class="info-card">
-                        <h4>Área de Estudo</h4>
-                        <p>Docking e Descoberta de Fármacos</p>
+                        <h4 data-i18n-text="detalhe.secao.area">Área de Estudo</h4>
+                        <p data-i18n-text="area.docking">Docking e Descoberta de Fármacos</p>
                     </div>
                     <div class="info-card">
-                        <h4>Licença</h4>
-                        <p>Apache-2.0 (código) e GPL-2.0 (componentes derivados do AutoDock)</p>
+                        <h4 data-i18n-text="detalhe.secao.licenca">Licença</h4>
+                        <p class="tr-pt" lang="pt-BR">Apache-2.0 (código) e GPL-2.0 (componentes derivados do AutoDock)</p>
+                    <p class="tr-en" lang="en">Apache-2.0 (code) and GPL-2.0 (components derived from AutoDock)</p>
                     </div>
                     <div class="info-card">
-                        <h4>Preço para Uso</h4>
-                        <p>Gratuito / Open Source</p>
+                        <h4 data-i18n-text="detalhe.secao.preco">Preço para Uso</h4>
+                        <p data-i18n-text="preco.free">Gratuito / Open Source</p>
                     </div>
                     <div class="info-card">
-                        <h4>Plataformas</h4>
-                        <p>Não especificado no site oficial</p>
+                        <h4 data-i18n-text="detalhe.secao.plataformas">Plataformas</h4>
+                        <p data-i18n-text="detalhe.plataformas.nenhum">Não especificado no site oficial</p>
                     </div>
                 </div>
 
                 <div class="info-section">
-                    <h3>Visão Geral</h3>
-                    <p>O GNINA substitui ou complementa a pontuação clássica do docking por redes neurais convolucionais 3D treinadas em dados de complexos proteína-ligante, mantendo uma interface de linha de comando no estilo do Vina. Além da pontuação, oferece minimização com força de campo, busca conformacional e, nas versões mais recentes, geração de poses por modelos de difusão. O uso de GPU requer CUDA; a distribuição é feita por binários e por pacotes Conda.</p>
+                    <h3 data-i18n-text="detalhe.secao.visao">Visão Geral</h3>
+                    <p class="tr-pt" lang="pt-BR">O GNINA substitui ou complementa a pontuação clássica do docking por redes neurais convolucionais 3D treinadas em dados de complexos proteína-ligante, mantendo uma interface de linha de comando no estilo do Vina. Além da pontuação, oferece minimização com força de campo, busca conformacional e, nas versões mais recentes, geração de poses por modelos de difusão. O uso de GPU requer CUDA; a distribuição é feita por binários e por pacotes Conda.</p>
+                    <p class="tr-en" lang="en">GNINA replaces or complements the classical scoring of docking with 3D convolutional neural networks trained on data from protein-ligand complexes, keeping a command-line interface in the style of Vina. Beyond scoring, it offers minimization with a force field, conformational search and, in the most recent versions, pose generation by diffusion models. Use of GPU requires CUDA; distribution is done through binaries and Conda packages.</p>
                 </div>
 
                 <div class="info-section">
-                    <h3>Principais Recursos</h3>
+                    <h3 data-i18n-text="detalhe.secao.recursos">Principais Recursos</h3>
                     <ul class="recursos">
-                        <li>Pontuação por CNN 3D treinada em dados experimentais</li>
-                        <li>Busca e minimização compatíveis com o AutoDock Vina</li>
-                        <li>Aceleração por GPU via CUDA</li>
-                        <li>Geração de poses com modelo de difusão</li>
-                        <li>Saída em SDF/PDB com análise de interações</li>
+                        <li class="tr-pt" lang="pt-BR">Pontuação por CNN 3D treinada em dados experimentais</li>
+                    <li class="tr-en" lang="en">Scoring by a 3D CNN trained on experimental data</li>
+                        <li class="tr-pt" lang="pt-BR">Busca e minimização compatíveis com o AutoDock Vina</li>
+                    <li class="tr-en" lang="en">Search and minimization compatible with AutoDock Vina</li>
+                        <li class="tr-pt" lang="pt-BR">Aceleração por GPU via CUDA</li>
+                    <li class="tr-en" lang="en">GPU acceleration via CUDA</li>
+                        <li class="tr-pt" lang="pt-BR">Geração de poses com modelo de difusão</li>
+                    <li class="tr-en" lang="en">Pose generation with a diffusion model</li>
+                        <li class="tr-pt" lang="pt-BR">Saída em SDF/PDB com análise de interações</li>
+                    <li class="tr-en" lang="en">Output in SDF/PDB with interaction analysis</li>
                     </ul>
                 </div>
 
                 <div class="info-section">
-                    <h3>Tags</h3>
+                    <h3 data-i18n-text="detalhe.secao.tags">Tags</h3>
                     <div class="tags">
                         <span class="tag">Deep Learning</span>
                         <span class="tag">CNN</span>
@@ -135,30 +145,32 @@
                 </div>
 
                 <div class="info-section">
-                    <h3>Links Úteis</h3>
+                    <h3 data-i18n-text="detalhe.secao.links">Links Úteis</h3>
                     <div class="links-grid">
                     <a class="link-card" href="https://github.com/gnina/gnina" target="_blank" rel="noopener noreferrer">
-                        <span>🔗 Site Oficial</span>
+                        <span data-i18n-text="detalhe.link.site">🔗 Site Oficial</span>
                         <span class="domain">github.com</span>
                     </a>
                     <a class="link-card" href="https://github.com/gnina/gnina/releases" target="_blank" rel="noopener noreferrer">
-                        <span>⬇️ Download / Instalação</span>
+                        <span data-i18n-text="detalhe.link.download">⬇️ Download / Instalação</span>
                         <span class="domain">github.com</span>
                     </a>
                     <a class="link-card" href="https://doi.org/10.1186/s13321-025-00973-x" target="_blank" rel="noopener noreferrer">
-                        <span>📄 Publicação / Citação</span>
+                        <span data-i18n-text="detalhe.link.publicacao">📄 Publicação / Citação</span>
                         <span class="domain">doi.org</span>
                     </a>
                     </div>
                 </div>
 
-                <p class="aviso">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
+                <p class="aviso" data-i18n="detalhe.verificado">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
             </div>
         </div>
     </div>
 <footer class="site-footer">
-                    <span>Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
-                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;">Desenvolvido pelo Pople Computational Chemistry</div>
+                    <span data-i18n="rodape.sugerirSub">Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
+                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;"><span data-i18n-text="rodape.credito">Desenvolvido pelo Pople Computational Chemistry Laboratory</span></div>
                 </footer>
+<script src="../i18n.js"></script>
+<script>I18N.init();</script>
 </body>
 </html>

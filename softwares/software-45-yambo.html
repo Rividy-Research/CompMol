@@ -60,73 +60,85 @@
         .aviso { margin-top: 1.5rem; font-size: 0.85rem; color: #777; background: #f0f4ff; border: 1px solid #e1e8ff; border-radius: 8px; padding: 0.9rem 1.1rem; }
         .website-link { display: inline-flex; align-items: center; gap: 0.5rem; background: #1a2a6c; color: white; padding: 0.8rem 1.5rem; border-radius: 6px; text-decoration: none; font-weight: 600; transition: background 0.2s; }
         .website-link:hover { background: #1a2a6c; }
+        html[lang="en"] .tr-pt { display: none; }
+        html:not([lang="en"]) .tr-en { display: none; }
         @media (max-width: 768px) { .container { padding: 1rem; } header h1 { font-size: 1.8rem; } .detail-body { padding: 1.25rem; } .recursos { grid-template-columns: 1fr; } }
         .site-footer { width: 100%; margin: 0 auto; padding: 0 clamp(1rem, 2.5vw, 3rem) 2.5rem; display: flex; flex-direction: column; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: #1a2a6c; text-align: center; }
     </style>
 </head>
 <body>
     <header>
-        <h1><a href="../index.html" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;">CompMol</a></h1>
-        <p>Portal de Aplicações Computacionais Moleculares</p>
+        <h1><a href="../index.html" data-i18n-aria-label="marca.voltarAria" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;"><span data-i18n="marca.nome">CompMol</span></a></h1>
+        <p data-i18n="marca.tagline">Portal de Aplicações Computacionais Moleculares</p>
     </header>
 
     <div class="container">
         <div class="nav-back">
-            <a href="../index.html">← Voltar à lista de softwares</a>
+            <a href="../index.html" data-i18n-text="acao.voltar">← Voltar à lista de softwares</a>
         </div>
 
         <div class="software-detail">
             <div class="detail-header">
                 <h2>Yambo</h2>
-                <p class="detail-subtitle">Código de ondas planas para estados excitados de sólidos em many-body perturbation theory (GW, BSE) e TDDFT.</p>
+                <p class="detail-subtitle tr-pt" lang="pt-BR">Código de ondas planas para estados excitados de sólidos em many-body perturbation theory (GW, BSE) e TDDFT.</p>
+                    <p class="detail-subtitle tr-en" lang="en">Plane-wave code for excited states of solids in many-body perturbation theory (GW, BSE) and TDDFT.</p>
                 <div class="detail-meta">
-                    <span class="badge badge-area">DFT e Sólidos</span>
-                    <span class="badge badge-price price-free">Gratuito / Open Source</span>
-                    <span class="badge badge-applicability app-cli">CLI / Linha de Comando</span>
-                    <span class="badge badge-applicability app-hpc">HPC / Supercomputadores</span>
+                    <span class="badge badge-area" data-i18n-text="area.dft-solidos">DFT e Sólidos</span>
+                    <span class="badge badge-price price-free" data-i18n-text="preco.free">Gratuito / Open Source</span>
+                    <span class="badge badge-applicability app-cli" data-i18n-text="app.cli">CLI / Linha de Comando</span>
+                    <span class="badge badge-applicability app-hpc" data-i18n-text="app.hpc">HPC / Supercomputadores</span>
                 </div>
             </div>
 
             <div class="detail-body">
                 <div class="grid-info">
                     <div class="info-card">
-                        <h4>Área de Estudo</h4>
-                        <p>DFT e Sólidos</p>
+                        <h4 data-i18n-text="detalhe.secao.area">Área de Estudo</h4>
+                        <p data-i18n-text="area.dft-solidos">DFT e Sólidos</p>
                     </div>
                     <div class="info-card">
-                        <h4>Licença</h4>
-                        <p>Código aberto sob GNU GPL</p>
+                        <h4 data-i18n-text="detalhe.secao.licenca">Licença</h4>
+                        <p class="tr-pt" lang="pt-BR">Código aberto sob GNU GPL</p>
+                    <p class="tr-en" lang="en">Open source under GNU GPL</p>
                     </div>
                     <div class="info-card">
-                        <h4>Preço para Uso</h4>
-                        <p>Gratuito / Open Source</p>
+                        <h4 data-i18n-text="detalhe.secao.preco">Preço para Uso</h4>
+                        <p data-i18n-text="preco.free">Gratuito / Open Source</p>
                     </div>
                     <div class="info-card">
-                        <h4>Plataformas</h4>
-                        <p>Não especificado no site oficial</p>
+                        <h4 data-i18n-text="detalhe.secao.plataformas">Plataformas</h4>
+                        <p data-i18n-text="detalhe.plataformas.nenhum">Não especificado no site oficial</p>
                     </div>
                 </div>
 
                 <div class="info-section">
-                    <h3>Visão Geral</h3>
-                    <p>O Yambo calcula energias de quasipartícula pela aproximação GW e propriedades ópticas pela equação de Bethe-Salpeter ou pela ALDA adiabática, em sólidos no arcabouço de many-body perturbation theory e TDDFT. Exige uma estrutura eletrônica previamente calculada e por isso é interfaces com Quantum ESPRESSO e ABINIT. Cobre screening dinâmico, correções elétron-fônicas, absorção e éxcitons, EELS, dinâmica em tempo real, óptica não linear com polarização por Berry phase, interpolação de quasipartículas e os scripts Python YAMBOPY.</p>
+                    <h3 data-i18n-text="detalhe.secao.visao">Visão Geral</h3>
+                    <p class="tr-pt" lang="pt-BR">O Yambo calcula energias de quasipartícula pela aproximação GW e propriedades ópticas pela equação de Bethe-Salpeter ou pela ALDA adiabática, em sólidos no arcabouço de many-body perturbation theory e TDDFT. Exige uma estrutura eletrônica previamente calculada e por isso é interfaces com Quantum ESPRESSO e ABINIT. Cobre screening dinâmico, correções elétron-fônicas, absorção e éxcitons, EELS, dinâmica em tempo real, óptica não linear com polarização por Berry phase, interpolação de quasipartículas e os scripts Python YAMBOPY.</p>
+                    <p class="tr-en" lang="en">Yambo calculates quasiparticle energies through the GW approximation and optical properties through the Bethe-Salpeter equation or the adiabatic ALDA, in solids within the many-body perturbation theory and TDDFT framework. It requires an electronic structure calculated beforehand and therefore interfaces with Quantum ESPRESSO and ABINIT. It covers dynamic screening, electron-phonon corrections, absorption and excitons, EELS, real-time dynamics, non-linear optics with Berry phase polarization, quasiparticle interpolation and the YAMBOPY Python scripts.</p>
                 </div>
 
                 <div class="info-section">
-                    <h3>Principais Recursos</h3>
+                    <h3 data-i18n-text="detalhe.secao.recursos">Principais Recursos</h3>
                     <ul class="recursos">
-                        <li>Aproximação GW para a autoenergia</li>
-                        <li>Equação de Bethe-Salpeter para éxcitons</li>
-                        <li>ALDA/TDDFT e dinâmica em tempo real</li>
-                        <li>Screening plasmon-pole, multipolo e full-frequency</li>
-                        <li>Correções elétron-fônicas</li>
-                        <li>Óptica não linear com Berry phase</li>
-                        <li>YAMBOPY e plugins AiiDA</li>
+                        <li class="tr-pt" lang="pt-BR">Aproximação GW para a autoenergia</li>
+                    <li class="tr-en" lang="en">GW approximation for the self-energy</li>
+                        <li class="tr-pt" lang="pt-BR">Equação de Bethe-Salpeter para éxcitons</li>
+                    <li class="tr-en" lang="en">Bethe-Salpeter equation for excitons</li>
+                        <li class="tr-pt" lang="pt-BR">ALDA/TDDFT e dinâmica em tempo real</li>
+                    <li class="tr-en" lang="en">ALDA/TDDFT and real-time dynamics</li>
+                        <li class="tr-pt" lang="pt-BR">Screening plasmon-pole, multipolo e full-frequency</li>
+                    <li class="tr-en" lang="en">Plasmon-pole, multipole and full-frequency screening</li>
+                        <li class="tr-pt" lang="pt-BR">Correções elétron-fônicas</li>
+                    <li class="tr-en" lang="en">Electron-phonon corrections</li>
+                        <li class="tr-pt" lang="pt-BR">Óptica não linear com Berry phase</li>
+                    <li class="tr-en" lang="en">Non-linear optics with Berry phase</li>
+                        <li class="tr-pt" lang="pt-BR">YAMBOPY e plugins AiiDA</li>
+                    <li class="tr-en" lang="en">YAMBOPY and AiiDA plugins</li>
                     </ul>
                 </div>
 
                 <div class="info-section">
-                    <h3>Tags</h3>
+                    <h3 data-i18n-text="detalhe.secao.tags">Tags</h3>
                     <div class="tags">
                         <span class="tag">GW</span>
                         <span class="tag">BSE</span>
@@ -138,46 +150,48 @@
                 </div>
 
                 <div class="info-section">
-                    <h3>Links Úteis</h3>
+                    <h3 data-i18n-text="detalhe.secao.links">Links Úteis</h3>
                     <div class="links-grid">
                     <a class="link-card" href="https://www.yambo-code.eu/" target="_blank" rel="noopener noreferrer">
-                        <span>🔗 Site Oficial</span>
+                        <span data-i18n-text="detalhe.link.site">🔗 Site Oficial</span>
                         <span class="domain">yambo-code.eu</span>
                     </a>
                     <a class="link-card" href="https://www.yambo-code.eu/download/" target="_blank" rel="noopener noreferrer">
-                        <span>⬇️ Download / Instalação</span>
+                        <span data-i18n-text="detalhe.link.download">⬇️ Download / Instalação</span>
                         <span class="domain">yambo-code.eu</span>
                     </a>
                     <a class="link-card" href="https://yambo-code.github.io/yambo-wiki/" target="_blank" rel="noopener noreferrer">
-                        <span>📖 Documentação</span>
+                        <span data-i18n-text="detalhe.link.documentacao">📖 Documentação</span>
                         <span class="domain">yambo-code.github.io</span>
                     </a>
                     <a class="link-card" href="https://www.yambo-code.eu/learn/#learn-tutorials" target="_blank" rel="noopener noreferrer">
-                        <span>🎓 Tutoriais</span>
+                        <span data-i18n-text="detalhe.link.tutorial">🎓 Tutoriais</span>
                         <span class="domain">yambo-code.eu</span>
                     </a>
                     <a class="link-card" href="https://www.yambo-code.eu/forum/" target="_blank" rel="noopener noreferrer">
-                        <span>💬 Suporte / Comunidade</span>
+                        <span data-i18n-text="detalhe.link.suporte">💬 Suporte / Comunidade</span>
                         <span class="domain">yambo-code.eu</span>
                     </a>
                     <a class="link-card" href="https://github.com/yambo-code" target="_blank" rel="noopener noreferrer">
-                        <span>🧩 Código-fonte</span>
+                        <span data-i18n-text="detalhe.link.codigo">🧩 Código-fonte</span>
                         <span class="domain">github.com</span>
                     </a>
                     <a class="link-card" href="https://doi.org/10.1002/wcms.1634" target="_blank" rel="noopener noreferrer">
-                        <span>📄 Publicação / Citação</span>
+                        <span data-i18n-text="detalhe.link.publicacao">📄 Publicação / Citação</span>
                         <span class="domain">doi.org</span>
                     </a>
                     </div>
                 </div>
 
-                <p class="aviso">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
+                <p class="aviso" data-i18n="detalhe.verificado">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
             </div>
         </div>
     </div>
 <footer class="site-footer">
-                    <span>Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
-                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;">Desenvolvido pelo Pople Computational Chemistry</div>
+                    <span data-i18n="rodape.sugerirSub">Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
+                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;"><span data-i18n-text="rodape.credito">Desenvolvido pelo Pople Computational Chemistry Laboratory</span></div>
                 </footer>
+<script src="../i18n.js"></script>
+<script>I18N.init();</script>
 </body>
 </html>

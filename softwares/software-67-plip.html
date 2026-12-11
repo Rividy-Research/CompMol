@@ -60,72 +60,81 @@
         .aviso { margin-top: 1.5rem; font-size: 0.85rem; color: #777; background: #f0f4ff; border: 1px solid #e1e8ff; border-radius: 8px; padding: 0.9rem 1.1rem; }
         .website-link { display: inline-flex; align-items: center; gap: 0.5rem; background: #1a2a6c; color: white; padding: 0.8rem 1.5rem; border-radius: 6px; text-decoration: none; font-weight: 600; transition: background 0.2s; }
         .website-link:hover { background: #1a2a6c; }
+        html[lang="en"] .tr-pt { display: none; }
+        html:not([lang="en"]) .tr-en { display: none; }
         @media (max-width: 768px) { .container { padding: 1rem; } header h1 { font-size: 1.8rem; } .detail-body { padding: 1.25rem; } .recursos { grid-template-columns: 1fr; } }
         .site-footer { width: 100%; margin: 0 auto; padding: 0 clamp(1rem, 2.5vw, 3rem) 2.5rem; display: flex; flex-direction: column; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: #1a2a6c; text-align: center; }
     </style>
 </head>
 <body>
     <header>
-        <h1><a href="../index.html" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;">CompMol</a></h1>
-        <p>Portal de Aplicações Computacionais Moleculares</p>
+        <h1><a href="../index.html" data-i18n-aria-label="marca.voltarAria" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;"><span data-i18n="marca.nome">CompMol</span></a></h1>
+        <p data-i18n="marca.tagline">Portal de Aplicações Computacionais Moleculares</p>
     </header>
 
     <div class="container">
         <div class="nav-back">
-            <a href="../index.html">← Voltar à lista de softwares</a>
+            <a href="../index.html" data-i18n-text="acao.voltar">← Voltar à lista de softwares</a>
         </div>
 
         <div class="software-detail">
             <div class="detail-header">
                 <h2>PLIP</h2>
-                <p class="detail-subtitle">Detector automático de interações não covalentes em complexos proteína-ligante.</p>
+                <p class="detail-subtitle tr-pt" lang="pt-BR">Detector automático de interações não covalentes em complexos proteína-ligante.</p>
+                    <p class="detail-subtitle tr-en" lang="en">Automatic detector of non-covalent interactions in protein-ligand complexes.</p>
                 <div class="detail-meta">
-                    <span class="badge badge-area">Bioquímica / Proteínas</span>
-                    <span class="badge badge-price price-free">Gratuito / Open Source</span>
-                    <span class="badge badge-applicability app-web">Web / Nuvem</span>
-                    <span class="badge badge-applicability app-cli">CLI / Linha de Comando</span>
-                    <span class="badge badge-applicability app-python">Python / Biblioteca</span>
+                    <span class="badge badge-area" data-i18n-text="area.bioquimica">Bioquímica / Proteínas</span>
+                    <span class="badge badge-price price-free" data-i18n-text="preco.free">Gratuito / Open Source</span>
+                    <span class="badge badge-applicability app-web" data-i18n-text="app.web">Web / Nuvem</span>
+                    <span class="badge badge-applicability app-cli" data-i18n-text="app.cli">CLI / Linha de Comando</span>
+                    <span class="badge badge-applicability app-python" data-i18n-text="app.python">Python / Biblioteca</span>
                 </div>
             </div>
 
             <div class="detail-body">
                 <div class="grid-info">
                     <div class="info-card">
-                        <h4>Área de Estudo</h4>
-                        <p>Bioquímica / Proteínas</p>
+                        <h4 data-i18n-text="detalhe.secao.area">Área de Estudo</h4>
+                        <p data-i18n-text="area.bioquimica">Bioquímica / Proteínas</p>
                     </div>
                     <div class="info-card">
-                        <h4>Licença</h4>
+                        <h4 data-i18n-text="detalhe.secao.licenca">Licença</h4>
                         <p>GPL-2.0</p>
                     </div>
                     <div class="info-card">
-                        <h4>Preço para Uso</h4>
-                        <p>Gratuito / Open Source</p>
+                        <h4 data-i18n-text="detalhe.secao.preco">Preço para Uso</h4>
+                        <p data-i18n-text="preco.free">Gratuito / Open Source</p>
                     </div>
                     <div class="info-card">
-                        <h4>Plataformas</h4>
-                        <p>Não especificado no site oficial</p>
+                        <h4 data-i18n-text="detalhe.secao.plataformas">Plataformas</h4>
+                        <p data-i18n-text="detalhe.plataformas.nenhum">Não especificado no site oficial</p>
                     </div>
                 </div>
 
                 <div class="info-section">
-                    <h3>Visão Geral</h3>
-                    <p>O PLIP analisa complexos proteína-ligante e reconhece automaticamente pontes de hidrogênio polares e carregadas, interações hidrofóbicas, empilhamento aromático, interações de cátion-π e ânion-π, pontes salinas, contatos mediados por água, interações com metais e ligações covalentes. Está disponível como servidor web, pacote Python instalável por pip e ferramenta de linha de comando, com saída em texto, JSON e figura interativa, o que o tornou um passo comum para descrever e validar resultados de docking.</p>
+                    <h3 data-i18n-text="detalhe.secao.visao">Visão Geral</h3>
+                    <p class="tr-pt" lang="pt-BR">O PLIP analisa complexos proteína-ligante e reconhece automaticamente pontes de hidrogênio polares e carregadas, interações hidrofóbicas, empilhamento aromático, interações de cátion-π e ânion-π, pontes salinas, contatos mediados por água, interações com metais e ligações covalentes. Está disponível como servidor web, pacote Python instalável por pip e ferramenta de linha de comando, com saída em texto, JSON e figura interativa, o que o tornou um passo comum para descrever e validar resultados de docking.</p>
+                    <p class="tr-en" lang="en">PLIP analyzes protein-ligand complexes and automatically recognizes polar and charged hydrogen bonds, hydrophobic interactions, aromatic stacking, cation-pi and anion-pi interactions, salt bridges, water-mediated contacts, interactions with metals and covalent bonds. It is available as a web server, a pip-installable Python package and a command-line tool, with output as text, JSON and an interactive figure, which has made it a common step to describe and validate docking results.</p>
                 </div>
 
                 <div class="info-section">
-                    <h3>Principais Recursos</h3>
+                    <h3 data-i18n-text="detalhe.secao.recursos">Principais Recursos</h3>
                     <ul class="recursos">
-                        <li>Detecção de pontes de hidrogênio e interações hidrofóbicas</li>
-                        <li>Empilhamento aromático e cátion-π/ânion-π</li>
-                        <li>Pontes salinas, água de ponte e contato com metais</li>
-                        <li>Servidor web, pacote Python e linha de comando</li>
-                        <li>Saída estruturada para análise em lote</li>
+                        <li class="tr-pt" lang="pt-BR">Detecção de pontes de hidrogênio e interações hidrofóbicas</li>
+                    <li class="tr-en" lang="en">Detection of hydrogen bonds and hydrophobic interactions</li>
+                        <li class="tr-pt" lang="pt-BR">Empilhamento aromático e cátion-π/ânion-π</li>
+                    <li class="tr-en" lang="en">Aromatic stacking and cation-pi/anion-pi</li>
+                        <li class="tr-pt" lang="pt-BR">Pontes salinas, água de ponte e contato com metais</li>
+                    <li class="tr-en" lang="en">Salt bridges, bridging water and metal contacts</li>
+                        <li class="tr-pt" lang="pt-BR">Servidor web, pacote Python e linha de comando</li>
+                    <li class="tr-en" lang="en">Web server, Python package and command line</li>
+                        <li class="tr-pt" lang="pt-BR">Saída estruturada para análise em lote</li>
+                    <li class="tr-en" lang="en">Structured output for batch analysis</li>
                     </ul>
                 </div>
 
                 <div class="info-section">
-                    <h3>Tags</h3>
+                    <h3 data-i18n-text="detalhe.secao.tags">Tags</h3>
                     <div class="tags">
                         <span class="tag">Interações moleculares</span>
                         <span class="tag">Ponte de hidrogênio</span>
@@ -135,34 +144,36 @@
                 </div>
 
                 <div class="info-section">
-                    <h3>Links Úteis</h3>
+                    <h3 data-i18n-text="detalhe.secao.links">Links Úteis</h3>
                     <div class="links-grid">
                     <a class="link-card" href="https://plip-tool.biotec.tu-dresden.de/plip-web/plip/index" target="_blank" rel="noopener noreferrer">
-                        <span>🔗 Site Oficial</span>
+                        <span data-i18n-text="detalhe.link.site">🔗 Site Oficial</span>
                         <span class="domain">plip-tool.biotec.tu-dresden.de</span>
                     </a>
                     <a class="link-card" href="https://pypi.org/project/plip/" target="_blank" rel="noopener noreferrer">
-                        <span>⬇️ Download / Instalação</span>
+                        <span data-i18n-text="detalhe.link.download">⬇️ Download / Instalação</span>
                         <span class="domain">pypi.org</span>
                     </a>
                     <a class="link-card" href="https://github.com/pharmai/plip" target="_blank" rel="noopener noreferrer">
-                        <span>🧩 Código-fonte</span>
+                        <span data-i18n-text="detalhe.link.codigo">🧩 Código-fonte</span>
                         <span class="domain">github.com</span>
                     </a>
                     <a class="link-card" href="https://doi.org/10.1093/nar/gkab294" target="_blank" rel="noopener noreferrer">
-                        <span>📄 Publicação / Citação</span>
+                        <span data-i18n-text="detalhe.link.publicacao">📄 Publicação / Citação</span>
                         <span class="domain">doi.org</span>
                     </a>
                     </div>
                 </div>
 
-                <p class="aviso">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
+                <p class="aviso" data-i18n="detalhe.verificado">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
             </div>
         </div>
     </div>
 <footer class="site-footer">
-                    <span>Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
-                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;">Desenvolvido pelo Pople Computational Chemistry</div>
+                    <span data-i18n="rodape.sugerirSub">Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
+                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;"><span data-i18n-text="rodape.credito">Desenvolvido pelo Pople Computational Chemistry Laboratory</span></div>
                 </footer>
+<script src="../i18n.js"></script>
+<script>I18N.init();</script>
 </body>
 </html>

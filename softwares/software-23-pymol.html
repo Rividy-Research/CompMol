@@ -60,72 +60,84 @@
         .aviso { margin-top: 1.5rem; font-size: 0.85rem; color: #777; background: #f0f4ff; border: 1px solid #e1e8ff; border-radius: 8px; padding: 0.9rem 1.1rem; }
         .website-link { display: inline-flex; align-items: center; gap: 0.5rem; background: #1a2a6c; color: white; padding: 0.8rem 1.5rem; border-radius: 6px; text-decoration: none; font-weight: 600; transition: background 0.2s; }
         .website-link:hover { background: #1a2a6c; }
+        html[lang="en"] .tr-pt { display: none; }
+        html:not([lang="en"]) .tr-en { display: none; }
         @media (max-width: 768px) { .container { padding: 1rem; } header h1 { font-size: 1.8rem; } .detail-body { padding: 1.25rem; } .recursos { grid-template-columns: 1fr; } }
         .site-footer { width: 100%; margin: 0 auto; padding: 0 clamp(1rem, 2.5vw, 3rem) 2.5rem; display: flex; flex-direction: column; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: #1a2a6c; text-align: center; }
     </style>
 </head>
 <body>
     <header>
-        <h1><a href="../index.html" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;">CompMol</a></h1>
-        <p>Portal de Aplicações Computacionais Moleculares</p>
+        <h1><a href="../index.html" data-i18n-aria-label="marca.voltarAria" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;"><span data-i18n="marca.nome">CompMol</span></a></h1>
+        <p data-i18n="marca.tagline">Portal de Aplicações Computacionais Moleculares</p>
     </header>
 
     <div class="container">
         <div class="nav-back">
-            <a href="../index.html">← Voltar à lista de softwares</a>
+            <a href="../index.html" data-i18n-text="acao.voltar">← Voltar à lista de softwares</a>
         </div>
 
         <div class="software-detail">
             <div class="detail-header">
                 <h2>PyMOL</h2>
-                <p class="detail-subtitle">Sistema de visualização de estruturas moleculares 3D, amplamente usado para proteínas e moléculas pequenas.</p>
+                <p class="detail-subtitle tr-pt" lang="pt-BR">Sistema de visualização de estruturas moleculares 3D, amplamente usado para proteínas e moléculas pequenas.</p>
+                    <p class="detail-subtitle tr-en" lang="en">System for visualizing 3D molecular structures, widely used for proteins and small molecules.</p>
                 <div class="detail-meta">
-                    <span class="badge badge-area">Visualização Molecular</span>
-                    <span class="badge badge-price price-academic">Grátis Acadêmico / Pago Comercial</span>
-                    <span class="badge badge-applicability app-desktop">Desktop (Win/Mac/Linux)</span>
+                    <span class="badge badge-area" data-i18n-text="area.visualizacao">Visualização Molecular</span>
+                    <span class="badge badge-price price-academic" data-i18n-text="preco.academic">Grátis Acadêmico / Pago Comercial</span>
+                    <span class="badge badge-applicability app-desktop" data-i18n-text="app.desktop">Desktop</span>
                 </div>
             </div>
 
             <div class="detail-body">
                 <div class="grid-info">
                     <div class="info-card">
-                        <h4>Área de Estudo</h4>
-                        <p>Visualização Molecular</p>
+                        <h4 data-i18n-text="detalhe.secao.area">Área de Estudo</h4>
+                        <p data-i18n-text="area.visualizacao">Visualização Molecular</p>
                     </div>
                     <div class="info-card">
-                        <h4>Licença</h4>
-                        <p>Open Source (licença tipo BSD) e produto comercial PyMOL 3 mediante licença</p>
+                        <h4 data-i18n-text="detalhe.secao.licenca">Licença</h4>
+                        <p class="tr-pt" lang="pt-BR">Open Source (licença tipo BSD) e produto comercial PyMOL 3 mediante licença</p>
+                    <p class="tr-en" lang="en">Open source (BSD-style license) and the commercial PyMOL 3 product under license</p>
                     </div>
                     <div class="info-card">
-                        <h4>Preço para Uso</h4>
-                        <p>Grátis Acadêmico / Pago Comercial</p>
+                        <h4 data-i18n-text="detalhe.secao.preco">Preço para Uso</h4>
+                        <p data-i18n-text="preco.academic">Grátis Acadêmico / Pago Comercial</p>
                     </div>
                     <div class="info-card">
-                        <h4>Plataformas</h4>
+                        <h4 data-i18n-text="detalhe.secao.plataformas">Plataformas</h4>
                         <p>Windows, macOS, Linux</p>
                     </div>
                 </div>
 
                 <div class="info-section">
-                    <h3>Visão Geral</h3>
-                    <p>Sistema de visualização molecular patrocinado por usuários sobre uma fundação open source, mantido e distribuído pela Schrödinger. É amplamente usado para inspecionar estruturas, preparar imagens com ray tracing de qualidade de publicação e montar filmes, inclusive multi-estado com trajetórias de MD.</p>
+                    <h3 data-i18n-text="detalhe.secao.visao">Visão Geral</h3>
+                    <p class="tr-pt" lang="pt-BR">Sistema de visualização molecular patrocinado por usuários sobre uma fundação open source, mantido e distribuído pela Schrödinger. É amplamente usado para inspecionar estruturas, preparar imagens com ray tracing de qualidade de publicação e montar filmes, inclusive multi-estado com trajetórias de MD.</p>
+                    <p class="tr-en" lang="en">User-sponsored molecular visualization system built on an open source foundation, maintained and distributed by Schrödinger. It is widely used to inspect structures, prepare images with publication-quality ray tracing, and assemble movies, including multi-state ones with MD trajectories.</p>
                 </div>
 
                 <div class="info-section">
-                    <h3>Principais Recursos</h3>
+                    <h3 data-i18n-text="detalhe.secao.recursos">Principais Recursos</h3>
                     <ul class="recursos">
-                        <li>Renderização com ray tracing de qualidade de publicação</li>
-                        <li>Criação de filmes com timeline e interpolação de cenas</li>
-                        <li>Filmes multi-estado, incluindo estruturas de RMN e trajetórias de MD</li>
-                        <li>Seleções, estilos e análise de bolso de ligação</li>
-                        <li>Importação de cenas do Maestro</li>
-                        <li>Scripts e plugins em Python</li>
-                        <li>Arquivos de sessão para salvar e compartilhar cenários</li>
+                        <li class="tr-pt" lang="pt-BR">Renderização com ray tracing de qualidade de publicação</li>
+                    <li class="tr-en" lang="en">Rendering with publication-quality ray tracing</li>
+                        <li class="tr-pt" lang="pt-BR">Criação de filmes com timeline e interpolação de cenas</li>
+                    <li class="tr-en" lang="en">Movie creation with a timeline and scene interpolation</li>
+                        <li class="tr-pt" lang="pt-BR">Filmes multi-estado, incluindo estruturas de RMN e trajetórias de MD</li>
+                    <li class="tr-en" lang="en">Multi-state movies, including NMR structures and MD trajectories</li>
+                        <li class="tr-pt" lang="pt-BR">Seleções, estilos e análise de bolso de ligação</li>
+                    <li class="tr-en" lang="en">Selections, styles, and binding pocket analysis</li>
+                        <li class="tr-pt" lang="pt-BR">Importação de cenas do Maestro</li>
+                    <li class="tr-en" lang="en">Import of scenes from Maestro</li>
+                        <li class="tr-pt" lang="pt-BR">Scripts e plugins em Python</li>
+                    <li class="tr-en" lang="en">Python scripts and plugins</li>
+                        <li class="tr-pt" lang="pt-BR">Arquivos de sessão para salvar e compartilhar cenários</li>
+                    <li class="tr-en" lang="en">Session files to save and share scenes</li>
                     </ul>
                 </div>
 
                 <div class="info-section">
-                    <h3>Tags</h3>
+                    <h3 data-i18n-text="detalhe.secao.tags">Tags</h3>
                     <div class="tags">
                         <span class="tag">Visualização 3D</span>
                         <span class="tag">Proteínas</span>
@@ -134,48 +146,50 @@
                 </div>
 
                 <div class="info-section">
-                    <h3>Como citar</h3>
+                    <h3 data-i18n-text="detalhe.secao.citar">Como Citar</h3>
                     <div class="citacao">
                         <p>The PyMOL Molecular Graphics System, Version 3.0, Schrödinger, LLC.</p>
                     </div>
                 </div>
                 <div class="info-section">
-                    <h3>Links Úteis</h3>
+                    <h3 data-i18n-text="detalhe.secao.links">Links Úteis</h3>
                     <div class="links-grid">
                     <a class="link-card" href="https://pymol.org/" target="_blank" rel="noopener noreferrer">
-                        <span>🔗 Site Oficial</span>
+                        <span data-i18n-text="detalhe.link.site">🔗 Site Oficial</span>
                         <span class="domain">pymol.org</span>
                     </a>
                     <a class="link-card" href="https://pymol.org/2/" target="_blank" rel="noopener noreferrer">
-                        <span>⬇️ Download / Instalação</span>
+                        <span data-i18n-text="detalhe.link.download">⬇️ Download / Instalação</span>
                         <span class="domain">pymol.org</span>
                     </a>
                     <a class="link-card" href="https://pymol.org/dokuwiki/" target="_blank" rel="noopener noreferrer">
-                        <span>📖 Documentação</span>
+                        <span data-i18n-text="detalhe.link.documentacao">📖 Documentação</span>
                         <span class="domain">pymol.org</span>
                     </a>
                     <a class="link-card" href="https://pymol.org/dokuwiki/doku.php?id=tutorials" target="_blank" rel="noopener noreferrer">
-                        <span>🎓 Tutoriais</span>
+                        <span data-i18n-text="detalhe.link.tutorial">🎓 Tutoriais</span>
                         <span class="domain">pymol.org</span>
                     </a>
                     <a class="link-card" href="https://pymol.org/support.html" target="_blank" rel="noopener noreferrer">
-                        <span>💬 Suporte / Comunidade</span>
+                        <span data-i18n-text="detalhe.link.suporte">💬 Suporte / Comunidade</span>
                         <span class="domain">pymol.org</span>
                     </a>
                     <a class="link-card" href="https://github.com/schrodinger/pymol-open-source" target="_blank" rel="noopener noreferrer">
-                        <span>🧩 Código-fonte</span>
+                        <span data-i18n-text="detalhe.link.codigo">🧩 Código-fonte</span>
                         <span class="domain">github.com</span>
                     </a>
                     </div>
                 </div>
 
-                <p class="aviso">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
+                <p class="aviso" data-i18n="detalhe.verificado">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
             </div>
         </div>
     </div>
 <footer class="site-footer">
-                    <span>Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
-                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;">Desenvolvido pelo Pople Computational Chemistry</div>
+                    <span data-i18n="rodape.sugerirSub">Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
+                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;"><span data-i18n-text="rodape.credito">Desenvolvido pelo Pople Computational Chemistry Laboratory</span></div>
                 </footer>
+<script src="../i18n.js"></script>
+<script>I18N.init();</script>
 </body>
 </html>

@@ -60,71 +60,80 @@
         .aviso { margin-top: 1.5rem; font-size: 0.85rem; color: #777; background: #f0f4ff; border: 1px solid #e1e8ff; border-radius: 8px; padding: 0.9rem 1.1rem; }
         .website-link { display: inline-flex; align-items: center; gap: 0.5rem; background: #1a2a6c; color: white; padding: 0.8rem 1.5rem; border-radius: 6px; text-decoration: none; font-weight: 600; transition: background 0.2s; }
         .website-link:hover { background: #1a2a6c; }
+        html[lang="en"] .tr-pt { display: none; }
+        html:not([lang="en"]) .tr-en { display: none; }
         @media (max-width: 768px) { .container { padding: 1rem; } header h1 { font-size: 1.8rem; } .detail-body { padding: 1.25rem; } .recursos { grid-template-columns: 1fr; } }
         .site-footer { width: 100%; margin: 0 auto; padding: 0 clamp(1rem, 2.5vw, 3rem) 2.5rem; display: flex; flex-direction: column; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: #1a2a6c; text-align: center; }
     </style>
 </head>
 <body>
     <header>
-        <h1><a href="../index.html" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;">CompMol</a></h1>
-        <p>Portal de Aplicações Computacionais Moleculares</p>
+        <h1><a href="../index.html" data-i18n-aria-label="marca.voltarAria" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;"><span data-i18n="marca.nome">CompMol</span></a></h1>
+        <p data-i18n="marca.tagline">Portal de Aplicações Computacionais Moleculares</p>
     </header>
 
     <div class="container">
         <div class="nav-back">
-            <a href="../index.html">← Voltar à lista de softwares</a>
+            <a href="../index.html" data-i18n-text="acao.voltar">← Voltar à lista de softwares</a>
         </div>
 
         <div class="software-detail">
             <div class="detail-header">
                 <h2>NGLview</h2>
-                <p class="detail-subtitle">Widget interativo de visualização molecular para notebooks Jupyter, baseado na engine NGL.</p>
+                <p class="detail-subtitle tr-pt" lang="pt-BR">Widget interativo de visualização molecular para notebooks Jupyter, baseado na engine NGL.</p>
+                    <p class="detail-subtitle tr-en" lang="en">Interactive molecular visualization widget for Jupyter notebooks, based on the NGL engine.</p>
                 <div class="detail-meta">
-                    <span class="badge badge-area">Visualização Molecular</span>
-                    <span class="badge badge-price price-free">Gratuito / Open Source</span>
-                    <span class="badge badge-applicability app-web">Web / Nuvem</span>
-                    <span class="badge badge-applicability app-python">Python / Biblioteca</span>
+                    <span class="badge badge-area" data-i18n-text="area.visualizacao">Visualização Molecular</span>
+                    <span class="badge badge-price price-free" data-i18n-text="preco.free">Gratuito / Open Source</span>
+                    <span class="badge badge-applicability app-web" data-i18n-text="app.web">Web / Nuvem</span>
+                    <span class="badge badge-applicability app-python" data-i18n-text="app.python">Python / Biblioteca</span>
                 </div>
             </div>
 
             <div class="detail-body">
                 <div class="grid-info">
                     <div class="info-card">
-                        <h4>Área de Estudo</h4>
-                        <p>Visualização Molecular</p>
+                        <h4 data-i18n-text="detalhe.secao.area">Área de Estudo</h4>
+                        <p data-i18n-text="area.visualizacao">Visualização Molecular</p>
                     </div>
                     <div class="info-card">
-                        <h4>Licença</h4>
+                        <h4 data-i18n-text="detalhe.secao.licenca">Licença</h4>
                         <p>MIT</p>
                     </div>
                     <div class="info-card">
-                        <h4>Preço para Uso</h4>
-                        <p>Gratuito / Open Source</p>
+                        <h4 data-i18n-text="detalhe.secao.preco">Preço para Uso</h4>
+                        <p data-i18n-text="preco.free">Gratuito / Open Source</p>
                     </div>
                     <div class="info-card">
-                        <h4>Plataformas</h4>
+                        <h4 data-i18n-text="detalhe.secao.plataformas">Plataformas</h4>
                         <p>Linux, macOS, Windows</p>
                     </div>
                 </div>
 
                 <div class="info-section">
-                    <h3>Visão Geral</h3>
-                    <p>O NGLview incorpora o visualizador WebGL NGLmol dentro de notebooks Jupyter e do JupyterLab, permitindo rodar trajetórias de dinâmica molecular, inspecionar estruturas e ajustar estilo, representação e cor de forma interativa. É instalável por pip e conda e se integra ao Biopython e a ferramentas de análise de simulação, o que o tornou a escolha comum para ensinar e relatar resultados de dinâmica molecular em cadernos executáveis.</p>
+                    <h3 data-i18n-text="detalhe.secao.visao">Visão Geral</h3>
+                    <p class="tr-pt" lang="pt-BR">O NGLview incorpora o visualizador WebGL NGLmol dentro de notebooks Jupyter e do JupyterLab, permitindo rodar trajetórias de dinâmica molecular, inspecionar estruturas e ajustar estilo, representação e cor de forma interativa. É instalável por pip e conda e se integra ao Biopython e a ferramentas de análise de simulação, o que o tornou a escolha comum para ensinar e relatar resultados de dinâmica molecular em cadernos executáveis.</p>
+                    <p class="tr-en" lang="en">NGLview embeds the NGLmol WebGL viewer within Jupyter notebooks and JupyterLab, allowing you to play molecular dynamics trajectories, inspect structures and adjust style, representation and color interactively. It is installable via pip and conda and integrates with Biopython and simulation analysis tools, which has made it the common choice for teaching and reporting molecular dynamics results in executable notebooks.</p>
                 </div>
 
                 <div class="info-section">
-                    <h3>Principais Recursos</h3>
+                    <h3 data-i18n-text="detalhe.secao.recursos">Principais Recursos</h3>
                     <ul class="recursos">
-                        <li>Widget de visualização para Jupyter e JupyterLab</li>
-                        <li>Carregamento de trajetórias de dinâmica molecular</li>
-                        <li>Representações, estilos e seleções interativas</li>
-                        <li>Integração com Biopython e ferramentas de análise</li>
-                        <li>Instalação por pip e conda</li>
+                        <li class="tr-pt" lang="pt-BR">Widget de visualização para Jupyter e JupyterLab</li>
+                    <li class="tr-en" lang="en">Visualization widget for Jupyter and JupyterLab</li>
+                        <li class="tr-pt" lang="pt-BR">Carregamento de trajetórias de dinâmica molecular</li>
+                    <li class="tr-en" lang="en">Loading of molecular dynamics trajectories</li>
+                        <li class="tr-pt" lang="pt-BR">Representações, estilos e seleções interativas</li>
+                    <li class="tr-en" lang="en">Interactive representations, styles and selections</li>
+                        <li class="tr-pt" lang="pt-BR">Integração com Biopython e ferramentas de análise</li>
+                    <li class="tr-en" lang="en">Integration with Biopython and analysis tools</li>
+                        <li class="tr-pt" lang="pt-BR">Instalação por pip e conda</li>
+                    <li class="tr-en" lang="en">Installation via pip and conda</li>
                     </ul>
                 </div>
 
                 <div class="info-section">
-                    <h3>Tags</h3>
+                    <h3 data-i18n-text="detalhe.secao.tags">Tags</h3>
                     <div class="tags">
                         <span class="tag">Jupyter</span>
                         <span class="tag">Widget</span>
@@ -135,26 +144,28 @@
                 </div>
 
                 <div class="info-section">
-                    <h3>Links Úteis</h3>
+                    <h3 data-i18n-text="detalhe.secao.links">Links Úteis</h3>
                     <div class="links-grid">
                     <a class="link-card" href="https://github.com/nglviewer/nglview" target="_blank" rel="noopener noreferrer">
-                        <span>🔗 Site Oficial</span>
+                        <span data-i18n-text="detalhe.link.site">🔗 Site Oficial</span>
                         <span class="domain">github.com</span>
                     </a>
                     <a class="link-card" href="https://pypi.org/project/nglview/" target="_blank" rel="noopener noreferrer">
-                        <span>⬇️ Download / Instalação</span>
+                        <span data-i18n-text="detalhe.link.download">⬇️ Download / Instalação</span>
                         <span class="domain">pypi.org</span>
                     </a>
                     </div>
                 </div>
 
-                <p class="aviso">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
+                <p class="aviso" data-i18n="detalhe.verificado">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
             </div>
         </div>
     </div>
 <footer class="site-footer">
-                    <span>Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
-                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;">Desenvolvido pelo Pople Computational Chemistry</div>
+                    <span data-i18n="rodape.sugerirSub">Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
+                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;"><span data-i18n-text="rodape.credito">Desenvolvido pelo Pople Computational Chemistry Laboratory</span></div>
                 </footer>
+<script src="../i18n.js"></script>
+<script>I18N.init();</script>
 </body>
 </html>

@@ -60,72 +60,82 @@
         .aviso { margin-top: 1.5rem; font-size: 0.85rem; color: #777; background: #f0f4ff; border: 1px solid #e1e8ff; border-radius: 8px; padding: 0.9rem 1.1rem; }
         .website-link { display: inline-flex; align-items: center; gap: 0.5rem; background: #1a2a6c; color: white; padding: 0.8rem 1.5rem; border-radius: 6px; text-decoration: none; font-weight: 600; transition: background 0.2s; }
         .website-link:hover { background: #1a2a6c; }
+        html[lang="en"] .tr-pt { display: none; }
+        html:not([lang="en"]) .tr-en { display: none; }
         @media (max-width: 768px) { .container { padding: 1rem; } header h1 { font-size: 1.8rem; } .detail-body { padding: 1.25rem; } .recursos { grid-template-columns: 1fr; } }
         .site-footer { width: 100%; margin: 0 auto; padding: 0 clamp(1rem, 2.5vw, 3rem) 2.5rem; display: flex; flex-direction: column; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: #1a2a6c; text-align: center; }
     </style>
 </head>
 <body>
     <header>
-        <h1><a href="../index.html" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;">CompMol</a></h1>
-        <p>Portal de Aplicações Computacionais Moleculares</p>
+        <h1><a href="../index.html" data-i18n-aria-label="marca.voltarAria" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;"><span data-i18n="marca.nome">CompMol</span></a></h1>
+        <p data-i18n="marca.tagline">Portal de Aplicações Computacionais Moleculares</p>
     </header>
 
     <div class="container">
         <div class="nav-back">
-            <a href="../index.html">← Voltar à lista de softwares</a>
+            <a href="../index.html" data-i18n-text="acao.voltar">← Voltar à lista de softwares</a>
         </div>
 
         <div class="software-detail">
             <div class="detail-header">
                 <h2>MOPAC</h2>
-                <p class="detail-subtitle">Pacote semiempírico histórico (AM1, PM6, PM7), hoje distribuído como projeto open source.</p>
+                <p class="detail-subtitle tr-pt" lang="pt-BR">Pacote semiempírico histórico (AM1, PM6, PM7), hoje distribuído como projeto open source.</p>
+                    <p class="detail-subtitle tr-en" lang="en">Historical semiempirical package (AM1, PM6, PM7), now distributed as an open source project.</p>
                 <div class="detail-meta">
-                    <span class="badge badge-area">Química Quântica</span>
-                    <span class="badge badge-price price-free">Gratuito / Open Source</span>
-                    <span class="badge badge-applicability app-cli">CLI / Linha de Comando</span>
-                    <span class="badge badge-applicability app-python">Python / Biblioteca</span>
-                    <span class="badge badge-applicability app-desktop">Desktop (Win/Mac/Linux)</span>
+                    <span class="badge badge-area" data-i18n-text="area.quimica-quantica">Química Quântica</span>
+                    <span class="badge badge-price price-free" data-i18n-text="preco.free">Gratuito / Open Source</span>
+                    <span class="badge badge-applicability app-cli" data-i18n-text="app.cli">CLI / Linha de Comando</span>
+                    <span class="badge badge-applicability app-python" data-i18n-text="app.python">Python / Biblioteca</span>
+                    <span class="badge badge-applicability app-desktop" data-i18n-text="app.desktop">Desktop</span>
                 </div>
             </div>
 
             <div class="detail-body">
                 <div class="grid-info">
                     <div class="info-card">
-                        <h4>Área de Estudo</h4>
-                        <p>Química Quântica</p>
+                        <h4 data-i18n-text="detalhe.secao.area">Área de Estudo</h4>
+                        <p data-i18n-text="area.quimica-quantica">Química Quântica</p>
                     </div>
                     <div class="info-card">
-                        <h4>Licença</h4>
-                        <p>Apache-2.0 (versão open source atual, mantida com o MolSSI)</p>
+                        <h4 data-i18n-text="detalhe.secao.licenca">Licença</h4>
+                        <p class="tr-pt" lang="pt-BR">Apache-2.0 (versão open source atual, mantida com o MolSSI)</p>
+                    <p class="tr-en" lang="en">Apache-2.0 (current open source version, maintained with MolSSI)</p>
                     </div>
                     <div class="info-card">
-                        <h4>Preço para Uso</h4>
-                        <p>Gratuito / Open Source</p>
+                        <h4 data-i18n-text="detalhe.secao.preco">Preço para Uso</h4>
+                        <p data-i18n-text="preco.free">Gratuito / Open Source</p>
                     </div>
                     <div class="info-card">
-                        <h4>Plataformas</h4>
+                        <h4 data-i18n-text="detalhe.secao.plataformas">Plataformas</h4>
                         <p>Linux, macOS, Windows</p>
                     </div>
                 </div>
 
                 <div class="info-section">
-                    <h3>Visão Geral</h3>
-                    <p>O MOPAC ('Enabling simple, low-cost quantum chemistry calculations since 1983') implementa os modelos semiempíricos AM1, PM6 e PM7, o modelo de solvatação implícita COSMO, o solver MOZYME para cálculos de camada fechada rápidos e tratamento periódico 1D, 2D e 3D no ponto gama. O desenvolvimento comercial terminou no MOPAC2016 e a versão atual é mantida como projeto aberto, com instaladores para Linux, macOS e Windows, pacote conda-forge e código no GitHub.</p>
+                    <h3 data-i18n-text="detalhe.secao.visao">Visão Geral</h3>
+                    <p class="tr-pt" lang="pt-BR">O MOPAC ('Enabling simple, low-cost quantum chemistry calculations since 1983') implementa os modelos semiempíricos AM1, PM6 e PM7, o modelo de solvatação implícita COSMO, o solver MOZYME para cálculos de camada fechada rápidos e tratamento periódico 1D, 2D e 3D no ponto gama. O desenvolvimento comercial terminou no MOPAC2016 e a versão atual é mantida como projeto aberto, com instaladores para Linux, macOS e Windows, pacote conda-forge e código no GitHub.</p>
+                    <p class="tr-en" lang="en">MOPAC ('Enabling simple, low-cost quantum chemistry calculations since 1983') implements the AM1, PM6, and PM7 semiempirical models, the COSMO implicit solvation model, the MOZYME solver for fast closed-shell calculations, and 1D, 2D, and 3D periodic treatment at the gamma point. Commercial development ended with MOPAC2016 and the current version is maintained as an open project, with installers for Linux, macOS, and Windows, a conda-forge package, and code on GitHub.</p>
                 </div>
 
                 <div class="info-section">
-                    <h3>Principais Recursos</h3>
+                    <h3 data-i18n-text="detalhe.secao.recursos">Principais Recursos</h3>
                     <ul class="recursos">
-                        <li>Modelos AM1, PM6 e PM7</li>
-                        <li>Solvatação implícita COSMO</li>
-                        <li>Solver MOZYME</li>
-                        <li>Tratamento periódico 1D-3D no ponto gama</li>
-                        <li>API e uso via linha de comando</li>
+                        <li class="tr-pt" lang="pt-BR">Modelos AM1, PM6 e PM7</li>
+                    <li class="tr-en" lang="en">AM1, PM6, and PM7 models</li>
+                        <li class="tr-pt" lang="pt-BR">Solvatação implícita COSMO</li>
+                    <li class="tr-en" lang="en">COSMO implicit solvation</li>
+                        <li class="tr-pt" lang="pt-BR">Solver MOZYME</li>
+                    <li class="tr-en" lang="en">MOZYME solver</li>
+                        <li class="tr-pt" lang="pt-BR">Tratamento periódico 1D-3D no ponto gama</li>
+                    <li class="tr-en" lang="en">1D-3D periodic treatment at the gamma point</li>
+                        <li class="tr-pt" lang="pt-BR">API e uso via linha de comando</li>
+                    <li class="tr-en" lang="en">API and command-line use</li>
                     </ul>
                 </div>
 
                 <div class="info-section">
-                    <h3>Tags</h3>
+                    <h3 data-i18n-text="detalhe.secao.tags">Tags</h3>
                     <div class="tags">
                         <span class="tag">Semiempírico</span>
                         <span class="tag">PM7</span>
@@ -136,38 +146,40 @@
                 </div>
 
                 <div class="info-section">
-                    <h3>Links Úteis</h3>
+                    <h3 data-i18n-text="detalhe.secao.links">Links Úteis</h3>
                     <div class="links-grid">
                     <a class="link-card" href="https://openmopac.net/" target="_blank" rel="noopener noreferrer">
-                        <span>🔗 Site Oficial</span>
+                        <span data-i18n-text="detalhe.link.site">🔗 Site Oficial</span>
                         <span class="domain">openmopac.net</span>
                     </a>
                     <a class="link-card" href="https://openmopac.net/download/" target="_blank" rel="noopener noreferrer">
-                        <span>⬇️ Download / Instalação</span>
+                        <span data-i18n-text="detalhe.link.download">⬇️ Download / Instalação</span>
                         <span class="domain">openmopac.net</span>
                     </a>
                     <a class="link-card" href="https://openmopac.net/Manual" target="_blank" rel="noopener noreferrer">
-                        <span>📖 Documentação</span>
+                        <span data-i18n-text="detalhe.link.documentacao">📖 Documentação</span>
                         <span class="domain">openmopac.net</span>
                     </a>
                     <a class="link-card" href="https://openmopac.net/guides/" target="_blank" rel="noopener noreferrer">
-                        <span>🎓 Tutoriais</span>
+                        <span data-i18n-text="detalhe.link.tutorial">🎓 Tutoriais</span>
                         <span class="domain">openmopac.net</span>
                     </a>
                     <a class="link-card" href="https://github.com/openmopac/mopac" target="_blank" rel="noopener noreferrer">
-                        <span>🧩 Código-fonte</span>
+                        <span data-i18n-text="detalhe.link.codigo">🧩 Código-fonte</span>
                         <span class="domain">github.com</span>
                     </a>
                     </div>
                 </div>
 
-                <p class="aviso">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
+                <p class="aviso" data-i18n="detalhe.verificado">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
             </div>
         </div>
     </div>
 <footer class="site-footer">
-                    <span>Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
-                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;">Desenvolvido pelo Pople Computational Chemistry</div>
+                    <span data-i18n="rodape.sugerirSub">Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
+                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;"><span data-i18n-text="rodape.credito">Desenvolvido pelo Pople Computational Chemistry Laboratory</span></div>
                 </footer>
+<script src="../i18n.js"></script>
+<script>I18N.init();</script>
 </body>
 </html>

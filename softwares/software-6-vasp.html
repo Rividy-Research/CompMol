@@ -60,72 +60,83 @@
         .aviso { margin-top: 1.5rem; font-size: 0.85rem; color: #777; background: #f0f4ff; border: 1px solid #e1e8ff; border-radius: 8px; padding: 0.9rem 1.1rem; }
         .website-link { display: inline-flex; align-items: center; gap: 0.5rem; background: #1a2a6c; color: white; padding: 0.8rem 1.5rem; border-radius: 6px; text-decoration: none; font-weight: 600; transition: background 0.2s; }
         .website-link:hover { background: #1a2a6c; }
+        html[lang="en"] .tr-pt { display: none; }
+        html:not([lang="en"]) .tr-en { display: none; }
         @media (max-width: 768px) { .container { padding: 1rem; } header h1 { font-size: 1.8rem; } .detail-body { padding: 1.25rem; } .recursos { grid-template-columns: 1fr; } }
         .site-footer { width: 100%; margin: 0 auto; padding: 0 clamp(1rem, 2.5vw, 3rem) 2.5rem; display: flex; flex-direction: column; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: #1a2a6c; text-align: center; }
     </style>
 </head>
 <body>
     <header>
-        <h1><a href="../index.html" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;">CompMol</a></h1>
-        <p>Portal de Aplicações Computacionais Moleculares</p>
+        <h1><a href="../index.html" data-i18n-aria-label="marca.voltarAria" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;"><span data-i18n="marca.nome">CompMol</span></a></h1>
+        <p data-i18n="marca.tagline">Portal de Aplicações Computacionais Moleculares</p>
     </header>
 
     <div class="container">
         <div class="nav-back">
-            <a href="../index.html">← Voltar à lista de softwares</a>
+            <a href="../index.html" data-i18n-text="acao.voltar">← Voltar à lista de softwares</a>
         </div>
 
         <div class="software-detail">
             <div class="detail-header">
                 <h2>VASP</h2>
-                <p class="detail-subtitle">Vienna Ab initio Simulation Package para cálculos de DFT de sólidos, superfícies e materiais cristalinos.</p>
+                <p class="detail-subtitle tr-pt" lang="pt-BR">Vienna Ab initio Simulation Package para cálculos de DFT de sólidos, superfícies e materiais cristalinos.</p>
+                    <p class="detail-subtitle tr-en" lang="en">Vienna Ab initio Simulation Package for DFT calculations of solids, surfaces and crystalline materials.</p>
                 <div class="detail-meta">
-                    <span class="badge badge-area">DFT e Sólidos</span>
-                    <span class="badge badge-price price-paid">Pago / Comercial</span>
-                    <span class="badge badge-applicability app-hpc">HPC / Supercomputadores</span>
+                    <span class="badge badge-area" data-i18n-text="area.dft-solidos">DFT e Sólidos</span>
+                    <span class="badge badge-price price-paid" data-i18n-text="preco.paid">Pago / Comercial</span>
+                    <span class="badge badge-applicability app-hpc" data-i18n-text="app.hpc">HPC / Supercomputadores</span>
                 </div>
             </div>
 
             <div class="detail-body">
                 <div class="grid-info">
                     <div class="info-card">
-                        <h4>Área de Estudo</h4>
-                        <p>DFT e Sólidos</p>
+                        <h4 data-i18n-text="detalhe.secao.area">Área de Estudo</h4>
+                        <p data-i18n-text="area.dft-solidos">DFT e Sólidos</p>
                     </div>
                     <div class="info-card">
-                        <h4>Licença</h4>
-                        <p>Comercial (licenciamento obrigatório via registro)</p>
+                        <h4 data-i18n-text="detalhe.secao.licenca">Licença</h4>
+                        <p class="tr-pt" lang="pt-BR">Comercial (licenciamento obrigatório via registro)</p>
+                    <p class="tr-en" lang="en">Commercial (licensing mandatory via registration)</p>
                     </div>
                     <div class="info-card">
-                        <h4>Preço para Uso</h4>
-                        <p>Pago / Comercial</p>
+                        <h4 data-i18n-text="detalhe.secao.preco">Preço para Uso</h4>
+                        <p data-i18n-text="preco.paid">Pago / Comercial</p>
                     </div>
                     <div class="info-card">
-                        <h4>Plataformas</h4>
-                        <p>Não especificado no site oficial</p>
+                        <h4 data-i18n-text="detalhe.secao.plataformas">Plataformas</h4>
+                        <p data-i18n-text="detalhe.plataformas.nenhum">Não especificado no site oficial</p>
                     </div>
                 </div>
 
                 <div class="info-section">
-                    <h3>Visão Geral</h3>
-                    <p>Pacote para modelagem de materiais em escala atômica a partir de primeiros princípios, desenvolvido na Universidade de Viena. É um código comercial licenciado, amplamente usado em física, química e ciência dos materiais para cálculos de estrutura eletrônica e simulações atomísticas.</p>
+                    <h3 data-i18n-text="detalhe.secao.visao">Visão Geral</h3>
+                    <p class="tr-pt" lang="pt-BR">Pacote para modelagem de materiais em escala atômica a partir de primeiros princípios, desenvolvido na Universidade de Viena. É um código comercial licenciado, amplamente usado em física, química e ciência dos materiais para cálculos de estrutura eletrônica e simulações atomísticas.</p>
+                    <p class="tr-en" lang="en">Package for atomistic materials modeling from first principles, developed at the University of Vienna. It is a licensed commercial code, widely used in physics, chemistry and materials science for electronic structure calculations and atomistic simulations.</p>
                 </div>
 
                 <div class="info-section">
-                    <h3>Principais Recursos</h3>
+                    <h3 data-i18n-text="detalhe.secao.recursos">Principais Recursos</h3>
                     <ul class="recursos">
-                        <li>DFT com base de ondas planas</li>
-                        <li>Pseudopotenciais PAW e ultrasuaves</li>
-                        <li>Dinâmica molecular ab initio</li>
-                        <li>Funcionais de troca-correlação incluindo meta-GGA e híbridos</li>
-                        <li>Espectroscopia many-body (GW, BSE, XAS)</li>
-                        <li>Fónons e RMN de estado sólido</li>
+                        <li class="tr-pt" lang="pt-BR">DFT com base de ondas planas</li>
+                    <li class="tr-en" lang="en">DFT with a plane-wave basis</li>
+                        <li class="tr-pt" lang="pt-BR">Pseudopotenciais PAW e ultrasuaves</li>
+                    <li class="tr-en" lang="en">PAW and ultrasoft pseudopotentials</li>
+                        <li class="tr-pt" lang="pt-BR">Dinâmica molecular ab initio</li>
+                    <li class="tr-en" lang="en">Ab initio molecular dynamics</li>
+                        <li class="tr-pt" lang="pt-BR">Funcionais de troca-correlação incluindo meta-GGA e híbridos</li>
+                    <li class="tr-en" lang="en">Exchange-correlation functionals including meta-GGA and hybrids</li>
+                        <li class="tr-pt" lang="pt-BR">Espectroscopia many-body (GW, BSE, XAS)</li>
+                    <li class="tr-en" lang="en">Many-body spectroscopy (GW, BSE, XAS)</li>
+                        <li class="tr-pt" lang="pt-BR">Fónons e RMN de estado sólido</li>
+                    <li class="tr-en" lang="en">Phonons and solid-state NMR</li>
                         <li>Machine-learned force fields</li>
                     </ul>
                 </div>
 
                 <div class="info-section">
-                    <h3>Tags</h3>
+                    <h3 data-i18n-text="detalhe.secao.tags">Tags</h3>
                     <div class="tags">
                         <span class="tag">DFT</span>
                         <span class="tag">Sólidos</span>
@@ -135,48 +146,50 @@
                 </div>
 
                 <div class="info-section">
-                    <h3>Como citar</h3>
+                    <h3 data-i18n-text="detalhe.secao.citar">Como Citar</h3>
                     <div class="citacao">
                         <p>G. Kresse e J. Furthmüller, Efficient iterative schemes for ab initio total-energy calculations using a plane-wave basis set, Phys. Rev. B 54, 11169 (1996). &nbsp;<a href="https://doi.org/10.1103/PhysRevB.54.11169" target="_blank" rel="noopener noreferrer">DOI</a></p>
                     </div>
                 </div>
                 <div class="info-section">
-                    <h3>Links Úteis</h3>
+                    <h3 data-i18n-text="detalhe.secao.links">Links Úteis</h3>
                     <div class="links-grid">
                     <a class="link-card" href="https://www.vasp.at" target="_blank" rel="noopener noreferrer">
-                        <span>🔗 Site Oficial</span>
+                        <span data-i18n-text="detalhe.link.site">🔗 Site Oficial</span>
                         <span class="domain">vasp.at</span>
                     </a>
                     <a class="link-card" href="https://www.vasp.at/sign_in/registration_form/" target="_blank" rel="noopener noreferrer">
-                        <span>⬇️ Download / Instalação</span>
+                        <span data-i18n-text="detalhe.link.download">⬇️ Download / Instalação</span>
                         <span class="domain">vasp.at</span>
                     </a>
                     <a class="link-card" href="https://www.vasp.at/wiki/" target="_blank" rel="noopener noreferrer">
-                        <span>📖 Documentação</span>
+                        <span data-i18n-text="detalhe.link.documentacao">📖 Documentação</span>
                         <span class="domain">vasp.at</span>
                     </a>
                     <a class="link-card" href="https://www.vasp.at/tutorials/latest/" target="_blank" rel="noopener noreferrer">
-                        <span>🎓 Tutoriais</span>
+                        <span data-i18n-text="detalhe.link.tutorial">🎓 Tutoriais</span>
                         <span class="domain">vasp.at</span>
                     </a>
                     <a class="link-card" href="https://www.vasp.at/forum/" target="_blank" rel="noopener noreferrer">
-                        <span>💬 Suporte / Comunidade</span>
+                        <span data-i18n-text="detalhe.link.suporte">💬 Suporte / Comunidade</span>
                         <span class="domain">vasp.at</span>
                     </a>
                     <a class="link-card" href="https://www.vasp.at/learn/papers/" target="_blank" rel="noopener noreferrer">
-                        <span>📄 Publicação / Citação</span>
+                        <span data-i18n-text="detalhe.link.publicacao">📄 Publicação / Citação</span>
                         <span class="domain">vasp.at</span>
                     </a>
                     </div>
                 </div>
 
-                <p class="aviso">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
+                <p class="aviso" data-i18n="detalhe.verificado">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
             </div>
         </div>
     </div>
 <footer class="site-footer">
-                    <span>Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
-                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;">Desenvolvido pelo Pople Computational Chemistry</div>
+                    <span data-i18n="rodape.sugerirSub">Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
+                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;"><span data-i18n-text="rodape.credito">Desenvolvido pelo Pople Computational Chemistry Laboratory</span></div>
                 </footer>
+<script src="../i18n.js"></script>
+<script>I18N.init();</script>
 </body>
 </html>

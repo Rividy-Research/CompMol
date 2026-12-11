@@ -60,72 +60,84 @@
         .aviso { margin-top: 1.5rem; font-size: 0.85rem; color: #777; background: #f0f4ff; border: 1px solid #e1e8ff; border-radius: 8px; padding: 0.9rem 1.1rem; }
         .website-link { display: inline-flex; align-items: center; gap: 0.5rem; background: #1a2a6c; color: white; padding: 0.8rem 1.5rem; border-radius: 6px; text-decoration: none; font-weight: 600; transition: background 0.2s; }
         .website-link:hover { background: #1a2a6c; }
+        html[lang="en"] .tr-pt { display: none; }
+        html:not([lang="en"]) .tr-en { display: none; }
         @media (max-width: 768px) { .container { padding: 1rem; } header h1 { font-size: 1.8rem; } .detail-body { padding: 1.25rem; } .recursos { grid-template-columns: 1fr; } }
         .site-footer { width: 100%; margin: 0 auto; padding: 0 clamp(1rem, 2.5vw, 3rem) 2.5rem; display: flex; flex-direction: column; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: #1a2a6c; text-align: center; }
     </style>
 </head>
 <body>
     <header>
-        <h1><a href="../index.html" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;">CompMol</a></h1>
-        <p>Portal de Aplicações Computacionais Moleculares</p>
+        <h1><a href="../index.html" data-i18n-aria-label="marca.voltarAria" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;"><span data-i18n="marca.nome">CompMol</span></a></h1>
+        <p data-i18n="marca.tagline">Portal de Aplicações Computacionais Moleculares</p>
     </header>
 
     <div class="container">
         <div class="nav-back">
-            <a href="../index.html">← Voltar à lista de softwares</a>
+            <a href="../index.html" data-i18n-text="acao.voltar">← Voltar à lista de softwares</a>
         </div>
 
         <div class="software-detail">
             <div class="detail-header">
                 <h2>VMD</h2>
-                <p class="detail-subtitle">Visual Molecular Dynamics para visualização e animação de simulações de dinâmica molecular e biomoléculas.</p>
+                <p class="detail-subtitle tr-pt" lang="pt-BR">Visual Molecular Dynamics para visualização e animação de simulações de dinâmica molecular e biomoléculas.</p>
+                    <p class="detail-subtitle tr-en" lang="en">Visual Molecular Dynamics for visualizing and animating molecular dynamics simulations and biomolecules.</p>
                 <div class="detail-meta">
-                    <span class="badge badge-area">Visualização Molecular</span>
-                    <span class="badge badge-price price-free">Gratuito / Open Source</span>
-                    <span class="badge badge-applicability app-desktop">Desktop (Win/Mac/Linux)</span>
+                    <span class="badge badge-area" data-i18n-text="area.visualizacao">Visualização Molecular</span>
+                    <span class="badge badge-price price-free" data-i18n-text="preco.free">Gratuito / Open Source</span>
+                    <span class="badge badge-applicability app-desktop" data-i18n-text="app.desktop">Desktop</span>
                 </div>
             </div>
 
             <div class="detail-body">
                 <div class="grid-info">
                     <div class="info-card">
-                        <h4>Área de Estudo</h4>
-                        <p>Visualização Molecular</p>
+                        <h4 data-i18n-text="detalhe.secao.area">Área de Estudo</h4>
+                        <p data-i18n-text="area.visualizacao">Visualização Molecular</p>
                     </div>
                     <div class="info-card">
-                        <h4>Licença</h4>
-                        <p>Gratuito para uso acadêmico e de pesquisa (inclui código-fonte); uso comercial requer licença</p>
+                        <h4 data-i18n-text="detalhe.secao.licenca">Licença</h4>
+                        <p class="tr-pt" lang="pt-BR">Gratuito para uso acadêmico e de pesquisa (inclui código-fonte); uso comercial requer licença</p>
+                    <p class="tr-en" lang="en">Free for academic and research use (includes source code); commercial use requires a license</p>
                     </div>
                     <div class="info-card">
-                        <h4>Preço para Uso</h4>
-                        <p>Gratuito / Open Source</p>
+                        <h4 data-i18n-text="detalhe.secao.preco">Preço para Uso</h4>
+                        <p data-i18n-text="preco.free">Gratuito / Open Source</p>
                     </div>
                     <div class="info-card">
-                        <h4>Plataformas</h4>
+                        <h4 data-i18n-text="detalhe.secao.plataformas">Plataformas</h4>
                         <p>macOS, Unix, Windows</p>
                     </div>
                 </div>
 
                 <div class="info-section">
-                    <h3>Visão Geral</h3>
-                    <p>Programa de visualização molecular para exibir, animar e analisar grandes sistemas biomoleculares com gráficos 3D e scripting embutido, desenvolvido pelo Theoretical and Computational Biophysics Group da University of Illinois Urbana-Champaign. É distribuído gratuitamente, com código-fonte, para uso acadêmico e de pesquisa.</p>
+                    <h3 data-i18n-text="detalhe.secao.visao">Visão Geral</h3>
+                    <p class="tr-pt" lang="pt-BR">Programa de visualização molecular para exibir, animar e analisar grandes sistemas biomoleculares com gráficos 3D e scripting embutido, desenvolvido pelo Theoretical and Computational Biophysics Group da University of Illinois Urbana-Champaign. É distribuído gratuitamente, com código-fonte, para uso acadêmico e de pesquisa.</p>
+                    <p class="tr-en" lang="en">Molecular visualization program to display, animate, and analyze large biomolecular systems with 3D graphics and embedded scripting, developed by the Theoretical and Computational Biophysics Group at the University of Illinois Urbana-Champaign. It is distributed free of charge, with source code, for academic and research use.</p>
                 </div>
 
                 <div class="info-section">
-                    <h3>Principais Recursos</h3>
+                    <h3 data-i18n-text="detalhe.secao.recursos">Principais Recursos</h3>
                     <ul class="recursos">
-                        <li>Representações moleculares e biblioteca de plugins</li>
-                        <li>Leitura de ampla variedade de formatos moleculares</li>
-                        <li>Computação acelerada em GPU</li>
-                        <li>Dinâmica molecular interativa (IMD)</li>
-                        <li>Análise e visualização paralelas para simulações em escala celular</li>
-                        <li>Plugins de preparo e análise (QwikMD, ParseFEP, MDFF, ffTK, NMWiz)</li>
-                        <li>Ray tracing interativo e renderização de filmes 360º</li>
+                        <li class="tr-pt" lang="pt-BR">Representações moleculares e biblioteca de plugins</li>
+                    <li class="tr-en" lang="en">Molecular representations and a plugin library</li>
+                        <li class="tr-pt" lang="pt-BR">Leitura de ampla variedade de formatos moleculares</li>
+                    <li class="tr-en" lang="en">Reading of a wide variety of molecular formats</li>
+                        <li class="tr-pt" lang="pt-BR">Computação acelerada em GPU</li>
+                    <li class="tr-en" lang="en">GPU-accelerated computation</li>
+                        <li class="tr-pt" lang="pt-BR">Dinâmica molecular interativa (IMD)</li>
+                    <li class="tr-en" lang="en">Interactive molecular dynamics (IMD)</li>
+                        <li class="tr-pt" lang="pt-BR">Análise e visualização paralelas para simulações em escala celular</li>
+                    <li class="tr-en" lang="en">Parallel analysis and visualization for cell-scale simulations</li>
+                        <li class="tr-pt" lang="pt-BR">Plugins de preparo e análise (QwikMD, ParseFEP, MDFF, ffTK, NMWiz)</li>
+                    <li class="tr-en" lang="en">Preparation and analysis plugins (QwikMD, ParseFEP, MDFF, ffTK, NMWiz)</li>
+                        <li class="tr-pt" lang="pt-BR">Ray tracing interativo e renderização de filmes 360º</li>
+                    <li class="tr-en" lang="en">Interactive ray tracing and 360° movie rendering</li>
                     </ul>
                 </div>
 
                 <div class="info-section">
-                    <h3>Tags</h3>
+                    <h3 data-i18n-text="detalhe.secao.tags">Tags</h3>
                     <div class="tags">
                         <span class="tag">Visualização</span>
                         <span class="tag">MD</span>
@@ -135,48 +147,50 @@
                 </div>
 
                 <div class="info-section">
-                    <h3>Como citar</h3>
+                    <h3 data-i18n-text="detalhe.secao.citar">Como Citar</h3>
                     <div class="citacao">
                         <p>W. Humphrey, A. Dalke, K. Schulten, VMD - Visual Molecular Dynamics, J. Molec. Graphics 14, 33-38 (1996).</p>
                     </div>
                 </div>
                 <div class="info-section">
-                    <h3>Links Úteis</h3>
+                    <h3 data-i18n-text="detalhe.secao.links">Links Úteis</h3>
                     <div class="links-grid">
                     <a class="link-card" href="https://www.ks.uiuc.edu/Research/vmd/" target="_blank" rel="noopener noreferrer">
-                        <span>🔗 Site Oficial</span>
+                        <span data-i18n-text="detalhe.link.site">🔗 Site Oficial</span>
                         <span class="domain">ks.uiuc.edu</span>
                     </a>
                     <a class="link-card" href="https://www.ks.uiuc.edu/Development/Download/download.cgi?PackageName=VMD" target="_blank" rel="noopener noreferrer">
-                        <span>⬇️ Download / Instalação</span>
+                        <span data-i18n-text="detalhe.link.download">⬇️ Download / Instalação</span>
                         <span class="domain">ks.uiuc.edu</span>
                     </a>
                     <a class="link-card" href="https://www.ks.uiuc.edu/Research/vmd/current/ug/" target="_blank" rel="noopener noreferrer">
-                        <span>📖 Documentação</span>
+                        <span data-i18n-text="detalhe.link.documentacao">📖 Documentação</span>
                         <span class="domain">ks.uiuc.edu</span>
                     </a>
                     <a class="link-card" href="https://www.ks.uiuc.edu/Research/vmd/current/docs.html" target="_blank" rel="noopener noreferrer">
-                        <span>🎓 Tutoriais</span>
+                        <span data-i18n-text="detalhe.link.tutorial">🎓 Tutoriais</span>
                         <span class="domain">ks.uiuc.edu</span>
                     </a>
                     <a class="link-card" href="https://www.ks.uiuc.edu/Research/vmd/mailing_list/" target="_blank" rel="noopener noreferrer">
-                        <span>💬 Suporte / Comunidade</span>
+                        <span data-i18n-text="detalhe.link.suporte">💬 Suporte / Comunidade</span>
                         <span class="domain">ks.uiuc.edu</span>
                     </a>
                     <a class="link-card" href="https://www.ks.uiuc.edu/Research/vmd/allversions/cite.html" target="_blank" rel="noopener noreferrer">
-                        <span>📄 Publicação / Citação</span>
+                        <span data-i18n-text="detalhe.link.publicacao">📄 Publicação / Citação</span>
                         <span class="domain">ks.uiuc.edu</span>
                     </a>
                     </div>
                 </div>
 
-                <p class="aviso">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
+                <p class="aviso" data-i18n="detalhe.verificado">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
             </div>
         </div>
     </div>
 <footer class="site-footer">
-                    <span>Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
-                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;">Desenvolvido pelo Pople Computational Chemistry</div>
+                    <span data-i18n="rodape.sugerirSub">Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
+                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;"><span data-i18n-text="rodape.credito">Desenvolvido pelo Pople Computational Chemistry Laboratory</span></div>
                 </footer>
+<script src="../i18n.js"></script>
+<script>I18N.init();</script>
 </body>
 </html>

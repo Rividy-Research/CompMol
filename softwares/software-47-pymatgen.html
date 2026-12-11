@@ -60,72 +60,82 @@
         .aviso { margin-top: 1.5rem; font-size: 0.85rem; color: #777; background: #f0f4ff; border: 1px solid #e1e8ff; border-radius: 8px; padding: 0.9rem 1.1rem; }
         .website-link { display: inline-flex; align-items: center; gap: 0.5rem; background: #1a2a6c; color: white; padding: 0.8rem 1.5rem; border-radius: 6px; text-decoration: none; font-weight: 600; transition: background 0.2s; }
         .website-link:hover { background: #1a2a6c; }
+        html[lang="en"] .tr-pt { display: none; }
+        html:not([lang="en"]) .tr-en { display: none; }
         @media (max-width: 768px) { .container { padding: 1rem; } header h1 { font-size: 1.8rem; } .detail-body { padding: 1.25rem; } .recursos { grid-template-columns: 1fr; } }
         .site-footer { width: 100%; margin: 0 auto; padding: 0 clamp(1rem, 2.5vw, 3rem) 2.5rem; display: flex; flex-direction: column; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: #1a2a6c; text-align: center; }
     </style>
 </head>
 <body>
     <header>
-        <h1><a href="../index.html" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;">CompMol</a></h1>
-        <p>Portal de Aplicações Computacionais Moleculares</p>
+        <h1><a href="../index.html" data-i18n-aria-label="marca.voltarAria" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;"><span data-i18n="marca.nome">CompMol</span></a></h1>
+        <p data-i18n="marca.tagline">Portal de Aplicações Computacionais Moleculares</p>
     </header>
 
     <div class="container">
         <div class="nav-back">
-            <a href="../index.html">← Voltar à lista de softwares</a>
+            <a href="../index.html" data-i18n-text="acao.voltar">← Voltar à lista de softwares</a>
         </div>
 
         <div class="software-detail">
             <div class="detail-header">
                 <h2>pymatgen</h2>
-                <p class="detail-subtitle">Biblioteca Python para análise de materiais: estruturas cristalinas, diagramas de fase, defects e interface com o Materials Project.</p>
+                <p class="detail-subtitle tr-pt" lang="pt-BR">Biblioteca Python para análise de materiais: estruturas cristalinas, diagramas de fase, defects e interface com o Materials Project.</p>
+                    <p class="detail-subtitle tr-en" lang="en">Python library for materials analysis: crystal structures, phase diagrams, defects and interface with the Materials Project.</p>
                 <div class="detail-meta">
-                    <span class="badge badge-area">DFT e Sólidos</span>
-                    <span class="badge badge-price price-free">Gratuito / Open Source</span>
-                    <span class="badge badge-applicability app-python">Python / Biblioteca</span>
-                    <span class="badge badge-applicability app-cli">CLI / Linha de Comando</span>
+                    <span class="badge badge-area" data-i18n-text="area.dft-solidos">DFT e Sólidos</span>
+                    <span class="badge badge-price price-free" data-i18n-text="preco.free">Gratuito / Open Source</span>
+                    <span class="badge badge-applicability app-python" data-i18n-text="app.python">Python / Biblioteca</span>
+                    <span class="badge badge-applicability app-cli" data-i18n-text="app.cli">CLI / Linha de Comando</span>
                 </div>
             </div>
 
             <div class="detail-body">
                 <div class="grid-info">
                     <div class="info-card">
-                        <h4>Área de Estudo</h4>
-                        <p>DFT e Sólidos</p>
+                        <h4 data-i18n-text="detalhe.secao.area">Área de Estudo</h4>
+                        <p data-i18n-text="area.dft-solidos">DFT e Sólidos</p>
                     </div>
                     <div class="info-card">
-                        <h4>Licença</h4>
+                        <h4 data-i18n-text="detalhe.secao.licenca">Licença</h4>
                         <p>MIT</p>
                     </div>
                     <div class="info-card">
-                        <h4>Preço para Uso</h4>
-                        <p>Gratuito / Open Source</p>
+                        <h4 data-i18n-text="detalhe.secao.preco">Preço para Uso</h4>
+                        <p data-i18n-text="preco.free">Gratuito / Open Source</p>
                     </div>
                     <div class="info-card">
-                        <h4>Plataformas</h4>
+                        <h4 data-i18n-text="detalhe.secao.plataformas">Plataformas</h4>
                         <p>Linux, macOS, Windows</p>
                     </div>
                 </div>
 
                 <div class="info-section">
-                    <h3>Visão Geral</h3>
-                    <p>O pymatgen (Python Materials Genomics) é a biblioteca que sustenta o Materials Project. Oferece classes para Element, Site, Molecule e Structure, leitura e escrita de VASP, ABINIT, CIF, Gaussian e XYZ, análises de diagramas de fase, Pourbaix, difusão e reações, além de DOS e estrutura de bandas. Integra-se à REST API do Materials Project e ao Crystallography Open Database, exige Python 3.10+ e traz o utilitário de linha de comando pmg.</p>
+                    <h3 data-i18n-text="detalhe.secao.visao">Visão Geral</h3>
+                    <p class="tr-pt" lang="pt-BR">O pymatgen (Python Materials Genomics) é a biblioteca que sustenta o Materials Project. Oferece classes para Element, Site, Molecule e Structure, leitura e escrita de VASP, ABINIT, CIF, Gaussian e XYZ, análises de diagramas de fase, Pourbaix, difusão e reações, além de DOS e estrutura de bandas. Integra-se à REST API do Materials Project e ao Crystallography Open Database, exige Python 3.10+ e traz o utilitário de linha de comando pmg.</p>
+                    <p class="tr-en" lang="en">pymatgen (Python Materials Genomics) is the library that underpins the Materials Project. It offers classes for Element, Site, Molecule and Structure, reading and writing of VASP, ABINIT, CIF, Gaussian and XYZ formats, analyses of phase diagrams, Pourbaix, diffusion and reactions, in addition to DOS and band structure. It integrates with the Materials Project REST API and the Crystallography Open Database, requires Python 3.10+ and includes the pmg command-line utility.</p>
                 </div>
 
                 <div class="info-section">
-                    <h3>Principais Recursos</h3>
+                    <h3 data-i18n-text="detalhe.secao.recursos">Principais Recursos</h3>
                     <ul class="recursos">
-                        <li>Classes Element, Site, Molecule e Structure</li>
-                        <li>Importação/exportação de VASP, ABINIT, CIF, XYZ</li>
-                        <li>Diagramas de fase, Pourbaix e reações</li>
-                        <li>Análise de DOS e estrutura de bandas</li>
-                        <li>Integração com Materials Project e COD</li>
-                        <li>CLI pmg e complementos custodian/pymatgen-db</li>
+                        <li class="tr-pt" lang="pt-BR">Classes Element, Site, Molecule e Structure</li>
+                    <li class="tr-en" lang="en">Element, Site, Molecule and Structure classes</li>
+                        <li class="tr-pt" lang="pt-BR">Importação/exportação de VASP, ABINIT, CIF, XYZ</li>
+                    <li class="tr-en" lang="en">Import/export of VASP, ABINIT, CIF, XYZ</li>
+                        <li class="tr-pt" lang="pt-BR">Diagramas de fase, Pourbaix e reações</li>
+                    <li class="tr-en" lang="en">Phase diagrams, Pourbaix and reactions</li>
+                        <li class="tr-pt" lang="pt-BR">Análise de DOS e estrutura de bandas</li>
+                    <li class="tr-en" lang="en">DOS and band structure analysis</li>
+                        <li class="tr-pt" lang="pt-BR">Integração com Materials Project e COD</li>
+                    <li class="tr-en" lang="en">Integration with Materials Project and COD</li>
+                        <li class="tr-pt" lang="pt-BR">CLI pmg e complementos custodian/pymatgen-db</li>
+                    <li class="tr-en" lang="en">pmg CLI and custodian/pymatgen-db add-ons</li>
                     </ul>
                 </div>
 
                 <div class="info-section">
-                    <h3>Tags</h3>
+                    <h3 data-i18n-text="detalhe.secao.tags">Tags</h3>
                     <div class="tags">
                         <span class="tag">Python</span>
                         <span class="tag">Cristais</span>
@@ -136,36 +146,38 @@
                 </div>
 
                 <div class="info-section">
-                    <h3>Como citar</h3>
+                    <h3 data-i18n-text="detalhe.secao.citar">Como Citar</h3>
                     <div class="citacao">
                         <p>S. P. Ong et al., Comput. Mater. Sci. 68, 314-319 (2013). &nbsp;<a href="https://doi.org/10.1016/j.commatsci.2012.10.028" target="_blank" rel="noopener noreferrer">DOI</a></p>
                     </div>
                 </div>
                 <div class="info-section">
-                    <h3>Links Úteis</h3>
+                    <h3 data-i18n-text="detalhe.secao.links">Links Úteis</h3>
                     <div class="links-grid">
                     <a class="link-card" href="https://pymatgen.org/" target="_blank" rel="noopener noreferrer">
-                        <span>🔗 Site Oficial</span>
+                        <span data-i18n-text="detalhe.link.site">🔗 Site Oficial</span>
                         <span class="domain">pymatgen.org</span>
                     </a>
                     <a class="link-card" href="https://github.com/materialsproject/pymatgen" target="_blank" rel="noopener noreferrer">
-                        <span>🧩 Código-fonte</span>
+                        <span data-i18n-text="detalhe.link.codigo">🧩 Código-fonte</span>
                         <span class="domain">github.com</span>
                     </a>
                     <a class="link-card" href="https://doi.org/10.1016/j.commatsci.2012.10.028" target="_blank" rel="noopener noreferrer">
-                        <span>📄 Publicação / Citação</span>
+                        <span data-i18n-text="detalhe.link.publicacao">📄 Publicação / Citação</span>
                         <span class="domain">doi.org</span>
                     </a>
                     </div>
                 </div>
 
-                <p class="aviso">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
+                <p class="aviso" data-i18n="detalhe.verificado">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
             </div>
         </div>
     </div>
 <footer class="site-footer">
-                    <span>Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
-                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;">Desenvolvido pelo Pople Computational Chemistry</div>
+                    <span data-i18n="rodape.sugerirSub">Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
+                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;"><span data-i18n-text="rodape.credito">Desenvolvido pelo Pople Computational Chemistry Laboratory</span></div>
                 </footer>
+<script src="../i18n.js"></script>
+<script>I18N.init();</script>
 </body>
 </html>

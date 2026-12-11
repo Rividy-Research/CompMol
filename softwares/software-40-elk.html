@@ -60,73 +60,85 @@
         .aviso { margin-top: 1.5rem; font-size: 0.85rem; color: #777; background: #f0f4ff; border: 1px solid #e1e8ff; border-radius: 8px; padding: 0.9rem 1.1rem; }
         .website-link { display: inline-flex; align-items: center; gap: 0.5rem; background: #1a2a6c; color: white; padding: 0.8rem 1.5rem; border-radius: 6px; text-decoration: none; font-weight: 600; transition: background 0.2s; }
         .website-link:hover { background: #1a2a6c; }
+        html[lang="en"] .tr-pt { display: none; }
+        html:not([lang="en"]) .tr-en { display: none; }
         @media (max-width: 768px) { .container { padding: 1rem; } header h1 { font-size: 1.8rem; } .detail-body { padding: 1.25rem; } .recursos { grid-template-columns: 1fr; } }
         .site-footer { width: 100%; margin: 0 auto; padding: 0 clamp(1rem, 2.5vw, 3rem) 2.5rem; display: flex; flex-direction: column; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: #1a2a6c; text-align: center; }
     </style>
 </head>
 <body>
     <header>
-        <h1><a href="../index.html" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;">CompMol</a></h1>
-        <p>Portal de Aplicações Computacionais Moleculares</p>
+        <h1><a href="../index.html" data-i18n-aria-label="marca.voltarAria" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;"><span data-i18n="marca.nome">CompMol</span></a></h1>
+        <p data-i18n="marca.tagline">Portal de Aplicações Computacionais Moleculares</p>
     </header>
 
     <div class="container">
         <div class="nav-back">
-            <a href="../index.html">← Voltar à lista de softwares</a>
+            <a href="../index.html" data-i18n-text="acao.voltar">← Voltar à lista de softwares</a>
         </div>
 
         <div class="software-detail">
             <div class="detail-header">
                 <h2>Elk</h2>
-                <p class="detail-subtitle">Código FP-LAPW all-electron de estrutura eletrônica de sólidos, distribuído livremente sob a GPL.</p>
+                <p class="detail-subtitle tr-pt" lang="pt-BR">Código FP-LAPW all-electron de estrutura eletrônica de sólidos, distribuído livremente sob a GPL.</p>
+                    <p class="detail-subtitle tr-en" lang="en">FP-LAPW all-electron electronic structure code for solids, distributed freely under the GPL.</p>
                 <div class="detail-meta">
-                    <span class="badge badge-area">DFT e Sólidos</span>
-                    <span class="badge badge-price price-free">Gratuito / Open Source</span>
-                    <span class="badge badge-applicability app-cli">CLI / Linha de Comando</span>
-                    <span class="badge badge-applicability app-hpc">HPC / Supercomputadores</span>
+                    <span class="badge badge-area" data-i18n-text="area.dft-solidos">DFT e Sólidos</span>
+                    <span class="badge badge-price price-free" data-i18n-text="preco.free">Gratuito / Open Source</span>
+                    <span class="badge badge-applicability app-cli" data-i18n-text="app.cli">CLI / Linha de Comando</span>
+                    <span class="badge badge-applicability app-hpc" data-i18n-text="app.hpc">HPC / Supercomputadores</span>
                 </div>
             </div>
 
             <div class="detail-body">
                 <div class="grid-info">
                     <div class="info-card">
-                        <h4>Área de Estudo</h4>
-                        <p>DFT e Sólidos</p>
+                        <h4 data-i18n-text="detalhe.secao.area">Área de Estudo</h4>
+                        <p data-i18n-text="area.dft-solidos">DFT e Sólidos</p>
                     </div>
                     <div class="info-card">
-                        <h4>Licença</h4>
-                        <p>GNU GPL v3 ou posterior</p>
+                        <h4 data-i18n-text="detalhe.secao.licenca">Licença</h4>
+                        <p class="tr-pt" lang="pt-BR">GNU GPL v3 ou posterior</p>
+                    <p class="tr-en" lang="en">GNU GPL v3 or later</p>
                     </div>
                     <div class="info-card">
-                        <h4>Preço para Uso</h4>
-                        <p>Gratuito / Open Source</p>
+                        <h4 data-i18n-text="detalhe.secao.preco">Preço para Uso</h4>
+                        <p data-i18n-text="preco.free">Gratuito / Open Source</p>
                     </div>
                     <div class="info-card">
-                        <h4>Plataformas</h4>
-                        <p>Não especificado no site oficial</p>
+                        <h4 data-i18n-text="detalhe.secao.plataformas">Plataformas</h4>
+                        <p data-i18n-text="detalhe.plataformas.nenhum">Não especificado no site oficial</p>
                     </div>
                 </div>
 
                 <div class="info-section">
-                    <h3>Visão Geral</h3>
-                    <p>O Elk é um código all-electron full-potential linearised augmented-plane wave escrito em Fortran 2008 e executado de forma híbrida com OpenMP e MPI. Cobre LSDA, GGA e meta-GGA variacional via Libxc, LDA+U, magnetismo não colinear com spin-órbita e espirais magnéticas, exchange exato OEP e Hartree-Fock para sólidos, TDDFT em resposta linear e tempo real, GW experimental, BSE, DFPT com fônons em supercélula e acoplamento elétron-fônico, além de interface com o Wannier90.</p>
+                    <h3 data-i18n-text="detalhe.secao.visao">Visão Geral</h3>
+                    <p class="tr-pt" lang="pt-BR">O Elk é um código all-electron full-potential linearised augmented-plane wave escrito em Fortran 2008 e executado de forma híbrida com OpenMP e MPI. Cobre LSDA, GGA e meta-GGA variacional via Libxc, LDA+U, magnetismo não colinear com spin-órbita e espirais magnéticas, exchange exato OEP e Hartree-Fock para sólidos, TDDFT em resposta linear e tempo real, GW experimental, BSE, DFPT com fônons em supercélula e acoplamento elétron-fônico, além de interface com o Wannier90.</p>
+                    <p class="tr-en" lang="en">Elk is an all-electron full-potential linearised augmented-plane wave code written in Fortran 2008 and run in a hybrid way with OpenMP and MPI. It covers LSDA, GGA, and variational meta-GGA via Libxc, LDA+U, non-collinear magnetism with spin-orbit and magnetic spirals, exact exchange OEP and Hartree-Fock for solids, TDDFT in linear response and real time, experimental GW, BSE, DFPT with supercell phonons and electron-phonon coupling, plus an interface with Wannier90.</p>
                 </div>
 
                 <div class="info-section">
-                    <h3>Principais Recursos</h3>
+                    <h3 data-i18n-text="detalhe.secao.recursos">Principais Recursos</h3>
                     <ul class="recursos">
-                        <li>FP-LAPW com core pela equação radial de Dirac</li>
-                        <li>LDA+U e meta-GGA variacional (Libxc)</li>
-                        <li>Magnetismo não colinear e spin-órbita</li>
-                        <li>TDDFT em resposta linear e tempo real</li>
-                        <li>GW e BSE</li>
-                        <li>DFPT e fônons em supercélula</li>
-                        <li>Interface Wannier90</li>
+                        <li class="tr-pt" lang="pt-BR">FP-LAPW com core pela equação radial de Dirac</li>
+                    <li class="tr-en" lang="en">FP-LAPW with core via the radial Dirac equation</li>
+                        <li class="tr-pt" lang="pt-BR">LDA+U e meta-GGA variacional (Libxc)</li>
+                    <li class="tr-en" lang="en">LDA+U and variational meta-GGA (Libxc)</li>
+                        <li class="tr-pt" lang="pt-BR">Magnetismo não colinear e spin-órbita</li>
+                    <li class="tr-en" lang="en">Non-collinear magnetism and spin-orbit</li>
+                        <li class="tr-pt" lang="pt-BR">TDDFT em resposta linear e tempo real</li>
+                    <li class="tr-en" lang="en">TDDFT in linear response and real time</li>
+                        <li class="tr-pt" lang="pt-BR">GW e BSE</li>
+                    <li class="tr-en" lang="en">GW and BSE</li>
+                        <li class="tr-pt" lang="pt-BR">DFPT e fônons em supercélula</li>
+                    <li class="tr-en" lang="en">DFPT and supercell phonons</li>
+                        <li class="tr-pt" lang="pt-BR">Interface Wannier90</li>
+                    <li class="tr-en" lang="en">Wannier90 interface</li>
                     </ul>
                 </div>
 
                 <div class="info-section">
-                    <h3>Tags</h3>
+                    <h3 data-i18n-text="detalhe.secao.tags">Tags</h3>
                     <div class="tags">
                         <span class="tag">FP-LAPW</span>
                         <span class="tag">All-electron</span>
@@ -138,30 +150,32 @@
                 </div>
 
                 <div class="info-section">
-                    <h3>Links Úteis</h3>
+                    <h3 data-i18n-text="detalhe.secao.links">Links Úteis</h3>
                     <div class="links-grid">
                     <a class="link-card" href="https://elk.sourceforge.io/" target="_blank" rel="noopener noreferrer">
-                        <span>🔗 Site Oficial</span>
+                        <span data-i18n-text="detalhe.link.site">🔗 Site Oficial</span>
                         <span class="domain">elk.sourceforge.io</span>
                     </a>
                     <a class="link-card" href="https://sourceforge.net/projects/elk/files/" target="_blank" rel="noopener noreferrer">
-                        <span>⬇️ Download / Instalação</span>
+                        <span data-i18n-text="detalhe.link.download">⬇️ Download / Instalação</span>
                         <span class="domain">sourceforge.net</span>
                     </a>
                     <a class="link-card" href="https://sourceforge.net/p/elk/discussion/" target="_blank" rel="noopener noreferrer">
-                        <span>💬 Suporte / Comunidade</span>
+                        <span data-i18n-text="detalhe.link.suporte">💬 Suporte / Comunidade</span>
                         <span class="domain">sourceforge.net</span>
                     </a>
                     </div>
                 </div>
 
-                <p class="aviso">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
+                <p class="aviso" data-i18n="detalhe.verificado">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
             </div>
         </div>
     </div>
 <footer class="site-footer">
-                    <span>Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
-                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;">Desenvolvido pelo Pople Computational Chemistry</div>
+                    <span data-i18n="rodape.sugerirSub">Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
+                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;"><span data-i18n-text="rodape.credito">Desenvolvido pelo Pople Computational Chemistry Laboratory</span></div>
                 </footer>
+<script src="../i18n.js"></script>
+<script>I18N.init();</script>
 </body>
 </html>

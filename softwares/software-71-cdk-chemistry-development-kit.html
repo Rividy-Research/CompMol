@@ -60,71 +60,81 @@
         .aviso { margin-top: 1.5rem; font-size: 0.85rem; color: #777; background: #f0f4ff; border: 1px solid #e1e8ff; border-radius: 8px; padding: 0.9rem 1.1rem; }
         .website-link { display: inline-flex; align-items: center; gap: 0.5rem; background: #1a2a6c; color: white; padding: 0.8rem 1.5rem; border-radius: 6px; text-decoration: none; font-weight: 600; transition: background 0.2s; }
         .website-link:hover { background: #1a2a6c; }
+        html[lang="en"] .tr-pt { display: none; }
+        html:not([lang="en"]) .tr-en { display: none; }
         @media (max-width: 768px) { .container { padding: 1rem; } header h1 { font-size: 1.8rem; } .detail-body { padding: 1.25rem; } .recursos { grid-template-columns: 1fr; } }
         .site-footer { width: 100%; margin: 0 auto; padding: 0 clamp(1rem, 2.5vw, 3rem) 2.5rem; display: flex; flex-direction: column; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: #1a2a6c; text-align: center; }
     </style>
 </head>
 <body>
     <header>
-        <h1><a href="../index.html" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;">CompMol</a></h1>
-        <p>Portal de Aplicações Computacionais Moleculares</p>
+        <h1><a href="../index.html" data-i18n-aria-label="marca.voltarAria" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;"><span data-i18n="marca.nome">CompMol</span></a></h1>
+        <p data-i18n="marca.tagline">Portal de Aplicações Computacionais Moleculares</p>
     </header>
 
     <div class="container">
         <div class="nav-back">
-            <a href="../index.html">← Voltar à lista de softwares</a>
+            <a href="../index.html" data-i18n-text="acao.voltar">← Voltar à lista de softwares</a>
         </div>
 
         <div class="software-detail">
             <div class="detail-header">
                 <h2>CDK (Chemistry Development Kit)</h2>
-                <p class="detail-subtitle">Biblioteca Java para leitura, manipulação, descrição e desenho de moléculas.</p>
+                <p class="detail-subtitle tr-pt" lang="pt-BR">Biblioteca Java para leitura, manipulação, descrição e desenho de moléculas.</p>
+                    <p class="detail-subtitle tr-en" lang="en">Java library to read, manipulate, describe and draw molecules.</p>
                 <div class="detail-meta">
-                    <span class="badge badge-area">Quimioinformática</span>
-                    <span class="badge badge-price price-free">Gratuito / Open Source</span>
-                    <span class="badge badge-applicability app-cli">CLI / Linha de Comando</span>
+                    <span class="badge badge-area" data-i18n-text="area.quimioinformatica">Quimioinformática</span>
+                    <span class="badge badge-price price-free" data-i18n-text="preco.free">Gratuito / Open Source</span>
+                    <span class="badge badge-applicability app-cli" data-i18n-text="app.cli">CLI / Linha de Comando</span>
                 </div>
             </div>
 
             <div class="detail-body">
                 <div class="grid-info">
                     <div class="info-card">
-                        <h4>Área de Estudo</h4>
-                        <p>Quimioinformática</p>
+                        <h4 data-i18n-text="detalhe.secao.area">Área de Estudo</h4>
+                        <p data-i18n-text="area.quimioinformatica">Quimioinformática</p>
                     </div>
                     <div class="info-card">
-                        <h4>Licença</h4>
+                        <h4 data-i18n-text="detalhe.secao.licenca">Licença</h4>
                         <p>LGPL-2.1-or-later</p>
                     </div>
                     <div class="info-card">
-                        <h4>Preço para Uso</h4>
-                        <p>Gratuito / Open Source</p>
+                        <h4 data-i18n-text="detalhe.secao.preco">Preço para Uso</h4>
+                        <p data-i18n-text="preco.free">Gratuito / Open Source</p>
                     </div>
                     <div class="info-card">
-                        <h4>Plataformas</h4>
+                        <h4 data-i18n-text="detalhe.secao.plataformas">Plataformas</h4>
                         <p>Linux, macOS, Windows</p>
                     </div>
                 </div>
 
                 <div class="info-section">
-                    <h3>Visão Geral</h3>
-                    <p>O CDK é uma biblioteca em Java de código aberto para quimioinformática, que cobre parse e escrita dos formatos moleculares correntes, percepção de aromatividade e tipos de átomo, geração de descritores e fingerprints, busca por subestrutura com SMARTS, desenho e layout de estruturas e cálculo de propriedades. Também fornece utilitários de linha de comando para converter e anotar arquivos, o que o torna opção frequente em aplicações corporativas e fluxos que precisam de uma toolkit madura em Java.</p>
+                    <h3 data-i18n-text="detalhe.secao.visao">Visão Geral</h3>
+                    <p class="tr-pt" lang="pt-BR">O CDK é uma biblioteca em Java de código aberto para quimioinformática, que cobre parse e escrita dos formatos moleculares correntes, percepção de aromatividade e tipos de átomo, geração de descritores e fingerprints, busca por subestrutura com SMARTS, desenho e layout de estruturas e cálculo de propriedades. Também fornece utilitários de linha de comando para converter e anotar arquivos, o que o torna opção frequente em aplicações corporativas e fluxos que precisam de uma toolkit madura em Java.</p>
+                    <p class="tr-en" lang="en">CDK is an open source Java library for cheminformatics that covers parsing and writing of the current molecular formats, perception of aromaticity and atom types, generation of descriptors and fingerprints, substructure search with SMARTS, drawing and layout of structures, and calculation of properties. It also provides command-line utilities to convert and annotate files, which makes it a frequent option in enterprise applications and workflows that need a mature toolkit in Java.</p>
                 </div>
 
                 <div class="info-section">
-                    <h3>Principais Recursos</h3>
+                    <h3 data-i18n-text="detalhe.secao.recursos">Principais Recursos</h3>
                     <ul class="recursos">
-                        <li>Leitura e escrita de formatos moleculares</li>
-                        <li>Atribuição de tipos de átomo e aromatividade</li>
-                        <li>Descritores moleculares e fingerprints</li>
-                        <li>Busca por subestrutura com SMARTS</li>
-                        <li>Renderização e layout 2D</li>
-                        <li>Utilitários de linha de comando</li>
+                        <li class="tr-pt" lang="pt-BR">Leitura e escrita de formatos moleculares</li>
+                    <li class="tr-en" lang="en">Reading and writing of molecular formats</li>
+                        <li class="tr-pt" lang="pt-BR">Atribuição de tipos de átomo e aromatividade</li>
+                    <li class="tr-en" lang="en">Assignment of atom types and aromaticity</li>
+                        <li class="tr-pt" lang="pt-BR">Descritores moleculares e fingerprints</li>
+                    <li class="tr-en" lang="en">Molecular descriptors and fingerprints</li>
+                        <li class="tr-pt" lang="pt-BR">Busca por subestrutura com SMARTS</li>
+                    <li class="tr-en" lang="en">Substructure search with SMARTS</li>
+                        <li class="tr-pt" lang="pt-BR">Renderização e layout 2D</li>
+                    <li class="tr-en" lang="en">2D rendering and layout</li>
+                        <li class="tr-pt" lang="pt-BR">Utilitários de linha de comando</li>
+                    <li class="tr-en" lang="en">Command-line utilities</li>
                     </ul>
                 </div>
 
                 <div class="info-section">
-                    <h3>Tags</h3>
+                    <h3 data-i18n-text="detalhe.secao.tags">Tags</h3>
                     <div class="tags">
                         <span class="tag">Java</span>
                         <span class="tag">SMILES</span>
@@ -135,44 +145,46 @@
                 </div>
 
                 <div class="info-section">
-                    <h3>Como citar</h3>
+                    <h3 data-i18n-text="detalhe.secao.citar">Como Citar</h3>
                     <div class="citacao">
                         <p>Willighagen, E. L.; Mayfield, J. W.; Alvarsson, J. et al. The Chemistry Development Kit (CDK) v2.0: atom typing, depiction, molecular formulas, and substructure searching. Journal of Cheminformatics, 2017, v. 9, p. 33. &nbsp;<a href="https://doi.org/10.1186/s13321-017-0220-4" target="_blank" rel="noopener noreferrer">DOI</a></p>
                     </div>
                 </div>
                 <div class="info-section">
-                    <h3>Links Úteis</h3>
+                    <h3 data-i18n-text="detalhe.secao.links">Links Úteis</h3>
                     <div class="links-grid">
                     <a class="link-card" href="https://cdk.github.io/" target="_blank" rel="noopener noreferrer">
-                        <span>🔗 Site Oficial</span>
+                        <span data-i18n-text="detalhe.link.site">🔗 Site Oficial</span>
                         <span class="domain">cdk.github.io</span>
                     </a>
                     <a class="link-card" href="https://github.com/cdk/cdk/releases" target="_blank" rel="noopener noreferrer">
-                        <span>⬇️ Download / Instalação</span>
+                        <span data-i18n-text="detalhe.link.download">⬇️ Download / Instalação</span>
                         <span class="domain">github.com</span>
                     </a>
                     <a class="link-card" href="https://cdk.github.io/cdk/latest/docs/api/index.html" target="_blank" rel="noopener noreferrer">
-                        <span>📖 Documentação</span>
+                        <span data-i18n-text="detalhe.link.documentacao">📖 Documentação</span>
                         <span class="domain">cdk.github.io</span>
                     </a>
                     <a class="link-card" href="https://github.com/cdk/cdk" target="_blank" rel="noopener noreferrer">
-                        <span>🧩 Código-fonte</span>
+                        <span data-i18n-text="detalhe.link.codigo">🧩 Código-fonte</span>
                         <span class="domain">github.com</span>
                     </a>
                     <a class="link-card" href="https://doi.org/10.1186/s13321-017-0220-4" target="_blank" rel="noopener noreferrer">
-                        <span>📄 Publicação / Citação</span>
+                        <span data-i18n-text="detalhe.link.publicacao">📄 Publicação / Citação</span>
                         <span class="domain">doi.org</span>
                     </a>
                     </div>
                 </div>
 
-                <p class="aviso">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
+                <p class="aviso" data-i18n="detalhe.verificado">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
             </div>
         </div>
     </div>
 <footer class="site-footer">
-                    <span>Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
-                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;">Desenvolvido pelo Pople Computational Chemistry</div>
+                    <span data-i18n="rodape.sugerirSub">Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
+                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;"><span data-i18n-text="rodape.credito">Desenvolvido pelo Pople Computational Chemistry Laboratory</span></div>
                 </footer>
+<script src="../i18n.js"></script>
+<script>I18N.init();</script>
 </body>
 </html>

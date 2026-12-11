@@ -60,71 +60,80 @@
         .aviso { margin-top: 1.5rem; font-size: 0.85rem; color: #777; background: #f0f4ff; border: 1px solid #e1e8ff; border-radius: 8px; padding: 0.9rem 1.1rem; }
         .website-link { display: inline-flex; align-items: center; gap: 0.5rem; background: #1a2a6c; color: white; padding: 0.8rem 1.5rem; border-radius: 6px; text-decoration: none; font-weight: 600; transition: background 0.2s; }
         .website-link:hover { background: #1a2a6c; }
+        html[lang="en"] .tr-pt { display: none; }
+        html:not([lang="en"]) .tr-en { display: none; }
         @media (max-width: 768px) { .container { padding: 1rem; } header h1 { font-size: 1.8rem; } .detail-body { padding: 1.25rem; } .recursos { grid-template-columns: 1fr; } }
         .site-footer { width: 100%; margin: 0 auto; padding: 0 clamp(1rem, 2.5vw, 3rem) 2.5rem; display: flex; flex-direction: column; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: #1a2a6c; text-align: center; }
     </style>
 </head>
 <body>
     <header>
-        <h1><a href="../index.html" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;">CompMol</a></h1>
-        <p>Portal de Aplicações Computacionais Moleculares</p>
+        <h1><a href="../index.html" data-i18n-aria-label="marca.voltarAria" aria-label="CompMol — voltar à página inicial"><img src="../assets/Designer.png" alt="CompMol" style="height: 2rem; width: auto; vertical-align: middle; margin-right: 0.75rem;"><span data-i18n="marca.nome">CompMol</span></a></h1>
+        <p data-i18n="marca.tagline">Portal de Aplicações Computacionais Moleculares</p>
     </header>
 
     <div class="container">
         <div class="nav-back">
-            <a href="../index.html">← Voltar à lista de softwares</a>
+            <a href="../index.html" data-i18n-text="acao.voltar">← Voltar à lista de softwares</a>
         </div>
 
         <div class="software-detail">
             <div class="detail-header">
                 <h2>Jmol / JSmol</h2>
-                <p class="detail-subtitle">Visualizador molecular de código aberto, em Java (Jmol) e em JavaScript (JSmol).</p>
+                <p class="detail-subtitle tr-pt" lang="pt-BR">Visualizador molecular de código aberto, em Java (Jmol) e em JavaScript (JSmol).</p>
+                    <p class="detail-subtitle tr-en" lang="en">Open source molecular viewer, in Java (Jmol) and in JavaScript (JSmol).</p>
                 <div class="detail-meta">
-                    <span class="badge badge-area">Visualização Molecular</span>
-                    <span class="badge badge-price price-free">Gratuito / Open Source</span>
-                    <span class="badge badge-applicability app-desktop">Desktop (Win/Mac/Linux)</span>
-                    <span class="badge badge-applicability app-web">Web / Nuvem</span>
+                    <span class="badge badge-area" data-i18n-text="area.visualizacao">Visualização Molecular</span>
+                    <span class="badge badge-price price-free" data-i18n-text="preco.free">Gratuito / Open Source</span>
+                    <span class="badge badge-applicability app-desktop" data-i18n-text="app.desktop">Desktop</span>
+                    <span class="badge badge-applicability app-web" data-i18n-text="app.web">Web / Nuvem</span>
                 </div>
             </div>
 
             <div class="detail-body">
                 <div class="grid-info">
                     <div class="info-card">
-                        <h4>Área de Estudo</h4>
-                        <p>Visualização Molecular</p>
+                        <h4 data-i18n-text="detalhe.secao.area">Área de Estudo</h4>
+                        <p data-i18n-text="area.visualizacao">Visualização Molecular</p>
                     </div>
                     <div class="info-card">
-                        <h4>Licença</h4>
+                        <h4 data-i18n-text="detalhe.secao.licenca">Licença</h4>
                         <p>LGPL</p>
                     </div>
                     <div class="info-card">
-                        <h4>Preço para Uso</h4>
-                        <p>Gratuito / Open Source</p>
+                        <h4 data-i18n-text="detalhe.secao.preco">Preço para Uso</h4>
+                        <p data-i18n-text="preco.free">Gratuito / Open Source</p>
                     </div>
                     <div class="info-card">
-                        <h4>Plataformas</h4>
+                        <h4 data-i18n-text="detalhe.secao.plataformas">Plataformas</h4>
                         <p>Linux, macOS, Windows</p>
                     </div>
                 </div>
 
                 <div class="info-section">
-                    <h3>Visão Geral</h3>
-                    <p>O Jmol é um visualizador molecular multiplataforma escrito em Java, capaz de exibir estruturas de pequenas moléculas e macromoléculas em modos de bola-e-vareta, estilizado, superfície e malha, com script de automação e cálculo de superfícies. O JSmol é o mesmo motor empacotado em JavaScript/HTML5, o que permite embutir visualizações interativas em páginas sem plug-ins. Por isso os dois aparecem com frequência em materiais didáticos, periódicos e repositórios de dados que precisam de um applet de estrutura.</p>
+                    <h3 data-i18n-text="detalhe.secao.visao">Visão Geral</h3>
+                    <p class="tr-pt" lang="pt-BR">O Jmol é um visualizador molecular multiplataforma escrito em Java, capaz de exibir estruturas de pequenas moléculas e macromoléculas em modos de bola-e-vareta, estilizado, superfície e malha, com script de automação e cálculo de superfícies. O JSmol é o mesmo motor empacotado em JavaScript/HTML5, o que permite embutir visualizações interativas em páginas sem plug-ins. Por isso os dois aparecem com frequência em materiais didáticos, periódicos e repositórios de dados que precisam de um applet de estrutura.</p>
+                    <p class="tr-en" lang="en">Jmol is a cross-platform molecular viewer written in Java, able to display structures of small molecules and macromolecules in ball-and-stick, stylized, surface and mesh modes, with automation scripting and surface calculation. JSmol is the same engine packaged in JavaScript/HTML5, which allows embedding interactive visualizations in pages without plug-ins. For this reason both often appear in teaching materials, journals and data repositories that need a structure applet.</p>
                 </div>
 
                 <div class="info-section">
-                    <h3>Principais Recursos</h3>
+                    <h3 data-i18n-text="detalhe.secao.recursos">Principais Recursos</h3>
                     <ul class="recursos">
-                        <li>Modos de exibição 3D para moléculas e proteínas</li>
-                        <li>Superfícies de van der Waals, solvente e potencial eletrostático</li>
-                        <li>Linguagem de script para animação e automação</li>
-                        <li>JSmol em HTML5 para embutir na web</li>
-                        <li>Leitura de PDB, CIF, mol e muitos outros formatos</li>
+                        <li class="tr-pt" lang="pt-BR">Modos de exibição 3D para moléculas e proteínas</li>
+                    <li class="tr-en" lang="en">3D display modes for molecules and proteins</li>
+                        <li class="tr-pt" lang="pt-BR">Superfícies de van der Waals, solvente e potencial eletrostático</li>
+                    <li class="tr-en" lang="en">van der Waals, solvent and electrostatic potential surfaces</li>
+                        <li class="tr-pt" lang="pt-BR">Linguagem de script para animação e automação</li>
+                    <li class="tr-en" lang="en">Scripting language for animation and automation</li>
+                        <li class="tr-pt" lang="pt-BR">JSmol em HTML5 para embutir na web</li>
+                    <li class="tr-en" lang="en">JSmol in HTML5 to embed on the web</li>
+                        <li class="tr-pt" lang="pt-BR">Leitura de PDB, CIF, mol e muitos outros formatos</li>
+                    <li class="tr-en" lang="en">Reading of PDB, CIF, mol and many other formats</li>
                     </ul>
                 </div>
 
                 <div class="info-section">
-                    <h3>Tags</h3>
+                    <h3 data-i18n-text="detalhe.secao.tags">Tags</h3>
                     <div class="tags">
                         <span class="tag">Visualização</span>
                         <span class="tag">Java</span>
@@ -135,34 +144,36 @@
                 </div>
 
                 <div class="info-section">
-                    <h3>Links Úteis</h3>
+                    <h3 data-i18n-text="detalhe.secao.links">Links Úteis</h3>
                     <div class="links-grid">
                     <a class="link-card" href="https://jmol.sourceforge.net/" target="_blank" rel="noopener noreferrer">
-                        <span>🔗 Site Oficial</span>
+                        <span data-i18n-text="detalhe.link.site">🔗 Site Oficial</span>
                         <span class="domain">jmol.sourceforge.net</span>
                     </a>
                     <a class="link-card" href="https://sourceforge.net/projects/jmol/files/" target="_blank" rel="noopener noreferrer">
-                        <span>⬇️ Download / Instalação</span>
+                        <span data-i18n-text="detalhe.link.download">⬇️ Download / Instalação</span>
                         <span class="domain">sourceforge.net</span>
                     </a>
                     <a class="link-card" href="https://chemapps.stolaf.edu/jmol/docs/" target="_blank" rel="noopener noreferrer">
-                        <span>📖 Documentação</span>
+                        <span data-i18n-text="detalhe.link.documentacao">📖 Documentação</span>
                         <span class="domain">chemapps.stolaf.edu</span>
                     </a>
                     <a class="link-card" href="https://wiki.jmol.org/" target="_blank" rel="noopener noreferrer">
-                        <span>💬 Suporte / Comunidade</span>
+                        <span data-i18n-text="detalhe.link.suporte">💬 Suporte / Comunidade</span>
                         <span class="domain">wiki.jmol.org</span>
                     </a>
                     </div>
                 </div>
 
-                <p class="aviso">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
+                <p class="aviso" data-i18n="detalhe.verificado">Conteúdo e links verificados nas páginas oficiais em novembro de 2026. Licenças e preços podem mudar — confirme no site do desenvolvedor antes de citar ou instalar.</p>
             </div>
         </div>
     </div>
 <footer class="site-footer">
-                    <span>Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
-                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;">Desenvolvido pelo Pople Computational Chemistry</div>
+                    <span data-i18n="rodape.sugerirSub">Faltou alguma ferramenta? <a href="../sugerir.html">Sugira um software ou base de dados</a> — a proposta passa pela revisão do administrador antes de entrar no catálogo.</span>
+                    <div class="footer-credits" style="text-align:center; font-size:0.85rem; color:#1a2a6c; margin-top:0.5rem;"><span data-i18n-text="rodape.credito">Desenvolvido pelo Pople Computational Chemistry Laboratory</span></div>
                 </footer>
+<script src="../i18n.js"></script>
+<script>I18N.init();</script>
 </body>
 </html>
